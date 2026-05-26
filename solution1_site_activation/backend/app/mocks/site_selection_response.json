@@ -1,0 +1,154 @@
+{
+  "ranked_sites": [
+    {
+      "site_id": "SITE_050",
+      "name": "Mount Sinai San Francisco",
+      "country": "US",
+      "city": "San Francisco",
+      "principal_investigator": "Dr. Daniel Esposito",
+      "rank": 1,
+      "score": 97,
+      "reasoning": "Elite oncology program with 74 prior NSCLC and solid tumor trials. PI has a strong publication record in PD-L1+ NSCLC immunotherapy. Historical enrollment performance at 100% of target — consistently the top-enrolling US site in the Avacare benchmark dataset. Screen failure rate of 10% is well below the network median of 28%. Recommend as anchor site for US cohort."
+    },
+    {
+      "site_id": "SITE_005",
+      "name": "Royal Birmingham Hospital",
+      "country": "UK",
+      "city": "Birmingham",
+      "principal_investigator": "Dr. Carlos Rossi",
+      "rank": 2,
+      "score": 94,
+      "reasoning": "Leading UK oncology centre with 70 prior interventional trials. Avacare network member with strong track record in MHRA submissions. PI leads the thoracic oncology programme and has co-authored Phase III NSCLC immunotherapy data published in NEJM. Enrollment performance at 92% of target. Excellent regulatory infrastructure — CTA submissions typically approved within MHRA target timelines."
+    },
+    {
+      "site_id": "SITE_090",
+      "name": "Northwestern Houston Hospital",
+      "country": "US",
+      "city": "Houston",
+      "principal_investigator": "Dr. Kevin Ferrari",
+      "rank": 3,
+      "score": 92,
+      "reasoning": "High-volume thoracic oncology centre affiliated with one of the largest cancer systems in Texas. 31 prior oncology trials with enrollment performance at 99% of target. Low screen failure rate of 14% reflects strong pre-screening protocols. Rapid IRB turnaround historically under 3 weeks. PI is ASCO member with active involvement in NSCLC cooperative group studies."
+    },
+    {
+      "site_id": "SITE_118",
+      "name": "University of Philadelphia Cancer Center",
+      "country": "US",
+      "city": "Philadelphia",
+      "principal_investigator": "Dr. Claire Weber",
+      "rank": 4,
+      "score": 89,
+      "reasoning": "Academic NCI-designated cancer center with deep Phase III immunotherapy experience. 50 prior trials spanning solid tumors and hematologic malignancies. Enrollment performance at 90% of target. Avacare network member. Budget negotiation history shows alignment with benchmark rates — low risk of prolonged budget cycle. Recommend for US slot #3."
+    },
+    {
+      "site_id": "SITE_141",
+      "name": "Universitätsklinikum Stuttgart",
+      "country": "DE",
+      "city": "Stuttgart",
+      "principal_investigator": "Dr. Brigitte Thompson",
+      "rank": 5,
+      "score": 83,
+      "reasoning": "University hospital affiliated with the Baden-Württemberg oncology network. Avacare network member with established CTMS infrastructure. Enrollment performance at 78% of target — above the EU5 average for this indication. PI is co-investigator on the ongoing KEYNOTE-789 sub-study. BfArM regulatory submissions for oncology CTA typically completed within 35 days. Recommend as lead German site."
+    },
+    {
+      "site_id": "SITE_067",
+      "name": "National Cancer Center Sapporo",
+      "country": "JP",
+      "city": "Sapporo",
+      "principal_investigator": "Dr. Yuki Kumar",
+      "rank": 6,
+      "score": 81,
+      "reasoning": "National Cancer Center affiliate with 69 prior oncology trials including 12 immunotherapy studies. Perfect enrollment performance at 100% of target — one of the strongest records in the Japan cohort. Screen failure rate of 8% is exceptional, reflecting meticulous pre-screening practices. PMDA consultation history shows PI has direct engagement with agency reviewers. Avacare network member. Recommend as primary Japan site."
+    },
+    {
+      "site_id": "SITE_029",
+      "name": "New York Presbyterian Medical Center",
+      "country": "US",
+      "city": "New York",
+      "principal_investigator": "Dr. Philippe Nakamura",
+      "rank": 7,
+      "score": 79,
+      "reasoning": "Major academic medical centre with excellent patient catchment area in metropolitan New York. 14 prior oncology trials; newer to immunotherapy but PI recently joined from Memorial Sloan Kettering and brings relevant sub-specialty expertise. Enrollment performance at 82% of target. Avacare network member. Regulatory infrastructure is strong — IRB is a central IRB participant. Lower trial count partially offset by PI's prior institutional experience."
+    },
+    {
+      "site_id": "SITE_051",
+      "name": "University College Edinburgh Hospital",
+      "country": "UK",
+      "city": "Edinburgh",
+      "principal_investigator": "Dr. Akiko Taylor",
+      "rank": 8,
+      "score": 76,
+      "reasoning": "NHS Scotland site with strong thoracic oncology unit and dedicated research nursing team. 23 prior trials, enrollment at 74% of target. Avacare network member. PI has presented at ESMO and is Principal Investigator on two active immunotherapy studies. MHRA CTA applications for oncology trials are handled efficiently by the site's regulatory affairs office. Good catchment population in the Scottish Central Belt."
+    },
+    {
+      "site_id": "SITE_062",
+      "name": "Charité Universitätsmedizin Cologne",
+      "country": "DE",
+      "city": "Cologne",
+      "principal_investigator": "Dr. Emily Park",
+      "rank": 9,
+      "score": 72,
+      "reasoning": "Prestigious German university hospital network. 18 prior oncology trials with enrollment performance at 61% of target — below the network median but attributed to a recent PI transition. PI is an established thoracic oncology specialist now fully embedded. Regulatory history shows reliable BfArM timelines. Not an Avacare member — direct contract negotiation required, add 2 weeks to CDA timeline. Recommend as secondary German site contingent on PI confirmation."
+    },
+    {
+      "site_id": "SITE_074",
+      "name": "Hôpital Lariboisière Bordeaux",
+      "country": "FR",
+      "city": "Bordeaux",
+      "principal_investigator": "Dr. Andrew Silva",
+      "rank": 10,
+      "score": 69,
+      "reasoning": "University-affiliated hospital in the Nouvelle-Aquitaine region with an active clinical trials unit. 24 prior trials, enrollment at 63% of target. Avacare network member. ANSM regulatory submissions are well-supported by the site's internal pharmacist-led regulatory team. PI is a member of the French Respiratory Society. Regional patient population includes sufficient PD-L1+ NSCLC prevalence based on IQVIAs disease epidemiology database. Recommend as lead French site."
+    },
+    {
+      "site_id": "SITE_194",
+      "name": "National Cancer Center Tokyo",
+      "country": "JP",
+      "city": "Tokyo",
+      "principal_investigator": "Dr. Jean-Pierre Thomas",
+      "rank": 11,
+      "score": 65,
+      "reasoning": "Flagship national oncology centre in Tokyo with 42 prior trials and strong PMDA relationship. Enrollment performance at 82% of target. Avacare network member. NOTE: PI's institutional legal counsel has flagged that the sponsor's standard CTA template contains indemnification language that conflicts with Japanese Clinical Trial Act requirements — specifically Article 20 provisions on subject injury compensation. This clause will require non-standard redlining and likely PMDA clarification before CTA can be executed. Estimated additional timeline: 3–6 weeks. Recommend flagging for legal review prior to site activation."
+    },
+    {
+      "site_id": "SITE_128",
+      "name": "Instituto Nacional de Câncer Curitiba",
+      "country": "BR",
+      "city": "Curitiba",
+      "principal_investigator": "Dr. James López",
+      "rank": 12,
+      "score": 63,
+      "reasoning": "INCA-affiliated site in Paraná state with 29 prior oncology trials. Enrollment performance at 100% of target — among the best in the Brazil cohort. Avacare network member. ANVISA regulatory timelines for oncology Phase III trials have improved under the 2024 streamlined review pathway; expected approval in 90–120 days. Patient population has high unmet need and strong eligibility yield for NSCLC immunotherapy studies. Recommend as the sole Brazil site."
+    },
+    {
+      "site_id": "SITE_072",
+      "name": "Hôpital Lariboisière Bordeaux — Satellite Unit",
+      "country": "FR",
+      "city": "Bordeaux",
+      "principal_investigator": "Dr. Carlos Kim",
+      "rank": 13,
+      "score": 51,
+      "reasoning": "Satellite outpatient oncology unit affiliated with the primary Bordeaux site. 12 prior trials, enrollment at 40% of target — below average, partly attributable to the smaller patient throughput of the satellite clinic. Not an Avacare network member. Screen failure rate of 52% is high and warrants pre-screening protocol review before activation. Include only if primary French site activates ahead of target or if patient accrual in France falls behind the 6-month enrollment milestone. Conditional recommendation."
+    },
+    {
+      "site_id": "SITE_198",
+      "name": "Helios Klinikum Hamburg",
+      "country": "DE",
+      "city": "Hamburg",
+      "principal_investigator": "Dr. Mark Laurent",
+      "rank": 14,
+      "score": 48,
+      "reasoning": "Private hospital network site with high trial volume (75 prior trials) but lower oncology specialization. Enrollment performance at 31% of target for oncology-specific studies — significantly below benchmark. Included in the final 14 to complete the Germany geographic footprint and maintain northern Germany patient access. Avacare network member, which simplifies contracting. PI has general oncology background but limited NSCLC immunotherapy experience — recommend pairing with a sub-investigator who has immunotherapy-specific credentials before activation."
+    }
+  ],
+  "total_candidates_evaluated": 47,
+  "evaluation_time_ms": 22340,
+  "country_distribution": {
+    "US": 4,
+    "UK": 2,
+    "DE": 3,
+    "JP": 2,
+    "FR": 2,
+    "BR": 1
+  }
+}

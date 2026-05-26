@@ -1,0 +1,119 @@
+# Per-country regulatory submission rules.
+#
+# Each country has a regulatory authority + submission type + required items
+# the Regulatory Agent must produce.
+#
+# Schema:
+#   authority: name of the regulatory body (FDA, MHRA, PMDA, etc.)
+#   authority_full: full official name
+#   submission_type: type of clinical trial submission (IND, CTA, CTR, etc.)
+#   timeline_days: typical review timeline
+#   complexity: low | medium | high (high triggers amber status flag)
+#   checklist_items: list of required submission items
+#   special_requirements: country-specific quirks the LLM should reference
+
+countries:
+  US:
+    authority: "FDA"
+    authority_full: "U.S. Food and Drug Administration"
+    submission_type: "IND"
+    submission_type_full: "Investigational New Drug Application"
+    timeline_days: 30
+    complexity: "low"
+    checklist_items:
+      - "FDA Form 1571 (IND application cover form)"
+      - "FDA Form 1572 per investigator (Statement of Investigator)"
+      - "Investigator's Brochure (current version)"
+      - "Protocol (final)"
+      - "CMC information"
+      - "Pharmacology and toxicology summary"
+      - "Previous human experience summary"
+      - "Cover letter"
+    special_requirements: "Submit via FDA Electronic Submissions Gateway (ESG). Standard 30-day review clock applies. No pre-submission meeting required for follow-on indication trials with existing IND."
+
+  DE:
+    authority: "BfArM"
+    authority_full: "Bundesinstitut für Arzneimittel und Medizinprodukte"
+    submission_type: "CTR"
+    submission_type_full: "EU Clinical Trial Regulation submission"
+    timeline_days: 60
+    complexity: "medium"
+    checklist_items:
+      - "EU CTR Part I application (sponsor section)"
+      - "EU CTR Part II application (Member State specific)"
+      - "Investigator's Brochure"
+      - "Protocol (in German for patient-facing sections)"
+      - "GMP certificates for IMP"
+      - "Insurance coverage proof"
+      - "ARGE Ethik fee payment receipt"
+    special_requirements: "Submit via EU Clinical Trials Information System (CTIS). Coordinated review with Reporting Member State if Germany is RMS. German translation required for ICF and patient-facing protocol sections."
+
+  FR:
+    authority: "ANSM"
+    authority_full: "Agence Nationale de Sécurité du Médicament"
+    submission_type: "CTR"
+    submission_type_full: "EU Clinical Trial Regulation submission"
+    timeline_days: 60
+    complexity: "medium"
+    checklist_items:
+      - "EU CTR Part I application"
+      - "EU CTR Part II application (France-specific)"
+      - "Investigator's Brochure (French translation of summary)"
+      - "Protocol (French translation of patient-facing sections)"
+      - "GMP certificates for IMP"
+      - "Insurance coverage proof"
+      - "CPP (Comité de Protection des Personnes) submission proof"
+    special_requirements: "Submit via EU CTIS. French is the official language for patient-facing materials. CPP ethics review runs in parallel with ANSM regulatory review."
+
+  UK:
+    authority: "MHRA"
+    authority_full: "Medicines and Healthcare products Regulatory Agency"
+    submission_type: "CTA"
+    submission_type_full: "Clinical Trial Authorisation Application"
+    timeline_days: 30
+    complexity: "medium"
+    checklist_items:
+      - "MHRA CTA application form"
+      - "Investigator's Brochure"
+      - "Protocol (final)"
+      - "GMP certificate (or equivalent for IMP from non-EU manufacturer)"
+      - "Sponsor's confirmation of insurance"
+      - "HRA approval (separately, in parallel)"
+      - "Combined Review notification"
+    special_requirements: "Submit via MHRA Submissions Portal. Combined Review process integrates MHRA + HRA review for streamlined approval. UK has diverged from EU CTR post-Brexit but timelines remain harmonised."
+
+  BR:
+    authority: "ANVISA"
+    authority_full: "Agência Nacional de Vigilância Sanitária"
+    submission_type: "CTA"
+    submission_type_full: "Clinical Trial Approval (Comunicado Especial)"
+    timeline_days: 90
+    complexity: "high"
+    checklist_items:
+      - "Comunicado Especial application"
+      - "Investigator's Brochure (Portuguese translation required)"
+      - "Protocol (Portuguese translation required)"
+      - "GMP certificates"
+      - "Insurance coverage proof (Brazil-specific)"
+      - "CONEP (national ethics) submission proof"
+      - "Local CEP (institutional ethics) submission proof"
+      - "Tax registration documentation"
+    special_requirements: "Submit via ANVISA portal. CONEP approval required in parallel (mandatory for any trial in Brazil). All patient-facing materials must be in Portuguese. 90-day review timeline is typical; expedited review available for serious unmet medical need."
+
+  JP:
+    authority: "PMDA"
+    authority_full: "Pharmaceuticals and Medical Devices Agency"
+    submission_type: "Article 14 IND"
+    submission_type_full: "Article 14 Investigational Drug Application"
+    timeline_days: 90
+    complexity: "high"
+    checklist_items:
+      - "Pre-submission consultation meeting (mandatory before submission)"
+      - "Article 14 IND application form"
+      - "Investigator's Brochure (Japanese translation)"
+      - "Protocol (Japanese translation)"
+      - "CMC dossier (Japan-specific format)"
+      - "GMP certificates with Japanese MHLW recognition"
+      - "Foreign Manufacturer Accreditation (FMA) certificate"
+      - "Standard Compensation Insurance proof"
+    special_requirements: "Submit via PMDA online system. Pre-submission consultation is MANDATORY (typically 60-90 days before submission). All scientific and clinical documents require certified Japanese translation. PMDA review timeline is 90 days from formal submission acceptance. Japan-specific safety database required during trial conduct."

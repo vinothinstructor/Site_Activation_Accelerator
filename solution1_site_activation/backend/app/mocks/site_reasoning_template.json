@@ -1,0 +1,131 @@
+{
+  "templates": {
+    "oncology_top_performer_avacare": "{site.name} is a leading oncology centre with {site.past_trial_count} prior trials. PI {site.principal_investigator} brings deep experience in oncology indications, with an enrollment track record of {site.avg_enrollment_performance_pct} of target and a screen failure rate of {site.avg_screen_failure_rate_pct} — well below the network median. Active Avacare network member with pre-negotiated contract templates, which materially shortens the CTA cycle.",
+    "oncology_top_performer_non_avacare": "{site.name} brings strong oncology expertise with {site.past_trial_count} completed trials under PI {site.principal_investigator}. Enrollment performance at {site.avg_enrollment_performance_pct} of target and screen failure rate of {site.avg_screen_failure_rate_pct} make this a high-confidence selection. Not an Avacare network member — direct CDA and CTA negotiation required, adding an estimated 2 weeks to site activation.",
+    "oncology_strong_performer_avacare": "{site.name} has solid oncology credentials with {site.past_trial_count} prior trials. PI {site.principal_investigator} has relevant therapeutic expertise in the indication. Enrollment performance at {site.avg_enrollment_performance_pct} reflects reliable recruitment capability. Avacare member, which simplifies contracting. Recommend for inclusion in the core site list.",
+    "oncology_strong_performer": "{site.name} offers meaningful oncology experience with {site.past_trial_count} prior trials under PI {site.principal_investigator}. Enrollment performance at {site.avg_enrollment_performance_pct} is within the acceptable range. Screen failure rate of {site.avg_screen_failure_rate_pct} should be reviewed pre-activation to confirm eligibility yield for this indication.",
+    "oncology_japan": "{site.name} provides essential Japan representation for this oncology protocol. PI {site.principal_investigator} is well-established in the indication with {site.past_trial_count} prior trial completions. PMDA regulatory pathway requires careful CTA negotiation — Japan-specific clinical trial agreement provisions on subject injury compensation and IP rights will require non-standard redlining and legal review. Enrollment performance of {site.avg_enrollment_performance_pct} justifies the additional setup investment.",
+    "oncology_emerging_market": "{site.name} in {site.city} expands access to the local patient population for this oncology protocol. PI {site.principal_investigator} has {site.past_trial_count} prior trial completions. Regulatory complexity is manageable under the country's oncology clinical trial pathway. Strong choice for geographic diversification — regional patient population provides sufficient eligibility yield based on epidemiology data.",
+
+    "cardiology_top_performer_avacare": "{site.name} is a high-volume cardiovascular centre with {site.past_trial_count} prior trials and a dedicated catheterization laboratory. PI {site.principal_investigator} has extensive experience in Phase III cardiovascular endpoint trials, with an enrollment rate of {site.avg_enrollment_performance_pct} and a low screen failure rate of {site.avg_screen_failure_rate_pct} attributable to rigorous pre-screening of LVEF and NT-proBNP criteria. Avacare membership enables accelerated contracting via pre-approved cardiology study templates.",
+    "cardiology_top_performer_non_avacare": "{site.name} offers strong cardiology trial capability with {site.past_trial_count} completed cardiovascular trials under PI {site.principal_investigator}. The site's heart failure clinic provides direct referral access for eligible patients. Enrollment performance at {site.avg_enrollment_performance_pct} reflects consistent recruitment capability. Not an Avacare network member — independent CTA and budget negotiation required, with an estimated 2–3 week lead time.",
+    "cardiology_strong_performer_avacare": "{site.name} has established cardiovascular research infrastructure with {site.past_trial_count} prior trials. PI {site.principal_investigator} brings relevant expertise in the cardiac indication. Enrollment at {site.avg_enrollment_performance_pct} is above the network average for heart failure studies. Avacare affiliation simplifies contracting and drug storage logistics.",
+    "cardiology_strong_performer": "{site.name} offers solid cardiology trial experience with {site.past_trial_count} prior trials under PI {site.principal_investigator}. Enrollment performance at {site.avg_enrollment_performance_pct} reflects adequate recruitment capacity. Cardiac imaging capabilities (echocardiography, Holter monitoring) confirmed on-site. Screen failure rate of {site.avg_screen_failure_rate_pct} should be reviewed against the protocol's LVEF eligibility window.",
+    "cardiology_generic": "{site.name} in {site.city}, {site.country} offers cardiovascular research capacity: {site.past_trial_count} prior trials, {site.avg_enrollment_performance_pct} enrollment performance. PI {site.principal_investigator} available to serve as site investigator. Cardiac monitoring infrastructure confirmed.",
+
+    "endocrinology_top_performer_avacare": "{site.name} is a leading endocrinology and metabolic disease centre with {site.past_trial_count} prior trials. PI {site.principal_investigator} has extensive experience in HbA1c-anchored Phase III endpoints, with an enrollment rate of {site.avg_enrollment_performance_pct} and a screen failure rate of {site.avg_screen_failure_rate_pct} — low for diabetes studies where the glycemic eligibility window is narrow. Avacare membership enables rapid contract execution using pre-approved diabetes study templates.",
+    "endocrinology_top_performer_non_avacare": "{site.name} brings strong metabolic disease expertise with {site.past_trial_count} completed endocrinology trials under PI {site.principal_investigator}. The site's diabetes centre provides structured access to a large patient panel with documented HbA1c history. Enrollment performance at {site.avg_enrollment_performance_pct} is above the network average for endocrinology studies. Not an Avacare network member — CTA negotiation adds an estimated 2 weeks.",
+    "endocrinology_strong_performer_avacare": "{site.name} has solid endocrinology research credentials with {site.past_trial_count} prior trials. PI {site.principal_investigator} is experienced in glycemic monitoring and insulin management within trial protocols. Enrollment at {site.avg_enrollment_performance_pct} reflects reliable diabetes patient access. CGM integration and certified diabetology nurses confirmed on-site. Avacare member simplifies contracting.",
+    "endocrinology_strong_performer": "{site.name} offers meaningful endocrinology trial experience with {site.past_trial_count} trials under PI {site.principal_investigator}. Enrollment performance at {site.avg_enrollment_performance_pct} is within acceptable range for metabolic disease studies. Screen failure rate of {site.avg_screen_failure_rate_pct} should be reviewed against the protocol's HbA1c eligibility criteria — pre-screening a standing diabetes register is recommended to improve yield.",
+    "endocrinology_generic": "{site.name} in {site.city}, {site.country} provides endocrinology trial capability: {site.past_trial_count} prior trials, {site.avg_enrollment_performance_pct} enrollment performance. PI {site.principal_investigator} available. Dedicated diabetes clinic confirmed. HbA1c testing and insulin pump management infrastructure in place.",
+
+    "neurology_top_performer_avacare": "{site.name} is a high-volume neurology centre with {site.past_trial_count} prior CNS trials and on-site MRI and PET imaging infrastructure. PI {site.principal_investigator} is a recognised expert in the indication, with an enrollment rate of {site.avg_enrollment_performance_pct} and a screen failure rate of {site.avg_screen_failure_rate_pct} — exceptionally low given the cognitive and imaging eligibility criteria typical of this indication. Avacare membership enables pre-approved CNS study contracting templates.",
+    "neurology_top_performer_non_avacare": "{site.name} offers strong CNS trial capability with {site.past_trial_count} completed neurology trials under PI {site.principal_investigator}. Neuropsychological testing, lumbar puncture, and CSF biomarker infrastructure confirmed. Enrollment at {site.avg_enrollment_performance_pct} reflects established referral pathways from memory clinics and movement disorder programmes. Not an Avacare member — direct CTA negotiation required.",
+    "neurology_strong_performer_avacare": "{site.name} has solid neurology research infrastructure with {site.past_trial_count} prior trials. PI {site.principal_investigator} has relevant experience in CNS outcome measures. Enrollment at {site.avg_enrollment_performance_pct} is above average for neurology studies, where screening complexity is high. Cognitive assessment team and MRI reading protocols validated. Avacare member, simplifying contract execution.",
+    "neurology_strong_performer": "{site.name} provides meaningful neurology research experience with {site.past_trial_count} prior trials under PI {site.principal_investigator}. Enrollment at {site.avg_enrollment_performance_pct} is within acceptable range. Screen failure rate of {site.avg_screen_failure_rate_pct} reflects typical complexity of CNS eligibility criteria. Pre-screening through established memory clinic referral network recommended to improve recruitment yield.",
+    "neurology_generic": "{site.name} in {site.city}, {site.country} offers CNS trial capacity: {site.past_trial_count} prior trials, {site.avg_enrollment_performance_pct} enrollment performance. PI {site.principal_investigator} available. Neuropsychology team and MRI access confirmed.",
+
+    "general_strong_avacare": "{site.name} offers strong general clinical research capability with {site.past_trial_count} prior trials across multiple therapeutic areas. PI {site.principal_investigator} maintains an enrollment performance of {site.avg_enrollment_performance_pct}. Avacare network member, which simplifies contracting. Recommended for inclusion based on operational metrics and network affiliation.",
+    "general_strong": "{site.name} offers strong general clinical research capability with {site.past_trial_count} prior trials. PI {site.principal_investigator} maintains an enrollment performance of {site.avg_enrollment_performance_pct}. Suitable for inclusion based on operational track record.",
+    "generic": "{site.name} in {site.city}, {site.country} is recommended based on operational metrics: {site.past_trial_count} prior trials, {site.avg_enrollment_performance_pct} enrollment performance, {site.avg_screen_failure_rate_pct} screen failure rate. PI: {site.principal_investigator}."
+  },
+  "selection_rules": [
+    {
+      "if": {"therapeutic_area": "oncology", "site.country": "JP"},
+      "use": "oncology_japan"
+    },
+    {
+      "if": {"therapeutic_area": "oncology", "site.country": "BR"},
+      "use": "oncology_emerging_market"
+    },
+    {
+      "if": {"therapeutic_area": "oncology", "site.country": "IN"},
+      "use": "oncology_emerging_market"
+    },
+    {
+      "if": {"therapeutic_area": "oncology", "site.country": "CN"},
+      "use": "oncology_emerging_market"
+    },
+    {
+      "if": {"therapeutic_area": "oncology", "rank": [1, 2, 3, 4, 5], "site.avacare_network_member": true},
+      "use": "oncology_top_performer_avacare"
+    },
+    {
+      "if": {"therapeutic_area": "oncology", "rank": [1, 2, 3, 4, 5]},
+      "use": "oncology_top_performer_non_avacare"
+    },
+    {
+      "if": {"therapeutic_area": "oncology", "site.avacare_network_member": true},
+      "use": "oncology_strong_performer_avacare"
+    },
+    {
+      "if": {"therapeutic_area": "oncology"},
+      "use": "oncology_strong_performer"
+    },
+    {
+      "if": {"therapeutic_area": "cardiology", "site.country": "JP"},
+      "use": "cardiology_strong_performer"
+    },
+    {
+      "if": {"therapeutic_area": "cardiology", "rank": [1, 2, 3, 4, 5], "site.avacare_network_member": true},
+      "use": "cardiology_top_performer_avacare"
+    },
+    {
+      "if": {"therapeutic_area": "cardiology", "rank": [1, 2, 3, 4, 5]},
+      "use": "cardiology_top_performer_non_avacare"
+    },
+    {
+      "if": {"therapeutic_area": "cardiology", "site.avacare_network_member": true},
+      "use": "cardiology_strong_performer_avacare"
+    },
+    {
+      "if": {"therapeutic_area": "cardiology"},
+      "use": "cardiology_strong_performer"
+    },
+    {
+      "if": {"therapeutic_area": "endocrinology", "site.country": "JP"},
+      "use": "endocrinology_strong_performer"
+    },
+    {
+      "if": {"therapeutic_area": "endocrinology", "rank": [1, 2, 3, 4, 5], "site.avacare_network_member": true},
+      "use": "endocrinology_top_performer_avacare"
+    },
+    {
+      "if": {"therapeutic_area": "endocrinology", "rank": [1, 2, 3, 4, 5]},
+      "use": "endocrinology_top_performer_non_avacare"
+    },
+    {
+      "if": {"therapeutic_area": "endocrinology", "site.avacare_network_member": true},
+      "use": "endocrinology_strong_performer_avacare"
+    },
+    {
+      "if": {"therapeutic_area": "endocrinology"},
+      "use": "endocrinology_strong_performer"
+    },
+    {
+      "if": {"therapeutic_area": "neurology", "site.country": "JP"},
+      "use": "neurology_strong_performer"
+    },
+    {
+      "if": {"therapeutic_area": "neurology", "rank": [1, 2, 3, 4, 5], "site.avacare_network_member": true},
+      "use": "neurology_top_performer_avacare"
+    },
+    {
+      "if": {"therapeutic_area": "neurology", "rank": [1, 2, 3, 4, 5]},
+      "use": "neurology_top_performer_non_avacare"
+    },
+    {
+      "if": {"therapeutic_area": "neurology", "site.avacare_network_member": true},
+      "use": "neurology_strong_performer_avacare"
+    },
+    {
+      "if": {"therapeutic_area": "neurology"},
+      "use": "neurology_strong_performer"
+    },
+    {
+      "if": {"site.avacare_network_member": true},
+      "use": "general_strong_avacare"
+    }
+  ],
+  "default": "generic"
+}

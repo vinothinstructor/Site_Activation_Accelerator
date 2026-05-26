@@ -1,0 +1,82 @@
+{
+  "deviations": {
+    "JP": [
+      {
+        "clause_id": "subject_injury",
+        "clause_title": "Subject Injury Compensation",
+        "original_text": "Compensation under this Section is limited to physical injury directly attributable to Study participation.",
+        "proposed_text": "Compensation under this Section shall comply with Article 20 of the Act on Securing Quality, Efficacy, and Safety of Products Including Pharmaceuticals and Medical Devices (Japanese Clinical Trial Act) and applicable Ministerial Ordinances. The Sponsor shall provide no-fault compensation to Subjects for injuries arising from Study participation, including coverage of medical treatment costs and, where required by PMDA guidance, lost earnings attributable to the injury.",
+        "reason": "Japanese Clinical Trial Act Art. 20 mandates broader no-fault injury compensation than the standard Sponsor template. PMDA will not accept the template language in its current form for Japan-site CTAs.",
+        "severity": "major"
+      },
+      {
+        "clause_id": "ip_rights",
+        "clause_title": "Intellectual Property Rights",
+        "original_text": "The Institution shall not file any patent application relating to Study-specific compounds, data, or methodologies without the prior written consent of the Sponsor.",
+        "proposed_text": "Notwithstanding the foregoing, the Institution retains the right to file patent applications covering improvements to existing institutional methodologies that are developed independently of the Study IMP and that do not rely on Study Data. Any jointly developed inventions shall be governed by a separate Joint Research Agreement to be negotiated in good faith within 90 days of this Agreement's Effective Date, as required under the Japanese Act on Promotion of Technology Transfer from Universities to Private Business Operators.",
+        "reason": "Japanese university institutions operate under the Technology Transfer Act which restricts assignment of improvement inventions. The standard template's blanket IP restriction is unenforceable against Japanese academic sites and creates regulatory risk.",
+        "severity": "major"
+      },
+      {
+        "clause_id": "governing_law",
+        "clause_title": "Term and Termination",
+        "original_text": "This Agreement shall commence on the Effective Date set forth on the signature page.",
+        "proposed_text": "This Agreement shall be governed by and construed in accordance with the laws of Japan with respect to obligations performed within Japan. Disputes arising from Site activities conducted in Japan shall first be referred to mediation under the Japan Commercial Arbitration Association rules before any court proceedings. This provision supplements (and does not replace) the governing law clause applying to Sponsor obligations.",
+        "reason": "Japanese institutions require Japan-governed dispute resolution for on-site activities. A split governing law clause is standard for Japan-site CTAs and is required by the institution's legal counsel.",
+        "severity": "major"
+      }
+    ],
+    "EU_GDPR": [
+      {
+        "clause_id": "data_ownership",
+        "clause_title": "Data Ownership and Access",
+        "original_text": "The Sponsor reserves the right to access, use, and submit Study Data to Regulatory Authorities worldwide without restriction or additional compensation to the Institution.",
+        "proposed_text": "Data transfers outside the European Economic Area shall comply with Chapter V of Regulation (EU) 2016/679 (GDPR). The parties shall execute Standard Contractual Clauses (SCCs) per Commission Decision (EU) 2021/914 prior to any transfer of Study Data to non-EEA jurisdictions. The Sponsor shall maintain appropriate safeguards and shall notify the Institution of any cross-border transfer requests from Regulatory Authorities within 5 business days.",
+        "reason": "GDPR Chapter V requires SCCs or equivalent safeguards for international data transfers. The standard template's unrestricted global transfer provision is not compliant with EU data protection law.",
+        "severity": "moderate"
+      },
+      {
+        "clause_id": "audit_notice",
+        "clause_title": "Audits and Inspections",
+        "original_text": "reasonable prior written notice of not less than five (5) business days",
+        "proposed_text": "reasonable prior written notice of not less than ten (10) business days, except in cases of suspected data breach or serious protocol deviation where 48 hours notice shall apply",
+        "reason": "EU institution standard requires 10-day audit notice for routine visits. EU data protection requirements mandate expedited notification procedures for potential personal data incidents.",
+        "severity": "minor"
+      }
+    ],
+    "HIGH_COMPLEXITY": [
+      {
+        "clause_id": "audit_notice",
+        "clause_title": "Audits and Inspections",
+        "original_text": "reasonable prior written notice of not less than five (5) business days",
+        "proposed_text": "reasonable prior written notice of not less than ten (10) business days, reflecting the Site's internal compliance review process requirements",
+        "reason": "Site legal counsel requires extended notice for audit scheduling due to institutional governance requirements.",
+        "severity": "minor"
+      },
+      {
+        "clause_id": "payment_timing",
+        "clause_title": "Payment Terms and Schedule",
+        "original_text": "The Sponsor shall remit payment within thirty (30) days of receipt of a correct and complete invoice.",
+        "proposed_text": "The Sponsor shall remit payment within forty-five (45) days of receipt of a correct and complete invoice. Notwithstanding the foregoing, the initial activation payment shall be remitted within fifteen (15) days of IRB approval.",
+        "reason": "Site finance department requires 45-day payment terms to align with institutional accounting cycles. Extended terms are standard for non-Avacare sites in this region.",
+        "severity": "minor"
+      }
+    ],
+    "STANDARD": [
+      {
+        "clause_id": "payment_timing",
+        "clause_title": "Payment Terms and Schedule",
+        "original_text": "The Sponsor shall remit payment within thirty (30) days of receipt of a correct and complete invoice.",
+        "proposed_text": "The Sponsor shall remit payment within thirty (30) days of receipt of a correct and complete invoice. For Avacare network sites, pre-negotiated electronic invoicing and automated payment rails reduce processing time to 15 business days.",
+        "reason": "Avacare-standard payment processing applies. This is a clarifying amendment only — no substantive change to payment obligations.",
+        "severity": "minor"
+      }
+    ]
+  },
+  "redline_summaries": {
+    "JP": "Japan CTA requires 3 major deviations: no-fault injury compensation per Japanese Clinical Trial Act Art. 20, modified IP rights per Technology Transfer Act, and Japan-governed dispute resolution. Legal SME review required before execution.",
+    "EU_GDPR": "EU sites require GDPR-compliant data transfer provisions (SCCs) and extended audit notice period. Standard EU CTA addendum applies.",
+    "HIGH_COMPLEXITY": "Site legal review required: extended audit notice and modified payment terms due to institutional governance requirements.",
+    "STANDARD": "Minor Avacare-standard payment clarification only. No substantive redlines."
+  }
+}

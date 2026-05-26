@@ -1,0 +1,11 @@
+{
+  "templates": {
+    "intro": "Calculating per-site costs against GrantPlan benchmarks for {site_count} sites across the trial profile...",
+    "summary": "Cost analysis complete. Total program budget is ${total_program_cost_m}M against a CRO baseline of ${cro_baseline_m}M. Projected savings of ${savings_m}M represent {savings_pct}% under benchmark — driven primarily by Avacare network rate advantages and consolidated procedure pricing."
+  },
+  "selection_rules": [
+    {"if": {"phase": "intro"}, "use": "intro"},
+    {"if": {"phase": "summary"}, "use": "summary"}
+  ],
+  "default": "summary"
+}

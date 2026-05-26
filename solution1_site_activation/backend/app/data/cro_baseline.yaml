@@ -1,0 +1,11 @@
+# Calibrated per-site CRO baseline by therapeutic area.
+# Anchored so a 14-site oncology program produces ~$1.6M savings against the agent's
+# typical $2.39M total cost. NOT a multiplicative formula — see PHASE3_DESIGN.md §5.7.
+cro_baseline_per_site_usd:
+  oncology: 285000
+  endocrinology: 195000
+  cardiology: 215000
+  neurology: 240000
+  immunology: 205000
+  infectious_disease: 180000
+  default: 200000

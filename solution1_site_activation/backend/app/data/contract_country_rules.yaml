@@ -1,0 +1,139 @@
+# Per-country contract rules for clause-level redline generation.
+#
+# Each country has a list of "rules" — specific legal requirements that
+# modify the master CTA. The Contract Agent uses these to:
+#   - In mock mode: decide which templated deviations to apply
+#   - In fake/cached/live mode: provide context to the LLM for redline generation
+#
+# Schema per rule:
+#   clause_id: short identifier matching master_cta.md section
+#   clause_title: human-readable name
+#   trigger: when this rule applies (always|protocol_attribute|site_attribute)
+#   severity: MAJOR|MODERATE|MINOR
+#   legal_basis: the law/regulation requiring this change
+#   guidance: instruction for the LLM about what kind of change is needed
+#   playbook_action: auto_approve|escalate (whether agent needs human review)
+
+countries:
+  US:
+    rules:
+      - clause_id: "indemnification"
+        clause_title: "Indemnification and Insurance"
+        trigger: always
+        severity: MINOR
+        legal_basis: "Federal Tort Claims Act for federal institutions"
+        guidance: "Adjust indemnification language for sponsor/site mutual indemnification. Standard US practice."
+        playbook_action: auto_approve
+      - clause_id: "publication_rights"
+        clause_title: "Publication and Data Rights"
+        trigger: always
+        severity: MINOR
+        legal_basis: "ICMJE publication guidelines"
+        guidance: "Confirm publication review period of 30 days for sponsor review prior to submission."
+        playbook_action: auto_approve
+
+  DE:
+    rules:
+      - clause_id: "data_protection"
+        clause_title: "Data Protection and GDPR Compliance"
+        trigger: always
+        severity: MODERATE
+        legal_basis: "EU GDPR Regulation 2016/679, German BDSG"
+        guidance: "Add GDPR-specific data processing addendum with German BDSG references. Include lawful basis for processing under Article 6 and Article 9 (sensitive data). Specify data protection officer contact."
+        playbook_action: auto_approve
+      - clause_id: "governing_law"
+        clause_title: "Governing Law and Jurisdiction"
+        trigger: always
+        severity: MINOR
+        legal_basis: "German civil law"
+        guidance: "Specify German law as governing law for German sites. Disputes resolved in courts of the site's federal state."
+        playbook_action: auto_approve
+
+  FR:
+    rules:
+      - clause_id: "data_protection"
+        clause_title: "Data Protection and GDPR Compliance"
+        trigger: always
+        severity: MODERATE
+        legal_basis: "EU GDPR Regulation 2016/679, French Loi Informatique et Libertés"
+        guidance: "Add GDPR-specific data processing addendum referencing French CNIL guidelines. Include data protection officer contact and procedures for data subject requests."
+        playbook_action: auto_approve
+      - clause_id: "language_requirement"
+        clause_title: "Language Requirements"
+        trigger: always
+        severity: MINOR
+        legal_basis: "Toubon Law (Loi Toubon, 1994)"
+        guidance: "Add provision that French-language version of contract is the legally binding version. English translation provided for reference only."
+        playbook_action: auto_approve
+
+  UK:
+    rules:
+      - clause_id: "data_protection"
+        clause_title: "Data Protection (UK GDPR)"
+        trigger: always
+        severity: MODERATE
+        legal_basis: "UK GDPR, Data Protection Act 2018"
+        guidance: "Reference UK GDPR (not EU GDPR) after Brexit. Include ICO (Information Commissioner's Office) as supervisory authority. Specify Standard Contractual Clauses for international data transfers."
+        playbook_action: auto_approve
+      - clause_id: "research_governance"
+        clause_title: "UK Research Governance Framework"
+        trigger: always
+        severity: MINOR
+        legal_basis: "UK Policy Framework for Health and Social Care Research"
+        guidance: "Reference Health Research Authority (HRA) approval and UK Policy Framework. Include sponsor's responsibilities under the framework."
+        playbook_action: auto_approve
+
+  BR:
+    rules:
+      - clause_id: "data_protection"
+        clause_title: "Data Protection (LGPD)"
+        trigger: always
+        severity: MODERATE
+        legal_basis: "Lei Geral de Proteção de Dados (Law 13.709/2018)"
+        guidance: "Add LGPD-compliant data protection clause. Specify lawful basis for processing (Article 7) and sensitive data (Article 11). Include DPO contact and ANPD as supervisory authority."
+        playbook_action: auto_approve
+      - clause_id: "subject_compensation"
+        clause_title: "Subject Compensation Limits"
+        trigger: always
+        severity: MODERATE
+        legal_basis: "CONEP Resolution 466/2012, Resolution 251/1997"
+        guidance: "Add provision that subject compensation is limited to reasonable expense reimbursement (transportation, meals). Per CONEP, payment as inducement to participate is prohibited."
+        playbook_action: auto_approve
+
+  JP:
+    rules:
+      - clause_id: "subject_injury_compensation"
+        clause_title: "Subject Injury Compensation"
+        trigger: always
+        severity: MAJOR
+        legal_basis: "Japanese Clinical Trial Act Article 20, Pharmaceutical Affairs Law Article 80"
+        guidance: |
+          Replace standard subject injury language with Japanese-specific no-fault compensation framework.
+          Sponsor must maintain compensation insurance per Pharmaceutical Affairs Law requirements.
+          Compensation covers injury directly attributable to trial procedures, regardless of negligence.
+          Reference to JCPA (Japan Clinical Practitioners Association) standardized injury compensation
+          guidelines required. Compensation amounts must align with Japanese tort law precedent.
+        playbook_action: escalate
+      - clause_id: "ip_rights"
+        clause_title: "Intellectual Property Rights"
+        trigger: always
+        severity: MAJOR
+        legal_basis: "Japanese Technology Transfer Act (TLO Act), Patent Act Article 35"
+        guidance: |
+          Modify IP rights clause for Japanese Technology Transfer Act compliance.
+          Inventions made by site investigators using site facilities may have site IP claims under
+          Japanese university IP frameworks. Add provision for sponsor-site IP negotiation and
+          mandatory institutional review of inventions. Reference Article 35 of Patent Act for
+          employee invention assignments.
+        playbook_action: escalate
+      - clause_id: "governing_law"
+        clause_title: "Governing Law and Dispute Resolution"
+        trigger: always
+        severity: MAJOR
+        legal_basis: "Japanese Civil Code, Code of Civil Procedure"
+        guidance: |
+          Replace standard governing law (typically Delaware or sponsor's home jurisdiction) with
+          Japanese law for all Japan-based activities. Disputes must be settled in Tokyo District
+          Court or by Japan Commercial Arbitration Association (JCAA). English versions of disputes
+          may be considered but Japanese-language versions are authoritative.
+        playbook_action: escalate

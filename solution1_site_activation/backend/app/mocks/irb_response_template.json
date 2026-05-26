@@ -1,0 +1,101 @@
+{
+  "templates": {
+    "intro": "Drafting localized informed consent forms across {country_count} countries. Translation, regulatory phrasing requirements, and country-specific ICF supplements applied per local IRB guidance..."
+  },
+  "selection_rules": [
+    {"if": {"phase": "intro"}, "use": "intro"}
+  ],
+  "default": "intro",
+  "countries": {
+    "US": {
+      "icf_status": "ready",
+      "localizations": ["English"],
+      "estimated_ready_days": 0,
+      "notes": "Central IRB-approved ICF template ready. HIPAA authorization integrated. eConsent platform configured for site use."
+    },
+    "UK": {
+      "icf_status": "ready",
+      "localizations": ["English"],
+      "estimated_ready_days": 0,
+      "notes": "HRA-approved ICF ready. Plain English summary included per HRA requirements. Electronic consent supported."
+    },
+    "CA": {
+      "icf_status": "ready",
+      "localizations": ["English", "French"],
+      "estimated_ready_days": 3,
+      "notes": "English version ready; French translation for Quebec sites in final review."
+    },
+    "AU": {
+      "icf_status": "ready",
+      "localizations": ["English"],
+      "estimated_ready_days": 0,
+      "notes": "HREC-approved ICF ready. Plain language statement meets TGA requirements."
+    },
+    "DE": {
+      "icf_status": "draft",
+      "localizations": ["English", "German"],
+      "estimated_ready_days": 10,
+      "notes": "German translation under review by site ethics committee. English version approved. Estimated 10 days to final German approval."
+    },
+    "FR": {
+      "icf_status": "draft",
+      "localizations": ["English", "French"],
+      "estimated_ready_days": 12,
+      "notes": "French ICF translation under CPP review. English version approved. French patient-facing summary required separately."
+    },
+    "IT": {
+      "icf_status": "draft",
+      "localizations": ["English", "Italian"],
+      "estimated_ready_days": 14,
+      "notes": "Italian translation under CE review. English source version approved by lead ethics committee."
+    },
+    "ES": {
+      "icf_status": "draft",
+      "localizations": ["English", "Spanish"],
+      "estimated_ready_days": 10,
+      "notes": "Spanish ICF translation under CEIm review. Catalan-language addendum required for Barcelona site."
+    },
+    "JP": {
+      "icf_status": "pending",
+      "localizations": ["English", "Japanese"],
+      "estimated_ready_days": 28,
+      "notes": "Japanese ICF translation in progress. PMDA requires full Japanese-language ICF with back-translation certificate. Subject compensation section requires Japan-specific language per Japanese Clinical Trial Act. Estimated 28 days to IRB submission-ready document."
+    },
+    "BR": {
+      "icf_status": "draft",
+      "localizations": ["English", "Portuguese"],
+      "estimated_ready_days": 18,
+      "notes": "Brazilian Portuguese translation under CONEP review. CEP-specific formatting requirements applied. Lay-language summary required."
+    },
+    "IN": {
+      "icf_status": "pending",
+      "localizations": ["English", "Hindi", "Tamil", "Marathi"],
+      "estimated_ready_days": 35,
+      "notes": "Multiple regional language translations required per CDSCO GCP guidelines. English and Hindi versions approved; Tamil and Marathi translations commissioned. IEC approval required at each site individually."
+    },
+    "CN": {
+      "icf_status": "pending",
+      "localizations": ["English", "Mandarin (Simplified)"],
+      "estimated_ready_days": 40,
+      "notes": "Simplified Chinese translation under hospital IRB review. NMPA approval required before IRB submission. Data handling section requires PIPL-compliant language."
+    },
+    "KR": {
+      "icf_status": "draft",
+      "localizations": ["English", "Korean"],
+      "estimated_ready_days": 16,
+      "notes": "Korean ICF translation under institutional IRB review. Good Clinical Research Practice (KGCP) formatting requirements applied."
+    },
+    "MX": {
+      "icf_status": "pending",
+      "localizations": ["English", "Spanish"],
+      "estimated_ready_days": 30,
+      "notes": "Mexican Spanish ICF under COFEPRIS review. IMSS ethics committee approval required separately for IMSS-affiliated sites."
+    },
+    "ZA": {
+      "icf_status": "draft",
+      "localizations": ["English"],
+      "estimated_ready_days": 12,
+      "notes": "English ICF approved by SAHPRA pathway. Zulu and Xhosa translations recommended for community enrollment sites but not mandatory."
+    }
+  }
+}

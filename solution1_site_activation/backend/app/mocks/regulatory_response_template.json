@@ -1,0 +1,143 @@
+{
+  "templates": {
+    "intro": "Building country-specific regulatory submission checklists across {country_count} authorities ({country_list})..."
+  },
+  "selection_rules": [
+    {"if": {"phase": "intro"}, "use": "intro"}
+  ],
+  "default": "intro",
+  "countries": {
+    "US": {
+      "country_name": "United States",
+      "overall_status": "green",
+      "checklist": [
+        {"item": "IND application submission", "status": "complete", "note": "IND 212847 active; no clinical hold.", "estimated_completion_days": 0},
+        {"item": "FDA 1572 form — site registration", "status": "complete", "note": "Form executed and filed.", "estimated_completion_days": 0},
+        {"item": "IRB/IEC approval", "status": "in_progress", "note": "Central IRB review underway; approval expected within 14 days.", "estimated_completion_days": 14},
+        {"item": "Financial disclosure (FDA 3455)", "status": "complete", "note": "All investigators disclosed; no conflicts flagged.", "estimated_completion_days": 0},
+        {"item": "Site initiation visit (SIV)", "status": "in_progress", "note": "Scheduling underway post-IRB approval.", "estimated_completion_days": 21}
+      ]
+    },
+    "UK": {
+      "country_name": "United Kingdom",
+      "overall_status": "green",
+      "checklist": [
+        {"item": "MHRA Clinical Trial Authorisation (CTA)", "status": "complete", "note": "CTA granted under UK CTR 2004/1031.", "estimated_completion_days": 0},
+        {"item": "HRA and Health and Care Research Wales approval", "status": "complete", "note": "HRA opinion received; all sites approved.", "estimated_completion_days": 0},
+        {"item": "NHS R&D approval — local", "status": "in_progress", "note": "R&D approval in progress at 2 of 3 sites; expected 10 days.", "estimated_completion_days": 10},
+        {"item": "Site initiation visit (SIV)", "status": "in_progress", "note": "SIV scheduled following R&D clearance.", "estimated_completion_days": 18}
+      ]
+    },
+    "DE": {
+      "country_name": "Germany",
+      "overall_status": "green",
+      "checklist": [
+        {"item": "BfArM clinical trial approval", "status": "complete", "note": "Approval granted under EU CTR 536/2014.", "estimated_completion_days": 0},
+        {"item": "Ethics committee (Ethikkommission) approval", "status": "complete", "note": "Lead ethics committee approval obtained.", "estimated_completion_days": 0},
+        {"item": "EUDAMED registration", "status": "complete", "note": "Trial registered in EUDAMED.", "estimated_completion_days": 0},
+        {"item": "Site contract execution", "status": "in_progress", "note": "CTA negotiation in progress; expected 12 days.", "estimated_completion_days": 12},
+        {"item": "Site initiation visit (SIV)", "status": "in_progress", "note": "SIV scheduled post-contract execution.", "estimated_completion_days": 20}
+      ]
+    },
+    "FR": {
+      "country_name": "France",
+      "overall_status": "green",
+      "checklist": [
+        {"item": "ANSM authorization", "status": "complete", "note": "Authorization received under EU CTR 536/2014.", "estimated_completion_days": 0},
+        {"item": "CPP (ethics committee) opinion", "status": "complete", "note": "Favorable opinion obtained.", "estimated_completion_days": 0},
+        {"item": "EUDAMED registration", "status": "complete", "note": "Trial registered.", "estimated_completion_days": 0},
+        {"item": "Site contract execution", "status": "in_progress", "note": "CTA under legal review; expected 10 days.", "estimated_completion_days": 10},
+        {"item": "Site initiation visit (SIV)", "status": "in_progress", "note": "SIV scheduled post-contract.", "estimated_completion_days": 18}
+      ]
+    },
+    "IT": {
+      "country_name": "Italy",
+      "overall_status": "green",
+      "checklist": [
+        {"item": "AIFA authorization", "status": "complete", "note": "Authorization granted.", "estimated_completion_days": 0},
+        {"item": "Ethics committee (CE) approval", "status": "complete", "note": "Lead CE approval received.", "estimated_completion_days": 0},
+        {"item": "Ministerial deposit (for new molecular entities)", "status": "complete", "note": "Deposit completed.", "estimated_completion_days": 0},
+        {"item": "Site contract execution", "status": "in_progress", "note": "Institutional legal review ongoing; 15 days expected.", "estimated_completion_days": 15}
+      ]
+    },
+    "ES": {
+      "country_name": "Spain",
+      "overall_status": "green",
+      "checklist": [
+        {"item": "AEMPS authorization", "status": "complete", "note": "Authorization received.", "estimated_completion_days": 0},
+        {"item": "CEIm ethics committee opinion", "status": "complete", "note": "Favorable opinion received.", "estimated_completion_days": 0},
+        {"item": "Autonomous community notification", "status": "in_progress", "note": "Regional notifications in progress; 7 days expected.", "estimated_completion_days": 7},
+        {"item": "Site contract execution", "status": "in_progress", "note": "CTA under review; 12 days expected.", "estimated_completion_days": 12}
+      ]
+    },
+    "JP": {
+      "country_name": "Japan",
+      "overall_status": "amber",
+      "checklist": [
+        {"item": "PMDA consultation (Phase III oncology)", "status": "complete", "note": "PMDA pre-submission consultation completed. Clinical protocol accepted with conditions.", "estimated_completion_days": 0},
+        {"item": "jRCT trial registration", "status": "complete", "note": "Trial registered in Japan Registry of Clinical Trials.", "estimated_completion_days": 0},
+        {"item": "IRB approval (institutional)", "status": "in_progress", "note": "IRB reviews in progress at 2 Japanese sites; PMDA requires independent IRB approval at each site. Expected 21 days.", "estimated_completion_days": 21},
+        {"item": "CTA execution — Japan-specific clauses", "status": "in_progress", "note": "Subject injury and IP clauses under legal review. Japanese Clinical Trial Act Art. 20 compliance required. Estimated 28 days.", "estimated_completion_days": 28},
+        {"item": "Investigational product import notification", "status": "in_progress", "note": "Import notification to be filed with PMDA after IND equivalent approval. Estimated 14 days.", "estimated_completion_days": 14}
+      ]
+    },
+    "BR": {
+      "country_name": "Brazil",
+      "overall_status": "green",
+      "checklist": [
+        {"item": "ANVISA DEIT submission", "status": "complete", "note": "Submission accepted; authorization granted within standard 90-day window.", "estimated_completion_days": 0},
+        {"item": "CEP/CONEP ethics review", "status": "in_progress", "note": "National ethics committee CONEP review underway. Expected 25 days.", "estimated_completion_days": 25},
+        {"item": "REBEC registration", "status": "complete", "note": "Trial registered in ReBEC.", "estimated_completion_days": 0},
+        {"item": "Site contract execution", "status": "in_progress", "note": "CTA translation and legal review ongoing; 18 days expected.", "estimated_completion_days": 18}
+      ]
+    },
+    "CA": {
+      "country_name": "Canada",
+      "overall_status": "green",
+      "checklist": [
+        {"item": "Health Canada CTA submission", "status": "complete", "note": "30-day review completed; no objection received.", "estimated_completion_days": 0},
+        {"item": "Research Ethics Board (REB) approval", "status": "complete", "note": "Central REB approval obtained.", "estimated_completion_days": 0},
+        {"item": "Site contract execution", "status": "in_progress", "note": "CTA under institutional review; 10 days expected.", "estimated_completion_days": 10}
+      ]
+    },
+    "AU": {
+      "country_name": "Australia",
+      "overall_status": "green",
+      "checklist": [
+        {"item": "TGA CTN scheme notification", "status": "complete", "note": "CTN notification filed; HREC approval pathway active.", "estimated_completion_days": 0},
+        {"item": "HREC ethics approval", "status": "complete", "note": "Lead HREC approval obtained.", "estimated_completion_days": 0},
+        {"item": "Site governance approval (SSA)", "status": "in_progress", "note": "Site-specific assessment in progress at 2 sites; 12 days expected.", "estimated_completion_days": 12}
+      ]
+    },
+    "IN": {
+      "country_name": "India",
+      "overall_status": "amber",
+      "checklist": [
+        {"item": "CDSCO permission (Form CT-04)", "status": "in_progress", "note": "CDSCO review ongoing. Timeline: 30-90 days from submission. Expedited review pathway requested.", "estimated_completion_days": 45},
+        {"item": "IEC ethics committee approval", "status": "in_progress", "note": "Institutional ethics committees under review; 21 days expected.", "estimated_completion_days": 21},
+        {"item": "CTRI registration", "status": "in_progress", "note": "Registration pending CDSCO clearance.", "estimated_completion_days": 50},
+        {"item": "Site contract execution", "status": "in_progress", "note": "CTA translation and regulatory alignment in progress.", "estimated_completion_days": 35}
+      ]
+    },
+    "CN": {
+      "country_name": "China",
+      "overall_status": "amber",
+      "checklist": [
+        {"item": "NMPA IND application", "status": "in_progress", "note": "NMPA 60-day review period active. Bridging data requirement under discussion.", "estimated_completion_days": 40},
+        {"item": "Ethics committee approval (IRB)", "status": "in_progress", "note": "Hospital ethics committees under review. Pending NMPA clearance.", "estimated_completion_days": 55},
+        {"item": "ChiCTR registration", "status": "in_progress", "note": "Registration pending NMPA approval.", "estimated_completion_days": 60},
+        {"item": "Data localisation compliance", "status": "in_progress", "note": "Data export provisions under review for PIPL and CSL compliance.", "estimated_completion_days": 30}
+      ]
+    },
+    "KR": {
+      "country_name": "South Korea",
+      "overall_status": "amber",
+      "checklist": [
+        {"item": "MFDS IND review", "status": "in_progress", "note": "MFDS 30-day review underway. No outstanding queries.", "estimated_completion_days": 15},
+        {"item": "IRB approval", "status": "in_progress", "note": "IRB submissions filed at 2 sites; 18 days expected.", "estimated_completion_days": 18},
+        {"item": "CRIS registration", "status": "in_progress", "note": "Registration pending MFDS clearance.", "estimated_completion_days": 20},
+        {"item": "Site contract execution", "status": "in_progress", "note": "CTA under review; 14 days expected.", "estimated_completion_days": 14}
+      ]
+    }
+  }
+}

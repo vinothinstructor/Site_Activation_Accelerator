@@ -1,0 +1,28 @@
+{
+  "templates": {
+    "oncology_feasibility": "Feasibility analysis complete for {site_count} oncology sites. The portfolio demonstrates strong overall eligibility yield for an advanced NSCLC indication, with the majority of sites exceeding historical enrollment benchmarks for PD-L1-high patient populations. Risk concentration is in geographic diversity — Japan and Brazil sites carry higher screen failure risk but provide essential regional access. Overall program feasibility is assessed as HIGH based on current site capability metrics.",
+    "cardiology_feasibility": "Feasibility analysis complete for {site_count} cardiology sites. The site portfolio reflects solid capability in cardiovascular endpoints, with most sites maintaining established catheterization labs and heart failure clinics aligned to protocol requirements. Recruitment projections are on track for Phase III enrollment timelines. Screen failure risk is moderate given the narrow cardiac function eligibility window. Overall program feasibility is assessed as MODERATE pending resolution of the screen failure risk at two high-volume sites.",
+    "endocrinology_feasibility": "Feasibility analysis complete for {site_count} endocrinology sites. Sites selected carry strong credentials in diabetes and metabolic disease research, with HbA1c monitoring infrastructure validated at all locations. The restricted glycemic eligibility window (HbA1c 7.5–10.5%) may suppress screen-pass rates below network averages. Avacare-affiliated sites have pre-negotiated access to CGM data integrations that reduce protocol-specific monitoring burden. Overall program feasibility is assessed as HIGH.",
+    "neurology_feasibility": "Feasibility analysis complete for {site_count} neurology sites. Site capabilities are well-matched to the protocol's CNS imaging and neuropsychological testing requirements. Two sites carry elevated competition risk due to overlapping Phase II recruitment from a competitor compound in the same indication. The Japan sites bring essential regulatory pathway expertise for PMDA interactions but add complexity to ICF localization. Overall program feasibility is assessed as MODERATE.",
+    "general_feasibility": "Feasibility analysis complete for {site_count} sites across the selected countries. The site portfolio reflects solid operational credentials with a median past trial count above the network average. Key risk factors include geographic spread across regulatory jurisdictions with differing submission timelines, and moderate screen failure rates at several sites. Overall program feasibility is assessed as MODERATE pending the site-level risk flag review."
+  },
+  "selection_rules": [
+    {
+      "if": {"therapeutic_area": "oncology"},
+      "use": "oncology_feasibility"
+    },
+    {
+      "if": {"therapeutic_area": "cardiology"},
+      "use": "cardiology_feasibility"
+    },
+    {
+      "if": {"therapeutic_area": "endocrinology"},
+      "use": "endocrinology_feasibility"
+    },
+    {
+      "if": {"therapeutic_area": "neurology"},
+      "use": "neurology_feasibility"
+    }
+  ],
+  "default": "general_feasibility"
+}

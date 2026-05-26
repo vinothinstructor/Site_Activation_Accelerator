@@ -1,0 +1,85 @@
+# Per-country IRB / ethics committee submission rules.
+#
+# Each country has localization requirements (languages, special provisions)
+# the IRB Agent must produce localized ICFs for.
+#
+# Schema:
+#   languages_required: list of language codes (en, de, fr, pt, ja, etc.)
+#   typical_approval_days: typical IRB approval timeline
+#   submission_status: ready | draft | pending (initial status before agent runs)
+#   special_provisions: country-specific ICF requirements
+#   ethics_body: name of the ethics review body
+#   regulatory_framework: laws/regulations governing ICF content
+
+countries:
+  US:
+    languages_required: ["en"]
+    typical_approval_days: 7
+    submission_status: "ready"
+    ethics_body: "Local IRB (Institutional Review Board)"
+    regulatory_framework: "21 CFR 50 (Informed Consent), 45 CFR 46 (Common Rule)"
+    special_provisions: |
+      Standard US ICF with HIPAA authorization section. Include statement of voluntary participation,
+      risks/benefits balance, financial implications, and contact information for IRB chair and
+      complaint hotline. Reading level should target 8th grade per FDA guidance.
+
+  DE:
+    languages_required: ["en", "de"]
+    typical_approval_days: 10
+    submission_status: "ready"
+    ethics_body: "Ethikkommission (federal state level)"
+    regulatory_framework: "German Medicines Act (AMG), EU CTR Article 28-29, GDPR Article 9(2)(i)"
+    special_provisions: |
+      German-language ICF required for patient-facing version. GDPR-specific data processing
+      consent section with lawful basis (Article 6(1)(f) + Article 9(2)(i)). Include DPO contact.
+      Compensation for trial-related injuries section per AMG §40-42b. Reading level:
+      11th grade German.
+
+  FR:
+    languages_required: ["en", "fr"]
+    typical_approval_days: 10
+    submission_status: "ready"
+    ethics_body: "CPP (Comité de Protection des Personnes)"
+    regulatory_framework: "French Public Health Code Article L1121-1 et seq., EU CTR, Loi Informatique et Libertés"
+    special_provisions: |
+      French-language ICF required (binding version per Toubon Law). CNIL data protection
+      compliance section. Loi Jardé compliance for biomedical research. Include CPP contact
+      details and procedures for withdrawal. Reading level: 4ème (8th grade equivalent French).
+
+  UK:
+    languages_required: ["en"]
+    typical_approval_days: 7
+    submission_status: "ready"
+    ethics_body: "NHS Research Ethics Committee (REC)"
+    regulatory_framework: "UK Policy Framework for Health and Social Care Research, UK GDPR, Mental Capacity Act"
+    special_provisions: |
+      Combined Review Service-compatible ICF format. UK GDPR data processing notice (not EU GDPR
+      post-Brexit). Reference HRA-approved template structure. Include capacity assessment for
+      vulnerable populations per Mental Capacity Act. Reading level: 12-year-old reading age
+      per HRA guidance.
+
+  BR:
+    languages_required: ["en", "pt"]
+    typical_approval_days: 14
+    submission_status: "draft"
+    ethics_body: "CEP (Comitê de Ética em Pesquisa) + CONEP for international trials"
+    regulatory_framework: "CONEP Resolution 466/2012, LGPD"
+    special_provisions: |
+      Portuguese (Brazilian) localization required. CONEP standardized format. LGPD-compliant
+      data processing section with ANPD references. Subject compensation limited to reasonable
+      expenses per Resolution 466/2012 (no inducement payments). Reading level: ensino fundamental
+      (elementary education) level.
+
+  JP:
+    languages_required: ["en", "ja"]
+    typical_approval_days: 21
+    submission_status: "pending"
+    ethics_body: "Site Institutional Review Board + central PMDA review for new compounds"
+    regulatory_framework: "Japanese Clinical Trial Act, GCP Ordinance, Personal Information Protection Act (APPI)"
+    special_provisions: |
+      Japanese-language ICF required with cultural adaptation (not just translation). Reference
+      Japanese Clinical Trial Act Article 20 injury compensation framework explicitly. APPI
+      data protection section. Include explanation of "no-fault compensation" concept (different
+      from Western informed consent norms). Cultural considerations: family involvement in
+      decision-making, indirect language for serious risks. Reading level: tertiary education
+      Japanese.

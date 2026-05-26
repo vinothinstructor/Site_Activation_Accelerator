@@ -1,0 +1,2632 @@
+- site_id: SITE_001
+  name: Louisiana State University Health
+  country: US
+  city: Baltimore
+  principal_investigator: Dr. Paul Ricci
+  therapeutic_areas:
+  - gastroenterology
+  - cardiology
+  - pulmonology
+  - oncology
+  past_trial_count: 16
+  avg_enrollment_performance: 0.65
+  avg_screen_failure_rate: 0.39
+  regulatory_complexity_score: 0.58
+  avacare_network_member: true
+- site_id: SITE_002
+  name: Korea University Anam Hospital
+  country: KR
+  city: Busan
+  principal_investigator: Dr. Hiroshi Dupont
+  therapeutic_areas:
+  - gastroenterology
+  - pulmonology
+  - endocrinology
+  past_trial_count: 15
+  avg_enrollment_performance: 0.6
+  avg_screen_failure_rate: 0.31
+  regulatory_complexity_score: 0.39
+  avacare_network_member: false
+- site_id: SITE_003
+  name: Hospital Universitario Marqués de Valdecilla
+  country: ES
+  city: Barcelona
+  principal_investigator: Dr. Marie Bernard
+  therapeutic_areas:
+  - neurology
+  past_trial_count: 8
+  avg_enrollment_performance: 0.8
+  avg_screen_failure_rate: 0.31
+  regulatory_complexity_score: 0.32
+  avacare_network_member: false
+- site_id: SITE_004
+  name: LMU Klinikum München
+  country: DE
+  city: Munich
+  principal_investigator: Dr. David Choi
+  therapeutic_areas:
+  - immunology
+  past_trial_count: 5
+  avg_enrollment_performance: 0.48
+  avg_screen_failure_rate: 0.53
+  regulatory_complexity_score: 0.84
+  avacare_network_member: true
+- site_id: SITE_005
+  name: Universitätsklinikum Freiburg
+  country: DE
+  city: Frankfurt
+  principal_investigator: Dr. Charles Taylor
+  therapeutic_areas:
+  - cardiology
+  - immunology
+  past_trial_count: 33
+  avg_enrollment_performance: 0.97
+  avg_screen_failure_rate: 0.14
+  regulatory_complexity_score: 0.34
+  avacare_network_member: true
+- site_id: SITE_006
+  name: UCLA Jonsson Comprehensive Cancer Center
+  country: US
+  city: Denver
+  principal_investigator: Dr. Jean-Pierre Wilson
+  therapeutic_areas:
+  - oncology
+  past_trial_count: 64
+  avg_enrollment_performance: 0.99
+  avg_screen_failure_rate: 0.08
+  regulatory_complexity_score: 0.21
+  avacare_network_member: true
+- site_id: SITE_007
+  name: Ohio State University James Cancer Center
+  country: US
+  city: Houston
+  principal_investigator: Dr. Wei Park
+  therapeutic_areas:
+  - pulmonology
+  - cardiology
+  past_trial_count: 12
+  avg_enrollment_performance: 0.33
+  avg_screen_failure_rate: 0.44
+  regulatory_complexity_score: 0.85
+  avacare_network_member: false
+- site_id: SITE_008
+  name: Universitätsklinikum Heidelberg
+  country: DE
+  city: Cologne
+  principal_investigator: Dr. Brigitte Sharma
+  therapeutic_areas:
+  - endocrinology
+  - pulmonology
+  past_trial_count: 10
+  avg_enrollment_performance: 0.41
+  avg_screen_failure_rate: 0.46
+  regulatory_complexity_score: 0.7
+  avacare_network_member: false
+- site_id: SITE_009
+  name: Hôpital Édouard Herriot Lyon
+  country: FR
+  city: Paris
+  principal_investigator: Dr. Linda Li
+  therapeutic_areas:
+  - cardiology
+  - pulmonology
+  - gastroenterology
+  past_trial_count: 11
+  avg_enrollment_performance: 0.6
+  avg_screen_failure_rate: 0.3
+  regulatory_complexity_score: 0.46
+  avacare_network_member: true
+- site_id: SITE_010
+  name: Oregon Health and Science University
+  country: US
+  city: Denver
+  principal_investigator: Dr. Ingrid Thomas
+  therapeutic_areas:
+  - immunology
+  past_trial_count: 9
+  avg_enrollment_performance: 0.76
+  avg_screen_failure_rate: 0.23
+  regulatory_complexity_score: 0.59
+  avacare_network_member: true
+- site_id: SITE_011
+  name: Universitätsklinikum Hamburg-Eppendorf
+  country: DE
+  city: Düsseldorf
+  principal_investigator: Dr. Daniel Kumar
+  therapeutic_areas:
+  - gastroenterology
+  - cardiology
+  - hematology
+  past_trial_count: 60
+  avg_enrollment_performance: 0.96
+  avg_screen_failure_rate: 0.22
+  regulatory_complexity_score: 0.12
+  avacare_network_member: true
+- site_id: SITE_012
+  name: Osaka International Cancer Institute
+  country: JP
+  city: Nagoya
+  principal_investigator: Dr. Brigitte Suzuki
+  therapeutic_areas:
+  - cardiology
+  - neurology
+  - hematology
+  past_trial_count: 14
+  avg_enrollment_performance: 0.83
+  avg_screen_failure_rate: 0.35
+  regulatory_complexity_score: 0.48
+  avacare_network_member: false
+- site_id: SITE_013
+  name: Rhode Island Hospital
+  country: US
+  city: Chicago
+  principal_investigator: Dr. Philippe Thomas
+  therapeutic_areas:
+  - cardiology
+  - neurology
+  - gastroenterology
+  - oncology
+  past_trial_count: 20
+  avg_enrollment_performance: 0.75
+  avg_screen_failure_rate: 0.39
+  regulatory_complexity_score: 0.58
+  avacare_network_member: true
+- site_id: SITE_014
+  name: Istituto Europeo di Oncologia Milano
+  country: IT
+  city: Rome
+  principal_investigator: Dr. Daniel Sánchez
+  therapeutic_areas:
+  - gastroenterology
+  - immunology
+  past_trial_count: 2
+  avg_enrollment_performance: 0.37
+  avg_screen_failure_rate: 0.39
+  regulatory_complexity_score: 0.68
+  avacare_network_member: true
+- site_id: SITE_015
+  name: Oxford University Hospitals NHS Trust
+  country: UK
+  city: Edinburgh
+  principal_investigator: Dr. Brigitte Morrison
+  therapeutic_areas:
+  - gastroenterology
+  - hematology
+  past_trial_count: 19
+  avg_enrollment_performance: 0.55
+  avg_screen_failure_rate: 0.36
+  regulatory_complexity_score: 0.37
+  avacare_network_member: false
+- site_id: SITE_016
+  name: Froedtert Hospital Milwaukee
+  country: US
+  city: Philadelphia
+  principal_investigator: Dr. Yuki Yamamoto
+  therapeutic_areas:
+  - hematology
+  - cardiology
+  - pulmonology
+  past_trial_count: 4
+  avg_enrollment_performance: 0.38
+  avg_screen_failure_rate: 0.37
+  regulatory_complexity_score: 0.87
+  avacare_network_member: true
+- site_id: SITE_017
+  name: Royal Hobart Hospital
+  country: AU
+  city: Melbourne
+  principal_investigator: Dr. Yuki Rossi
+  therapeutic_areas:
+  - neurology
+  past_trial_count: 62
+  avg_enrollment_performance: 0.94
+  avg_screen_failure_rate: 0.13
+  regulatory_complexity_score: 0.23
+  avacare_network_member: true
+- site_id: SITE_018
+  name: Memorial Hermann Texas Medical Center
+  country: US
+  city: Philadelphia
+  principal_investigator: Dr. David Martínez
+  therapeutic_areas:
+  - neurology
+  past_trial_count: 38
+  avg_enrollment_performance: 0.93
+  avg_screen_failure_rate: 0.19
+  regulatory_complexity_score: 0.38
+  avacare_network_member: false
+- site_id: SITE_019
+  name: Yonsei University Severance Hospital
+  country: KR
+  city: Incheon
+  principal_investigator: Dr. Philippe Gupta
+  therapeutic_areas:
+  - pulmonology
+  - cardiology
+  - neurology
+  past_trial_count: 64
+  avg_enrollment_performance: 0.95
+  avg_screen_failure_rate: 0.22
+  regulatory_complexity_score: 0.28
+  avacare_network_member: true
+- site_id: SITE_020
+  name: Hospital das Clínicas UFMG
+  country: BR
+  city: Curitiba
+  principal_investigator: Dr. Margaret Oliveira
+  therapeutic_areas:
+  - gastroenterology
+  - pulmonology
+  past_trial_count: 19
+  avg_enrollment_performance: 0.71
+  avg_screen_failure_rate: 0.33
+  regulatory_complexity_score: 0.34
+  avacare_network_member: false
+- site_id: SITE_021
+  name: Santa Casa de Porto Alegre
+  country: BR
+  city: Belo Horizonte
+  principal_investigator: Dr. Jennifer Fischer
+  therapeutic_areas:
+  - rheumatology
+  - endocrinology
+  - oncology
+  past_trial_count: 61
+  avg_enrollment_performance: 0.93
+  avg_screen_failure_rate: 0.18
+  regulatory_complexity_score: 0.26
+  avacare_network_member: true
+- site_id: SITE_022
+  name: Universitätsklinikum Erlangen
+  country: DE
+  city: Frankfurt
+  principal_investigator: Dr. Michael Ricci
+  therapeutic_areas:
+  - gastroenterology
+  - immunology
+  past_trial_count: 19
+  avg_enrollment_performance: 0.71
+  avg_screen_failure_rate: 0.4
+  regulatory_complexity_score: 0.32
+  avacare_network_member: true
+- site_id: SITE_023
+  name: Universitätsklinikum Mainz
+  country: DE
+  city: Hamburg
+  principal_investigator: Dr. Margaret Esposito
+  therapeutic_areas:
+  - rheumatology
+  - pulmonology
+  - infectious_disease
+  past_trial_count: 21
+  avg_enrollment_performance: 0.58
+  avg_screen_failure_rate: 0.3
+  regulatory_complexity_score: 0.58
+  avacare_network_member: true
+- site_id: SITE_024
+  name: Northwestern Memorial Hospital
+  country: US
+  city: San Francisco
+  principal_investigator: Dr. Claire Kim
+  therapeutic_areas:
+  - rheumatology
+  past_trial_count: 2
+  avg_enrollment_performance: 0.25
+  avg_screen_failure_rate: 0.38
+  regulatory_complexity_score: 0.8
+  avacare_network_member: false
+- site_id: SITE_025
+  name: Policlinico Gemelli Roma
+  country: IT
+  city: Naples
+  principal_investigator: Dr. William Laurent
+  therapeutic_areas:
+  - cardiology
+  past_trial_count: 10
+  avg_enrollment_performance: 0.38
+  avg_screen_failure_rate: 0.58
+  regulatory_complexity_score: 0.53
+  avacare_network_member: false
+- site_id: SITE_026
+  name: Houston Methodist Hospital
+  country: US
+  city: San Francisco
+  principal_investigator: Dr. Brigitte Caldwell
+  therapeutic_areas:
+  - cardiology
+  past_trial_count: 30
+  avg_enrollment_performance: 0.62
+  avg_screen_failure_rate: 0.3
+  regulatory_complexity_score: 0.45
+  avacare_network_member: true
+- site_id: SITE_027
+  name: UT Southwestern Medical Center
+  country: US
+  city: Philadelphia
+  principal_investigator: Dr. Michael Brown
+  therapeutic_areas:
+  - endocrinology
+  - cardiology
+  - pulmonology
+  past_trial_count: 11
+  avg_enrollment_performance: 0.21
+  avg_screen_failure_rate: 0.39
+  regulatory_complexity_score: 0.89
+  avacare_network_member: true
+- site_id: SITE_028
+  name: University of Pittsburgh Medical Center
+  country: US
+  city: Los Angeles
+  principal_investigator: Dr. William Schneider
+  therapeutic_areas:
+  - cardiology
+  past_trial_count: 27
+  avg_enrollment_performance: 0.73
+  avg_screen_failure_rate: 0.28
+  regulatory_complexity_score: 0.6
+  avacare_network_member: true
+- site_id: SITE_029
+  name: Manchester University NHS Trust
+  country: UK
+  city: Leeds
+  principal_investigator: Dr. Priya Sánchez
+  therapeutic_areas:
+  - rheumatology
+  - pulmonology
+  past_trial_count: 11
+  avg_enrollment_performance: 0.25
+  avg_screen_failure_rate: 0.43
+  regulatory_complexity_score: 0.69
+  avacare_network_member: false
+- site_id: SITE_030
+  name: Universitätsklinikum Bonn
+  country: DE
+  city: Stuttgart
+  principal_investigator: Dr. Carlos Fischer
+  therapeutic_areas:
+  - hematology
+  - rheumatology
+  - immunology
+  past_trial_count: 30
+  avg_enrollment_performance: 0.96
+  avg_screen_failure_rate: 0.17
+  regulatory_complexity_score: 0.2
+  avacare_network_member: true
+- site_id: SITE_031
+  name: Tokyo University Hospital
+  country: JP
+  city: Nagoya
+  principal_investigator: Dr. Friedrich Anderson
+  therapeutic_areas:
+  - hematology
+  - oncology
+  past_trial_count: 24
+  avg_enrollment_performance: 0.69
+  avg_screen_failure_rate: 0.32
+  regulatory_complexity_score: 0.34
+  avacare_network_member: true
+- site_id: SITE_032
+  name: Universitätsklinikum Leipzig
+  country: DE
+  city: Munich
+  principal_investigator: Dr. William Weber
+  therapeutic_areas:
+  - cardiology
+  past_trial_count: 45
+  avg_enrollment_performance: 0.97
+  avg_screen_failure_rate: 0.14
+  regulatory_complexity_score: 0.1
+  avacare_network_member: true
+- site_id: SITE_033
+  name: University of Iowa Hospitals
+  country: US
+  city: New York
+  principal_investigator: Dr. Akiko Thomas
+  therapeutic_areas:
+  - pulmonology
+  past_trial_count: 76
+  avg_enrollment_performance: 0.92
+  avg_screen_failure_rate: 0.18
+  regulatory_complexity_score: 0.26
+  avacare_network_member: true
+- site_id: SITE_034
+  name: Toronto General Hospital
+  country: CA
+  city: Calgary
+  principal_investigator: Dr. Philippe Laurent
+  therapeutic_areas:
+  - gastroenterology
+  - oncology
+  past_trial_count: 6
+  avg_enrollment_performance: 0.32
+  avg_screen_failure_rate: 0.54
+  regulatory_complexity_score: 0.68
+  avacare_network_member: true
+- site_id: SITE_035
+  name: Allegheny Health Network Cancer Institute
+  country: US
+  city: Seattle
+  principal_investigator: Dr. James Gupta
+  therapeutic_areas:
+  - infectious_disease
+  - pulmonology
+  past_trial_count: 4
+  avg_enrollment_performance: 0.43
+  avg_screen_failure_rate: 0.5
+  regulatory_complexity_score: 0.62
+  avacare_network_member: false
+- site_id: SITE_036
+  name: Ajou University Hospital Suwon
+  country: KR
+  city: Busan
+  principal_investigator: Dr. Andrew Taylor
+  therapeutic_areas:
+  - infectious_disease
+  - oncology
+  past_trial_count: 61
+  avg_enrollment_performance: 0.91
+  avg_screen_failure_rate: 0.19
+  regulatory_complexity_score: 0.22
+  avacare_network_member: true
+- site_id: SITE_037
+  name: University of Illinois Hospital
+  country: US
+  city: Baltimore
+  principal_investigator: Dr. Thomas Martinez
+  therapeutic_areas:
+  - infectious_disease
+  - pulmonology
+  past_trial_count: 11
+  avg_enrollment_performance: 0.85
+  avg_screen_failure_rate: 0.37
+  regulatory_complexity_score: 0.37
+  avacare_network_member: true
+- site_id: SITE_038
+  name: Klinikum der Universität München
+  country: DE
+  city: Munich
+  principal_investigator: Dr. Carlos Müller
+  therapeutic_areas:
+  - endocrinology
+  past_trial_count: 9
+  avg_enrollment_performance: 0.4
+  avg_screen_failure_rate: 0.59
+  regulatory_complexity_score: 0.89
+  avacare_network_member: true
+- site_id: SITE_039
+  name: Manipal Hospitals Bangalore
+  country: IN
+  city: Hyderabad
+  principal_investigator: Dr. Kenji Tanaka
+  therapeutic_areas:
+  - immunology
+  past_trial_count: 11
+  avg_enrollment_performance: 0.37
+  avg_screen_failure_rate: 0.55
+  regulatory_complexity_score: 0.64
+  avacare_network_member: true
+- site_id: SITE_040
+  name: Istituto Nazionale Tumori Napoli
+  country: IT
+  city: Turin
+  principal_investigator: Dr. Friedrich Williams
+  therapeutic_areas:
+  - immunology
+  past_trial_count: 22
+  avg_enrollment_performance: 0.66
+  avg_screen_failure_rate: 0.31
+  regulatory_complexity_score: 0.54
+  avacare_network_member: true
+- site_id: SITE_041
+  name: BC Cancer Vancouver
+  country: CA
+  city: Vancouver
+  principal_investigator: Dr. Giovanni Watanabe
+  therapeutic_areas:
+  - infectious_disease
+  past_trial_count: 8
+  avg_enrollment_performance: 0.23
+  avg_screen_failure_rate: 0.65
+  regulatory_complexity_score: 0.73
+  avacare_network_member: false
+- site_id: SITE_042
+  name: University of Alabama at Birmingham Hospital
+  country: US
+  city: Philadelphia
+  principal_investigator: Dr. Jennifer Müller
+  therapeutic_areas:
+  - endocrinology
+  - cardiology
+  past_trial_count: 25
+  avg_enrollment_performance: 0.64
+  avg_screen_failure_rate: 0.39
+  regulatory_complexity_score: 0.31
+  avacare_network_member: true
+- site_id: SITE_043
+  name: Osaka University Hospital
+  country: JP
+  city: Sapporo
+  principal_investigator: Dr. Mei Patel
+  therapeutic_areas:
+  - endocrinology
+  - infectious_disease
+  past_trial_count: 19
+  avg_enrollment_performance: 0.82
+  avg_screen_failure_rate: 0.28
+  regulatory_complexity_score: 0.59
+  avacare_network_member: true
+- site_id: SITE_044
+  name: Shanghai Ruijin Hospital
+  country: CN
+  city: Shanghai
+  principal_investigator: Dr. Charles Laurent
+  therapeutic_areas:
+  - infectious_disease
+  - endocrinology
+  - neurology
+  past_trial_count: 12
+  avg_enrollment_performance: 0.36
+  avg_screen_failure_rate: 0.42
+  regulatory_complexity_score: 0.59
+  avacare_network_member: true
+- site_id: SITE_045
+  name: Monash Medical Centre Melbourne
+  country: AU
+  city: Sydney
+  principal_investigator: Dr. Sarah Jung
+  therapeutic_areas:
+  - cardiology
+  - neurology
+  past_trial_count: 21
+  avg_enrollment_performance: 0.72
+  avg_screen_failure_rate: 0.27
+  regulatory_complexity_score: 0.59
+  avacare_network_member: false
+- site_id: SITE_046
+  name: Royal North Shore Hospital Sydney
+  country: AU
+  city: Melbourne
+  principal_investigator: Dr. Kevin Watanabe
+  therapeutic_areas:
+  - gastroenterology
+  - immunology
+  past_trial_count: 29
+  avg_enrollment_performance: 0.96
+  avg_screen_failure_rate: 0.17
+  regulatory_complexity_score: 0.19
+  avacare_network_member: true
+- site_id: SITE_047
+  name: Medical University of South Carolina
+  country: US
+  city: Boston
+  principal_investigator: Dr. Patricia Suzuki
+  therapeutic_areas:
+  - gastroenterology
+  - rheumatology
+  - oncology
+  past_trial_count: 25
+  avg_enrollment_performance: 0.62
+  avg_screen_failure_rate: 0.23
+  regulatory_complexity_score: 0.3
+  avacare_network_member: false
+- site_id: SITE_048
+  name: Cancer Institute Hospital of JFCR Tokyo
+  country: JP
+  city: Osaka
+  principal_investigator: Dr. Paul Patel
+  therapeutic_areas:
+  - hematology
+  - cardiology
+  past_trial_count: 3
+  avg_enrollment_performance: 0.5
+  avg_screen_failure_rate: 0.36
+  regulatory_complexity_score: 0.67
+  avacare_network_member: true
+- site_id: SITE_049
+  name: Kyushu University Hospital
+  country: JP
+  city: Fukuoka
+  principal_investigator: Dr. Andrew Miller
+  therapeutic_areas:
+  - infectious_disease
+  - endocrinology
+  past_trial_count: 8
+  avg_enrollment_performance: 0.72
+  avg_screen_failure_rate: 0.29
+  regulatory_complexity_score: 0.41
+  avacare_network_member: true
+- site_id: SITE_050
+  name: CHU de Nantes
+  country: FR
+  city: Toulouse
+  principal_investigator: Dr. Stefan Rossi
+  therapeutic_areas:
+  - pulmonology
+  - oncology
+  past_trial_count: 6
+  avg_enrollment_performance: 0.42
+  avg_screen_failure_rate: 0.6
+  regulatory_complexity_score: 0.54
+  avacare_network_member: true
+- site_id: SITE_051
+  name: Cancer Hospital Chinese Academy of Medical Sciences
+  country: CN
+  city: Shenzhen
+  principal_investigator: Dr. Paul Kim
+  therapeutic_areas:
+  - cardiology
+  - oncology
+  past_trial_count: 6
+  avg_enrollment_performance: 0.42
+  avg_screen_failure_rate: 0.57
+  regulatory_complexity_score: 0.64
+  avacare_network_member: true
+- site_id: SITE_052
+  name: AC Camargo Cancer Center São Paulo
+  country: BR
+  city: São Paulo
+  principal_investigator: Dr. Michael Li
+  therapeutic_areas:
+  - cardiology
+  - hematology
+  past_trial_count: 3
+  avg_enrollment_performance: 0.21
+  avg_screen_failure_rate: 0.47
+  regulatory_complexity_score: 0.81
+  avacare_network_member: true
+- site_id: SITE_053
+  name: University of Arizona Cancer Center
+  country: US
+  city: Seattle
+  principal_investigator: Dr. Philippe Thomas
+  therapeutic_areas:
+  - rheumatology
+  past_trial_count: 26
+  avg_enrollment_performance: 0.73
+  avg_screen_failure_rate: 0.29
+  regulatory_complexity_score: 0.49
+  avacare_network_member: false
+- site_id: SITE_054
+  name: King George's Medical University Lucknow
+  country: IN
+  city: Chennai
+  principal_investigator: Dr. Andrew Souza
+  therapeutic_areas:
+  - endocrinology
+  past_trial_count: 9
+  avg_enrollment_performance: 0.46
+  avg_screen_failure_rate: 0.35
+  regulatory_complexity_score: 0.87
+  avacare_network_member: true
+- site_id: SITE_055
+  name: Kumamoto University Hospital
+  country: JP
+  city: Nagoya
+  principal_investigator: Dr. Ingrid Gupta
+  therapeutic_areas:
+  - neurology
+  - gastroenterology
+  past_trial_count: 28
+  avg_enrollment_performance: 0.78
+  avg_screen_failure_rate: 0.34
+  regulatory_complexity_score: 0.54
+  avacare_network_member: true
+- site_id: SITE_056
+  name: Apollo Hospitals Chennai
+  country: IN
+  city: New Delhi
+  principal_investigator: Dr. Emily Suzuki
+  therapeutic_areas:
+  - hematology
+  - cardiology
+  past_trial_count: 6
+  avg_enrollment_performance: 0.4
+  avg_screen_failure_rate: 0.49
+  regulatory_complexity_score: 0.62
+  avacare_network_member: false
+- site_id: SITE_057
+  name: UVA Cancer Center
+  country: US
+  city: Boston
+  principal_investigator: Dr. Marie López
+  therapeutic_areas:
+  - endocrinology
+  - hematology
+  - gastroenterology
+  past_trial_count: 2
+  avg_enrollment_performance: 0.26
+  avg_screen_failure_rate: 0.64
+  regulatory_complexity_score: 0.84
+  avacare_network_member: true
+- site_id: SITE_058
+  name: University of Michigan Rogel Cancer Center
+  country: US
+  city: Baltimore
+  principal_investigator: Dr. Daniel Dupont
+  therapeutic_areas:
+  - cardiology
+  past_trial_count: 21
+  avg_enrollment_performance: 0.74
+  avg_screen_failure_rate: 0.22
+  regulatory_complexity_score: 0.35
+  avacare_network_member: true
+- site_id: SITE_059
+  name: Princess Alexandra Hospital Brisbane
+  country: AU
+  city: Sydney
+  principal_investigator: Dr. Stefan Johnson
+  therapeutic_areas:
+  - infectious_disease
+  past_trial_count: 36
+  avg_enrollment_performance: 0.87
+  avg_screen_failure_rate: 0.23
+  regulatory_complexity_score: 0.21
+  avacare_network_member: false
+- site_id: SITE_060
+  name: Pusan National University Hospital
+  country: KR
+  city: Incheon
+  principal_investigator: Dr. Hans Lee
+  therapeutic_areas:
+  - gastroenterology
+  past_trial_count: 44
+  avg_enrollment_performance: 0.97
+  avg_screen_failure_rate: 0.21
+  regulatory_complexity_score: 0.36
+  avacare_network_member: false
+- site_id: SITE_061
+  name: MD Anderson Cancer Center
+  country: US
+  city: Philadelphia
+  principal_investigator: Dr. Linda Martínez
+  therapeutic_areas:
+  - pulmonology
+  - endocrinology
+  - hematology
+  past_trial_count: 16
+  avg_enrollment_performance: 0.66
+  avg_screen_failure_rate: 0.25
+  regulatory_complexity_score: 0.56
+  avacare_network_member: true
+- site_id: SITE_062
+  name: Centro di Riferimento Oncologico Aviano
+  country: IT
+  city: Naples
+  principal_investigator: Dr. William Fischer
+  therapeutic_areas:
+  - pulmonology
+  - endocrinology
+  past_trial_count: 49
+  avg_enrollment_performance: 0.96
+  avg_screen_failure_rate: 0.17
+  regulatory_complexity_score: 0.37
+  avacare_network_member: true
+- site_id: SITE_063
+  name: Hospital Vall d'Hebron Barcelona
+  country: ES
+  city: Seville
+  principal_investigator: Dr. Yuki Brown
+  therapeutic_areas:
+  - rheumatology
+  - cardiology
+  past_trial_count: 17
+  avg_enrollment_performance: 0.62
+  avg_screen_failure_rate: 0.22
+  regulatory_complexity_score: 0.58
+  avacare_network_member: true
+- site_id: SITE_064
+  name: Akita University Hospital
+  country: JP
+  city: Sapporo
+  principal_investigator: Dr. Barbara Brown
+  therapeutic_areas:
+  - immunology
+  past_trial_count: 21
+  avg_enrollment_performance: 0.74
+  avg_screen_failure_rate: 0.21
+  regulatory_complexity_score: 0.4
+  avacare_network_member: false
+- site_id: SITE_065
+  name: Cambridge University Hospitals NHS Trust
+  country: UK
+  city: Manchester
+  principal_investigator: Dr. William Martinez
+  therapeutic_areas:
+  - gastroenterology
+  - hematology
+  - neurology
+  past_trial_count: 7
+  avg_enrollment_performance: 0.31
+  avg_screen_failure_rate: 0.44
+  regulatory_complexity_score: 0.9
+  avacare_network_member: false
+- site_id: SITE_066
+  name: Nagoya University Hospital
+  country: JP
+  city: Tokyo
+  principal_investigator: Dr. Yuki Esposito
+  therapeutic_areas:
+  - neurology
+  past_trial_count: 8
+  avg_enrollment_performance: 0.2
+  avg_screen_failure_rate: 0.47
+  regulatory_complexity_score: 0.8
+  avacare_network_member: true
+- site_id: SITE_067
+  name: Mayo Clinic Rochester
+  country: US
+  city: Los Angeles
+  principal_investigator: Dr. Isabel Patel
+  therapeutic_areas:
+  - immunology
+  past_trial_count: 26
+  avg_enrollment_performance: 0.57
+  avg_screen_failure_rate: 0.38
+  regulatory_complexity_score: 0.56
+  avacare_network_member: false
+- site_id: SITE_068
+  name: Fukuoka University Hospital
+  country: JP
+  city: Osaka
+  principal_investigator: Dr. Patricia Bernard
+  therapeutic_areas:
+  - hematology
+  - rheumatology
+  past_trial_count: 1
+  avg_enrollment_performance: 0.44
+  avg_screen_failure_rate: 0.44
+  regulatory_complexity_score: 0.84
+  avacare_network_member: true
+- site_id: SITE_069
+  name: University of Minnesota Medical Center
+  country: US
+  city: Philadelphia
+  principal_investigator: Dr. Hans Anderson
+  therapeutic_areas:
+  - infectious_disease
+  past_trial_count: 11
+  avg_enrollment_performance: 0.58
+  avg_screen_failure_rate: 0.33
+  regulatory_complexity_score: 0.43
+  avacare_network_member: false
+- site_id: SITE_070
+  name: Memorial Sloan Kettering
+  country: US
+  city: Baltimore
+  principal_investigator: Dr. William Smith
+  therapeutic_areas:
+  - neurology
+  - infectious_disease
+  past_trial_count: 27
+  avg_enrollment_performance: 0.61
+  avg_screen_failure_rate: 0.36
+  regulatory_complexity_score: 0.5
+  avacare_network_member: false
+- site_id: SITE_071
+  name: Hôpital Européen Georges-Pompidou
+  country: FR
+  city: Strasbourg
+  principal_investigator: Dr. Mei Liu
+  therapeutic_areas:
+  - gastroenterology
+  - endocrinology
+  - pulmonology
+  past_trial_count: 16
+  avg_enrollment_performance: 0.69
+  avg_screen_failure_rate: 0.33
+  regulatory_complexity_score: 0.48
+  avacare_network_member: true
+- site_id: SITE_072
+  name: Cleveland Clinic
+  country: US
+  city: Houston
+  principal_investigator: Dr. Stefan Rossi
+  therapeutic_areas:
+  - oncology
+  past_trial_count: 66
+  avg_enrollment_performance: 0.34
+  avg_screen_failure_rate: 0.37
+  regulatory_complexity_score: 0.69
+  avacare_network_member: false
+- site_id: SITE_073
+  name: Mayo Clinic Scottsdale
+  country: US
+  city: Philadelphia
+  principal_investigator: Dr. Wei Yamamoto
+  therapeutic_areas:
+  - pulmonology
+  past_trial_count: 7
+  avg_enrollment_performance: 0.25
+  avg_screen_failure_rate: 0.37
+  regulatory_complexity_score: 0.64
+  avacare_network_member: true
+- site_id: SITE_074
+  name: University of New Mexico Cancer Center
+  country: US
+  city: Los Angeles
+  principal_investigator: Dr. Margaret Li
+  therapeutic_areas:
+  - oncology
+  - endocrinology
+  - rheumatology
+  past_trial_count: 67
+  avg_enrollment_performance: 1.0
+  avg_screen_failure_rate: 0.13
+  regulatory_complexity_score: 0.22
+  avacare_network_member: false
+- site_id: SITE_075
+  name: Institut Curie Paris
+  country: FR
+  city: Toulouse
+  principal_investigator: Dr. Kenji Sánchez
+  therapeutic_areas:
+  - hematology
+  - endocrinology
+  - rheumatology
+  past_trial_count: 27
+  avg_enrollment_performance: 0.63
+  avg_screen_failure_rate: 0.37
+  regulatory_complexity_score: 0.56
+  avacare_network_member: true
+- site_id: SITE_076
+  name: Bristol Haematology and Oncology Centre
+  country: UK
+  city: London
+  principal_investigator: Dr. Jennifer Morrison
+  therapeutic_areas:
+  - immunology
+  - neurology
+  past_trial_count: 17
+  avg_enrollment_performance: 0.58
+  avg_screen_failure_rate: 0.26
+  regulatory_complexity_score: 0.34
+  avacare_network_member: false
+- site_id: SITE_077
+  name: Institut Gustave Roussy
+  country: FR
+  city: Bordeaux
+  principal_investigator: Dr. Emily Caldwell
+  therapeutic_areas:
+  - neurology
+  past_trial_count: 33
+  avg_enrollment_performance: 0.92
+  avg_screen_failure_rate: 0.16
+  regulatory_complexity_score: 0.21
+  avacare_network_member: true
+- site_id: SITE_078
+  name: Hôpital Bichat Paris
+  country: FR
+  city: Marseille
+  principal_investigator: Dr. Stefan Garcia
+  therapeutic_areas:
+  - hematology
+  past_trial_count: 19
+  avg_enrollment_performance: 0.71
+  avg_screen_failure_rate: 0.23
+  regulatory_complexity_score: 0.58
+  avacare_network_member: true
+- site_id: SITE_079
+  name: City of Hope Comprehensive Cancer Center
+  country: US
+  city: Philadelphia
+  principal_investigator: Dr. Raj Chen
+  therapeutic_areas:
+  - gastroenterology
+  - neurology
+  - endocrinology
+  - oncology
+  past_trial_count: 15
+  avg_enrollment_performance: 0.65
+  avg_screen_failure_rate: 0.36
+  regulatory_complexity_score: 0.5
+  avacare_network_member: true
+- site_id: SITE_080
+  name: Roswell Park Comprehensive Cancer Center
+  country: US
+  city: Boston
+  principal_investigator: Dr. Sarah Yamamoto
+  therapeutic_areas:
+  - neurology
+  past_trial_count: 41
+  avg_enrollment_performance: 0.99
+  avg_screen_failure_rate: 0.17
+  regulatory_complexity_score: 0.33
+  avacare_network_member: true
+- site_id: SITE_081
+  name: University College London Hospital
+  country: UK
+  city: London
+  principal_investigator: Dr. Stefan Ferrari
+  therapeutic_areas:
+  - neurology
+  - rheumatology
+  - oncology
+  past_trial_count: 23
+  avg_enrollment_performance: 0.8
+  avg_screen_failure_rate: 0.35
+  regulatory_complexity_score: 0.43
+  avacare_network_member: false
+- site_id: SITE_082
+  name: USC Norris Comprehensive Cancer Center
+  country: US
+  city: Philadelphia
+  principal_investigator: Dr. Lisa Lee
+  therapeutic_areas:
+  - oncology
+  - cardiology
+  past_trial_count: 65
+  avg_enrollment_performance: 0.7
+  avg_screen_failure_rate: 0.31
+  regulatory_complexity_score: 0.33
+  avacare_network_member: true
+- site_id: SITE_083
+  name: Royal Liverpool University Hospital
+  country: UK
+  city: Leeds
+  principal_investigator: Dr. James Laurent
+  therapeutic_areas:
+  - immunology
+  - pulmonology
+  past_trial_count: 25
+  avg_enrollment_performance: 0.66
+  avg_screen_failure_rate: 0.39
+  regulatory_complexity_score: 0.45
+  avacare_network_member: false
+- site_id: SITE_084
+  name: Montefiore Medical Center
+  country: US
+  city: Baltimore
+  principal_investigator: Dr. Michael Choi
+  therapeutic_areas:
+  - neurology
+  - pulmonology
+  - cardiology
+  - oncology
+  past_trial_count: 6
+  avg_enrollment_performance: 0.54
+  avg_screen_failure_rate: 0.36
+  regulatory_complexity_score: 0.58
+  avacare_network_member: true
+- site_id: SITE_085
+  name: Peking University Cancer Hospital
+  country: CN
+  city: Chengdu
+  principal_investigator: Dr. David Watanabe
+  therapeutic_areas:
+  - immunology
+  past_trial_count: 12
+  avg_enrollment_performance: 0.71
+  avg_screen_failure_rate: 0.28
+  regulatory_complexity_score: 0.54
+  avacare_network_member: false
+- site_id: SITE_086
+  name: Thomas Jefferson University Hospital
+  country: US
+  city: Philadelphia
+  principal_investigator: Dr. Barbara Watanabe
+  therapeutic_areas:
+  - immunology
+  past_trial_count: 12
+  avg_enrollment_performance: 0.44
+  avg_screen_failure_rate: 0.41
+  regulatory_complexity_score: 0.69
+  avacare_network_member: false
+- site_id: SITE_087
+  name: Cedars-Sinai Cedars Cancer Center
+  country: US
+  city: Denver
+  principal_investigator: Dr. Wei Yamamoto
+  therapeutic_areas:
+  - immunology
+  - cardiology
+  - oncology
+  past_trial_count: 29
+  avg_enrollment_performance: 0.69
+  avg_screen_failure_rate: 0.35
+  regulatory_complexity_score: 0.5
+  avacare_network_member: true
+- site_id: SITE_088
+  name: Hospital de Clínicas de Porto Alegre
+  country: BR
+  city: São Paulo
+  principal_investigator: Dr. Linda Johnson
+  therapeutic_areas:
+  - cardiology
+  past_trial_count: 9
+  avg_enrollment_performance: 0.81
+  avg_screen_failure_rate: 0.25
+  regulatory_complexity_score: 0.42
+  avacare_network_member: true
+- site_id: SITE_089
+  name: Banner MD Anderson Cancer Center
+  country: US
+  city: Boston
+  principal_investigator: Dr. Jennifer Tanaka
+  therapeutic_areas:
+  - immunology
+  - infectious_disease
+  - endocrinology
+  past_trial_count: 18
+  avg_enrollment_performance: 0.68
+  avg_screen_failure_rate: 0.35
+  regulatory_complexity_score: 0.41
+  avacare_network_member: true
+- site_id: SITE_090
+  name: Chiba Cancer Center
+  country: JP
+  city: Kyoto
+  principal_investigator: Dr. Claire Müller
+  therapeutic_areas:
+  - immunology
+  past_trial_count: 12
+  avg_enrollment_performance: 0.54
+  avg_screen_failure_rate: 0.58
+  regulatory_complexity_score: 0.58
+  avacare_network_member: true
+- site_id: SITE_091
+  name: West Virginia University Cancer Institute
+  country: US
+  city: Houston
+  principal_investigator: Dr. Emily Zhang
+  therapeutic_areas:
+  - immunology
+  past_trial_count: 80
+  avg_enrollment_performance: 0.88
+  avg_screen_failure_rate: 0.17
+  regulatory_complexity_score: 0.38
+  avacare_network_member: true
+- site_id: SITE_092
+  name: Tom Baker Cancer Centre Calgary
+  country: CA
+  city: Montreal
+  principal_investigator: Dr. Kenji Gupta
+  therapeutic_areas:
+  - rheumatology
+  past_trial_count: 12
+  avg_enrollment_performance: 0.6
+  avg_screen_failure_rate: 0.28
+  regulatory_complexity_score: 0.38
+  avacare_network_member: false
+- site_id: SITE_093
+  name: Leeds Teaching Hospitals NHS Trust
+  country: UK
+  city: Birmingham
+  principal_investigator: Dr. Claire Brown
+  therapeutic_areas:
+  - neurology
+  past_trial_count: 9
+  avg_enrollment_performance: 0.82
+  avg_screen_failure_rate: 0.34
+  regulatory_complexity_score: 0.42
+  avacare_network_member: false
+- site_id: SITE_094
+  name: Johns Hopkins Hospital
+  country: US
+  city: New York
+  principal_investigator: Dr. Hiroshi Suzuki
+  therapeutic_areas:
+  - infectious_disease
+  - cardiology
+  past_trial_count: 29
+  avg_enrollment_performance: 0.99
+  avg_screen_failure_rate: 0.13
+  regulatory_complexity_score: 0.33
+  avacare_network_member: false
+- site_id: SITE_095
+  name: Hunan Cancer Hospital
+  country: CN
+  city: Beijing
+  principal_investigator: Dr. Isabel Costa
+  therapeutic_areas:
+  - rheumatology
+  - hematology
+  past_trial_count: 77
+  avg_enrollment_performance: 0.88
+  avg_screen_failure_rate: 0.12
+  regulatory_complexity_score: 0.31
+  avacare_network_member: false
+- site_id: SITE_096
+  name: Policlinico Umberto I Roma
+  country: IT
+  city: Rome
+  principal_investigator: Dr. Linda Sánchez
+  therapeutic_areas:
+  - endocrinology
+  - rheumatology
+  - immunology
+  past_trial_count: 53
+  avg_enrollment_performance: 0.92
+  avg_screen_failure_rate: 0.16
+  regulatory_complexity_score: 0.33
+  avacare_network_member: true
+- site_id: SITE_097
+  name: Institut Paoli-Calmettes Marseille
+  country: FR
+  city: Marseille
+  principal_investigator: Dr. Andrew Sánchez
+  therapeutic_areas:
+  - cardiology
+  - hematology
+  - rheumatology
+  past_trial_count: 23
+  avg_enrollment_performance: 0.63
+  avg_screen_failure_rate: 0.33
+  regulatory_complexity_score: 0.48
+  avacare_network_member: false
+- site_id: SITE_098
+  name: UC San Diego Moores Cancer Center
+  country: US
+  city: Baltimore
+  principal_investigator: Dr. Yuki Romano
+  therapeutic_areas:
+  - endocrinology
+  - hematology
+  - gastroenterology
+  past_trial_count: 27
+  avg_enrollment_performance: 0.85
+  avg_screen_failure_rate: 0.21
+  regulatory_complexity_score: 0.43
+  avacare_network_member: true
+- site_id: SITE_099
+  name: Hospital Clínic Barcelona
+  country: ES
+  city: Bilbao
+  principal_investigator: Dr. Daniel Ferrari
+  therapeutic_areas:
+  - pulmonology
+  past_trial_count: 5
+  avg_enrollment_performance: 0.39
+  avg_screen_failure_rate: 0.54
+  regulatory_complexity_score: 0.69
+  avacare_network_member: true
+- site_id: SITE_100
+  name: Shizuoka Cancer Center
+  country: JP
+  city: Sapporo
+  principal_investigator: Dr. Lisa Wang
+  therapeutic_areas:
+  - infectious_disease
+  - hematology
+  - rheumatology
+  past_trial_count: 12
+  avg_enrollment_performance: 0.47
+  avg_screen_failure_rate: 0.52
+  regulatory_complexity_score: 0.52
+  avacare_network_member: false
+- site_id: SITE_101
+  name: London Regional Cancer Program
+  country: CA
+  city: Calgary
+  principal_investigator: Dr. Jean-Pierre Park
+  therapeutic_areas:
+  - endocrinology
+  past_trial_count: 26
+  avg_enrollment_performance: 0.58
+  avg_screen_failure_rate: 0.31
+  regulatory_complexity_score: 0.6
+  avacare_network_member: false
+- site_id: SITE_102
+  name: Duke Cancer Institute
+  country: US
+  city: Denver
+  principal_investigator: Dr. Marie Morrison
+  therapeutic_areas:
+  - infectious_disease
+  - hematology
+  - pulmonology
+  past_trial_count: 26
+  avg_enrollment_performance: 0.82
+  avg_screen_failure_rate: 0.24
+  regulatory_complexity_score: 0.43
+  avacare_network_member: true
+- site_id: SITE_103
+  name: Rutgers Cancer Institute of New Jersey
+  country: US
+  city: San Francisco
+  principal_investigator: Dr. Michael Caldwell
+  therapeutic_areas:
+  - infectious_disease
+  past_trial_count: 12
+  avg_enrollment_performance: 0.4
+  avg_screen_failure_rate: 0.38
+  regulatory_complexity_score: 0.86
+  avacare_network_member: true
+- site_id: SITE_104
+  name: Cancer Institute WIA Chennai
+  country: IN
+  city: Mumbai
+  principal_investigator: Dr. Brigitte Bernard
+  therapeutic_areas:
+  - neurology
+  - pulmonology
+  - infectious_disease
+  past_trial_count: 6
+  avg_enrollment_performance: 0.43
+  avg_screen_failure_rate: 0.59
+  regulatory_complexity_score: 0.78
+  avacare_network_member: false
+- site_id: SITE_105
+  name: University of Wisconsin Carbone Cancer Center
+  country: US
+  city: New York
+  principal_investigator: Dr. Patricia Ferrari
+  therapeutic_areas:
+  - gastroenterology
+  - neurology
+  - rheumatology
+  - oncology
+  past_trial_count: 26
+  avg_enrollment_performance: 0.77
+  avg_screen_failure_rate: 0.29
+  regulatory_complexity_score: 0.42
+  avacare_network_member: false
+- site_id: SITE_106
+  name: Moffitt Cancer Center
+  country: US
+  city: Houston
+  principal_investigator: Dr. Andrew Nakamura
+  therapeutic_areas:
+  - rheumatology
+  - hematology
+  past_trial_count: 23
+  avg_enrollment_performance: 0.61
+  avg_screen_failure_rate: 0.27
+  regulatory_complexity_score: 0.49
+  avacare_network_member: true
+- site_id: SITE_107
+  name: The Royal Marsden Hospital
+  country: UK
+  city: Edinburgh
+  principal_investigator: Dr. Wei Nakamura
+  therapeutic_areas:
+  - immunology
+  past_trial_count: 76
+  avg_enrollment_performance: 0.95
+  avg_screen_failure_rate: 0.14
+  regulatory_complexity_score: 0.21
+  avacare_network_member: false
+- site_id: SITE_108
+  name: Universitätsklinikum Jena
+  country: DE
+  city: Frankfurt
+  principal_investigator: Dr. Emily Brown
+  therapeutic_areas:
+  - cardiology
+  - rheumatology
+  - immunology
+  past_trial_count: 27
+  avg_enrollment_performance: 0.69
+  avg_screen_failure_rate: 0.24
+  regulatory_complexity_score: 0.31
+  avacare_network_member: true
+- site_id: SITE_109
+  name: University of Colorado Cancer Center
+  country: US
+  city: Philadelphia
+  principal_investigator: Dr. Brigitte Wilson
+  therapeutic_areas:
+  - oncology
+  - hematology
+  - cardiology
+  past_trial_count: 40
+  avg_enrollment_performance: 0.4
+  avg_screen_failure_rate: 0.45
+  regulatory_complexity_score: 0.85
+  avacare_network_member: false
+- site_id: SITE_110
+  name: Vanderbilt-Ingram Cancer Center
+  country: US
+  city: Boston
+  principal_investigator: Dr. Daniel Schneider
+  therapeutic_areas:
+  - cardiology
+  - infectious_disease
+  - pulmonology
+  past_trial_count: 74
+  avg_enrollment_performance: 0.96
+  avg_screen_failure_rate: 0.18
+  regulatory_complexity_score: 0.38
+  avacare_network_member: false
+- site_id: SITE_111
+  name: Cedars-Sinai Medical Center
+  country: US
+  city: Boston
+  principal_investigator: Dr. Philippe Patel
+  therapeutic_areas:
+  - endocrinology
+  past_trial_count: 10
+  avg_enrollment_performance: 0.57
+  avg_screen_failure_rate: 0.38
+  regulatory_complexity_score: 0.33
+  avacare_network_member: false
+- site_id: SITE_112
+  name: Institut Bergonié Bordeaux
+  country: FR
+  city: Toulouse
+  principal_investigator: Dr. Marie Dupont
+  therapeutic_areas:
+  - hematology
+  - gastroenterology
+  - pulmonology
+  past_trial_count: 22
+  avg_enrollment_performance: 0.7
+  avg_screen_failure_rate: 0.39
+  regulatory_complexity_score: 0.33
+  avacare_network_member: true
+- site_id: SITE_113
+  name: Universitätsklinikum Düsseldorf
+  country: DE
+  city: Stuttgart
+  principal_investigator: Dr. Claire Laurent
+  therapeutic_areas:
+  - hematology
+  - infectious_disease
+  - rheumatology
+  past_trial_count: 12
+  avg_enrollment_performance: 0.65
+  avg_screen_failure_rate: 0.2
+  regulatory_complexity_score: 0.47
+  avacare_network_member: false
+- site_id: SITE_114
+  name: Istituto Nazionale Tumori Regina Elena Roma
+  country: IT
+  city: Bologna
+  principal_investigator: Dr. Raj Garcia
+  therapeutic_areas:
+  - endocrinology
+  - rheumatology
+  - gastroenterology
+  - oncology
+  past_trial_count: 12
+  avg_enrollment_performance: 0.5
+  avg_screen_failure_rate: 0.56
+  regulatory_complexity_score: 0.76
+  avacare_network_member: true
+- site_id: SITE_115
+  name: Beijing Hospital
+  country: CN
+  city: Beijing
+  principal_investigator: Dr. Francesca Jung
+  therapeutic_areas:
+  - hematology
+  - cardiology
+  - immunology
+  past_trial_count: 56
+  avg_enrollment_performance: 0.85
+  avg_screen_failure_rate: 0.13
+  regulatory_complexity_score: 0.35
+  avacare_network_member: true
+- site_id: SITE_116
+  name: Providence Cancer Institute Portland
+  country: US
+  city: Baltimore
+  principal_investigator: Dr. Barbara Lee
+  therapeutic_areas:
+  - oncology
+  - infectious_disease
+  - gastroenterology
+  past_trial_count: 42
+  avg_enrollment_performance: 0.85
+  avg_screen_failure_rate: 0.22
+  regulatory_complexity_score: 0.41
+  avacare_network_member: false
+- site_id: SITE_117
+  name: Hospital Donostia San Sebastián
+  country: ES
+  city: Valencia
+  principal_investigator: Dr. Susan Liu
+  therapeutic_areas:
+  - hematology
+  past_trial_count: 30
+  avg_enrollment_performance: 0.65
+  avg_screen_failure_rate: 0.23
+  regulatory_complexity_score: 0.4
+  avacare_network_member: true
+- site_id: SITE_118
+  name: Universitätsklinikum Frankfurt
+  country: DE
+  city: Hamburg
+  principal_investigator: Dr. David Davis
+  therapeutic_areas:
+  - pulmonology
+  past_trial_count: 25
+  avg_enrollment_performance: 0.79
+  avg_screen_failure_rate: 0.2
+  regulatory_complexity_score: 0.34
+  avacare_network_member: false
+- site_id: SITE_119
+  name: Niigata Cancer Center Hospital
+  country: JP
+  city: Osaka
+  principal_investigator: Dr. Paul Anderson
+  therapeutic_areas:
+  - cardiology
+  - endocrinology
+  past_trial_count: 5
+  avg_enrollment_performance: 0.27
+  avg_screen_failure_rate: 0.6
+  regulatory_complexity_score: 0.87
+  avacare_network_member: false
+- site_id: SITE_120
+  name: Universitätsklinikum Dresden
+  country: DE
+  city: Frankfurt
+  principal_investigator: Dr. Isabel López
+  therapeutic_areas:
+  - pulmonology
+  - endocrinology
+  - hematology
+  past_trial_count: 27
+  avg_enrollment_performance: 0.83
+  avg_screen_failure_rate: 0.27
+  regulatory_complexity_score: 0.37
+  avacare_network_member: true
+- site_id: SITE_121
+  name: Hospital Alemão Oswaldo Cruz
+  country: BR
+  city: Rio de Janeiro
+  principal_investigator: Dr. Hans Johnson
+  therapeutic_areas:
+  - neurology
+  past_trial_count: 10
+  avg_enrollment_performance: 0.46
+  avg_screen_failure_rate: 0.45
+  regulatory_complexity_score: 0.81
+  avacare_network_member: true
+- site_id: SITE_122
+  name: Jiangsu Cancer Hospital
+  country: CN
+  city: Chengdu
+  principal_investigator: Dr. James Morrison
+  therapeutic_areas:
+  - infectious_disease
+  - rheumatology
+  - hematology
+  past_trial_count: 11
+  avg_enrollment_performance: 0.83
+  avg_screen_failure_rate: 0.24
+  regulatory_complexity_score: 0.46
+  avacare_network_member: false
+- site_id: SITE_123
+  name: Canberra Hospital
+  country: AU
+  city: Melbourne
+  principal_investigator: Dr. Raj Kumar
+  therapeutic_areas:
+  - gastroenterology
+  - neurology
+  past_trial_count: 32
+  avg_enrollment_performance: 0.91
+  avg_screen_failure_rate: 0.24
+  regulatory_complexity_score: 0.35
+  avacare_network_member: true
+- site_id: SITE_124
+  name: Tohoku University Hospital
+  country: JP
+  city: Kyoto
+  principal_investigator: Dr. Susan Bernard
+  therapeutic_areas:
+  - hematology
+  - infectious_disease
+  - endocrinology
+  past_trial_count: 29
+  avg_enrollment_performance: 0.69
+  avg_screen_failure_rate: 0.23
+  regulatory_complexity_score: 0.45
+  avacare_network_member: true
+- site_id: SITE_125
+  name: Emory University Hospital
+  country: US
+  city: Los Angeles
+  principal_investigator: Dr. David Bernard
+  therapeutic_areas:
+  - immunology
+  - cardiology
+  - endocrinology
+  past_trial_count: 9
+  avg_enrollment_performance: 0.59
+  avg_screen_failure_rate: 0.4
+  regulatory_complexity_score: 0.4
+  avacare_network_member: false
+- site_id: SITE_126
+  name: Kidwai Memorial Institute of Oncology Bangalore
+  country: IN
+  city: Chennai
+  principal_investigator: Dr. Brigitte Fischer
+  therapeutic_areas:
+  - pulmonology
+  past_trial_count: 10
+  avg_enrollment_performance: 0.83
+  avg_screen_failure_rate: 0.37
+  regulatory_complexity_score: 0.46
+  avacare_network_member: true
+- site_id: SITE_127
+  name: Hospital das Clínicas FMUSP
+  country: BR
+  city: Curitiba
+  principal_investigator: Dr. Priya Martin
+  therapeutic_areas:
+  - rheumatology
+  past_trial_count: 12
+  avg_enrollment_performance: 0.34
+  avg_screen_failure_rate: 0.59
+  regulatory_complexity_score: 0.59
+  avacare_network_member: false
+- site_id: SITE_128
+  name: Yale Cancer Center
+  country: US
+  city: Baltimore
+  principal_investigator: Dr. Mark Ferrari
+  therapeutic_areas:
+  - neurology
+  - cardiology
+  - oncology
+  past_trial_count: 22
+  avg_enrollment_performance: 0.8
+  avg_screen_failure_rate: 0.38
+  regulatory_complexity_score: 0.34
+  avacare_network_member: false
+- site_id: SITE_129
+  name: McGill University Health Centre Montreal
+  country: CA
+  city: Calgary
+  principal_investigator: Dr. Francesca Thomas
+  therapeutic_areas:
+  - infectious_disease
+  past_trial_count: 18
+  avg_enrollment_performance: 0.64
+  avg_screen_failure_rate: 0.39
+  regulatory_complexity_score: 0.39
+  avacare_network_member: false
+- site_id: SITE_130
+  name: Aurora St. Luke's Medical Center
+  country: US
+  city: San Francisco
+  principal_investigator: Dr. Elena Zhang
+  therapeutic_areas:
+  - rheumatology
+  - gastroenterology
+  - immunology
+  - oncology
+  past_trial_count: 10
+  avg_enrollment_performance: 0.65
+  avg_screen_failure_rate: 0.25
+  regulatory_complexity_score: 0.37
+  avacare_network_member: true
+- site_id: SITE_131
+  name: Hôpital Lariboisière
+  country: FR
+  city: Strasbourg
+  principal_investigator: Dr. Elena Choi
+  therapeutic_areas:
+  - rheumatology
+  - cardiology
+  - endocrinology
+  past_trial_count: 46
+  avg_enrollment_performance: 0.9
+  avg_screen_failure_rate: 0.24
+  regulatory_complexity_score: 0.38
+  avacare_network_member: true
+- site_id: SITE_132
+  name: Dana-Farber Cancer Institute
+  country: US
+  city: Denver
+  principal_investigator: Dr. Ingrid Patel
+  therapeutic_areas:
+  - endocrinology
+  past_trial_count: 10
+  avg_enrollment_performance: 0.64
+  avg_screen_failure_rate: 0.26
+  regulatory_complexity_score: 0.3
+  avacare_network_member: true
+- site_id: SITE_133
+  name: Hôpital Necker-Enfants Malades
+  country: FR
+  city: Strasbourg
+  principal_investigator: Dr. Mark Schneider
+  therapeutic_areas:
+  - endocrinology
+  - cardiology
+  - immunology
+  past_trial_count: 61
+  avg_enrollment_performance: 0.99
+  avg_screen_failure_rate: 0.23
+  regulatory_complexity_score: 0.23
+  avacare_network_member: true
+- site_id: SITE_134
+  name: Istituto Clinico Humanitas Milano
+  country: IT
+  city: Rome
+  principal_investigator: Dr. David Esposito
+  therapeutic_areas:
+  - pulmonology
+  - endocrinology
+  - infectious_disease
+  past_trial_count: 8
+  avg_enrollment_performance: 0.25
+  avg_screen_failure_rate: 0.53
+  regulatory_complexity_score: 0.51
+  avacare_network_member: false
+- site_id: SITE_135
+  name: Tokyo Metropolitan Cancer Hospital
+  country: JP
+  city: Nagoya
+  principal_investigator: Dr. Robert Romano
+  therapeutic_areas:
+  - hematology
+  past_trial_count: 55
+  avg_enrollment_performance: 0.95
+  avg_screen_failure_rate: 0.23
+  regulatory_complexity_score: 0.24
+  avacare_network_member: false
+- site_id: SITE_136
+  name: NYU Langone Health
+  country: US
+  city: New York
+  principal_investigator: Dr. Thomas Kumar
+  therapeutic_areas:
+  - infectious_disease
+  - cardiology
+  - rheumatology
+  past_trial_count: 28
+  avg_enrollment_performance: 0.69
+  avg_screen_failure_rate: 0.25
+  regulatory_complexity_score: 0.51
+  avacare_network_member: true
+- site_id: SITE_137
+  name: Universitätsklinikum Würzburg
+  country: DE
+  city: Düsseldorf
+  principal_investigator: Dr. Francesca Santos
+  therapeutic_areas:
+  - immunology
+  - pulmonology
+  - rheumatology
+  past_trial_count: 6
+  avg_enrollment_performance: 0.34
+  avg_screen_failure_rate: 0.57
+  regulatory_complexity_score: 0.67
+  avacare_network_member: true
+- site_id: SITE_138
+  name: Hospital Universitario Virgen del Rocío Sevilla
+  country: ES
+  city: Seville
+  principal_investigator: Dr. William Santos
+  therapeutic_areas:
+  - neurology
+  - rheumatology
+  - immunology
+  past_trial_count: 3
+  avg_enrollment_performance: 0.38
+  avg_screen_failure_rate: 0.44
+  regulatory_complexity_score: 0.63
+  avacare_network_member: false
+- site_id: SITE_139
+  name: Ospedale San Raffaele Milano
+  country: IT
+  city: Turin
+  principal_investigator: Dr. Susan Chen
+  therapeutic_areas:
+  - pulmonology
+  - neurology
+  - endocrinology
+  past_trial_count: 7
+  avg_enrollment_performance: 0.52
+  avg_screen_failure_rate: 0.53
+  regulatory_complexity_score: 0.61
+  avacare_network_member: true
+- site_id: SITE_140
+  name: Hôpital Tenon Paris
+  country: FR
+  city: Lyon
+  principal_investigator: Dr. Kevin Singh
+  therapeutic_areas:
+  - neurology
+  - immunology
+  - hematology
+  - oncology
+  past_trial_count: 13
+  avg_enrollment_performance: 0.78
+  avg_screen_failure_rate: 0.33
+  regulatory_complexity_score: 0.59
+  avacare_network_member: true
+- site_id: SITE_141
+  name: Xiangya Hospital Central South University
+  country: CN
+  city: Guangzhou
+  principal_investigator: Dr. Jean-Pierre Jung
+  therapeutic_areas:
+  - rheumatology
+  past_trial_count: 5
+  avg_enrollment_performance: 0.44
+  avg_screen_failure_rate: 0.52
+  regulatory_complexity_score: 0.52
+  avacare_network_member: true
+- site_id: SITE_142
+  name: Fortis Memorial Research Institute Gurgaon
+  country: IN
+  city: Mumbai
+  principal_investigator: Dr. Patricia Costa
+  therapeutic_areas:
+  - cardiology
+  past_trial_count: 7
+  avg_enrollment_performance: 0.44
+  avg_screen_failure_rate: 0.56
+  regulatory_complexity_score: 0.87
+  avacare_network_member: false
+- site_id: SITE_143
+  name: Christie NHS Foundation Trust Manchester
+  country: UK
+  city: Bristol
+  principal_investigator: Dr. Linda Chen
+  therapeutic_areas:
+  - gastroenterology
+  - immunology
+  - infectious_disease
+  past_trial_count: 11
+  avg_enrollment_performance: 0.52
+  avg_screen_failure_rate: 0.41
+  regulatory_complexity_score: 0.88
+  avacare_network_member: false
+- site_id: SITE_144
+  name: UC Davis Comprehensive Cancer Center
+  country: US
+  city: Seattle
+  principal_investigator: Dr. Carlos Silva
+  therapeutic_areas:
+  - infectious_disease
+  past_trial_count: 14
+  avg_enrollment_performance: 0.56
+  avg_screen_failure_rate: 0.29
+  regulatory_complexity_score: 0.54
+  avacare_network_member: false
+- site_id: SITE_145
+  name: Tufts Medical Center
+  country: US
+  city: Chicago
+  principal_investigator: Dr. Barbara Tanaka
+  therapeutic_areas:
+  - endocrinology
+  - immunology
+  - rheumatology
+  past_trial_count: 10
+  avg_enrollment_performance: 0.82
+  avg_screen_failure_rate: 0.37
+  regulatory_complexity_score: 0.49
+  avacare_network_member: true
+- site_id: SITE_146
+  name: National Cancer Center Korea Goyang
+  country: KR
+  city: Incheon
+  principal_investigator: Dr. Mark Weber
+  therapeutic_areas:
+  - neurology
+  - gastroenterology
+  past_trial_count: 16
+  avg_enrollment_performance: 0.7
+  avg_screen_failure_rate: 0.31
+  regulatory_complexity_score: 0.53
+  avacare_network_member: false
+- site_id: SITE_147
+  name: Hôpital Cochin Paris
+  country: FR
+  city: Marseille
+  principal_investigator: Dr. Friedrich Martinez
+  therapeutic_areas:
+  - hematology
+  - rheumatology
+  past_trial_count: 27
+  avg_enrollment_performance: 0.84
+  avg_screen_failure_rate: 0.22
+  regulatory_complexity_score: 0.45
+  avacare_network_member: true
+- site_id: SITE_148
+  name: Sheffield Teaching Hospitals
+  country: UK
+  city: Leeds
+  principal_investigator: Dr. Kevin Costa
+  therapeutic_areas:
+  - pulmonology
+  - oncology
+  past_trial_count: 8
+  avg_enrollment_performance: 0.85
+  avg_screen_failure_rate: 0.27
+  regulatory_complexity_score: 0.4
+  avacare_network_member: true
+- site_id: SITE_149
+  name: Postgraduate Institute of Medical Education Chandigarh
+  country: IN
+  city: Hyderabad
+  principal_investigator: Dr. Andrew Sánchez
+  therapeutic_areas:
+  - pulmonology
+  - gastroenterology
+  past_trial_count: 11
+  avg_enrollment_performance: 0.7
+  avg_screen_failure_rate: 0.3
+  regulatory_complexity_score: 0.54
+  avacare_network_member: true
+- site_id: SITE_150
+  name: Hyogo Cancer Center
+  country: JP
+  city: Sapporo
+  principal_investigator: Dr. Jessica Caldwell
+  therapeutic_areas:
+  - endocrinology
+  - infectious_disease
+  - gastroenterology
+  past_trial_count: 21
+  avg_enrollment_performance: 0.74
+  avg_screen_failure_rate: 0.28
+  regulatory_complexity_score: 0.45
+  avacare_network_member: true
+- site_id: SITE_151
+  name: Temple University Hospital
+  country: US
+  city: Baltimore
+  principal_investigator: Dr. Philippe Oliveira
+  therapeutic_areas:
+  - infectious_disease
+  past_trial_count: 13
+  avg_enrollment_performance: 0.75
+  avg_screen_failure_rate: 0.28
+  regulatory_complexity_score: 0.55
+  avacare_network_member: true
+- site_id: SITE_152
+  name: Hospital Universitario La Paz Madrid
+  country: ES
+  city: Barcelona
+  principal_investigator: Dr. Kevin Fischer
+  therapeutic_areas:
+  - cardiology
+  - infectious_disease
+  past_trial_count: 10
+  avg_enrollment_performance: 0.74
+  avg_screen_failure_rate: 0.32
+  regulatory_complexity_score: 0.45
+  avacare_network_member: false
+- site_id: SITE_153
+  name: CHU de Toulouse
+  country: FR
+  city: Marseille
+  principal_investigator: Dr. Jennifer Bernard
+  therapeutic_areas:
+  - infectious_disease
+  - pulmonology
+  - oncology
+  past_trial_count: 46
+  avg_enrollment_performance: 0.93
+  avg_screen_failure_rate: 0.2
+  regulatory_complexity_score: 0.34
+  avacare_network_member: false
+- site_id: SITE_154
+  name: Hôpital Maisonneuve-Rosemont Montreal
+  country: CA
+  city: Vancouver
+  principal_investigator: Dr. Isabel Sánchez
+  therapeutic_areas:
+  - hematology
+  - gastroenterology
+  - endocrinology
+  past_trial_count: 7
+  avg_enrollment_performance: 0.22
+  avg_screen_failure_rate: 0.6
+  regulatory_complexity_score: 0.77
+  avacare_network_member: false
+- site_id: SITE_155
+  name: West China Hospital Chengdu
+  country: CN
+  city: Shanghai
+  principal_investigator: Dr. James Johnson
+  therapeutic_areas:
+  - gastroenterology
+  - endocrinology
+  - hematology
+  past_trial_count: 8
+  avg_enrollment_performance: 0.69
+  avg_screen_failure_rate: 0.3
+  regulatory_complexity_score: 0.46
+  avacare_network_member: false
+- site_id: SITE_156
+  name: Massachusetts General Hospital
+  country: US
+  city: Chicago
+  principal_investigator: Dr. Claire Weber
+  therapeutic_areas:
+  - oncology
+  - hematology
+  past_trial_count: 50
+  avg_enrollment_performance: 0.9
+  avg_screen_failure_rate: 0.19
+  regulatory_complexity_score: 0.41
+  avacare_network_member: true
+- site_id: SITE_157
+  name: Maine Medical Center
+  country: US
+  city: Los Angeles
+  principal_investigator: Dr. Jean-Pierre Gupta
+  therapeutic_areas:
+  - hematology
+  - endocrinology
+  past_trial_count: 11
+  avg_enrollment_performance: 0.34
+  avg_screen_failure_rate: 0.55
+  regulatory_complexity_score: 0.89
+  avacare_network_member: false
+- site_id: SITE_158
+  name: Henry Ford Cancer Institute
+  country: US
+  city: Chicago
+  principal_investigator: Dr. Wei Chen
+  therapeutic_areas:
+  - infectious_disease
+  past_trial_count: 17
+  avg_enrollment_performance: 0.63
+  avg_screen_failure_rate: 0.22
+  regulatory_complexity_score: 0.37
+  avacare_network_member: true
+- site_id: SITE_159
+  name: Brigham and Women's Hospital
+  country: US
+  city: Houston
+  principal_investigator: Dr. Priya Brown
+  therapeutic_areas:
+  - rheumatology
+  - endocrinology
+  - pulmonology
+  past_trial_count: 9
+  avg_enrollment_performance: 0.38
+  avg_screen_failure_rate: 0.6
+  regulatory_complexity_score: 0.68
+  avacare_network_member: false
+- site_id: SITE_160
+  name: Universitätsklinikum Aachen
+  country: DE
+  city: Düsseldorf
+  principal_investigator: Dr. Charles Laurent
+  therapeutic_areas:
+  - neurology
+  - cardiology
+  - endocrinology
+  past_trial_count: 10
+  avg_enrollment_performance: 0.72
+  avg_screen_failure_rate: 0.35
+  regulatory_complexity_score: 0.57
+  avacare_network_member: true
+- site_id: SITE_161
+  name: Liaoning Cancer Hospital
+  country: CN
+  city: Guangzhou
+  principal_investigator: Dr. Sarah Rossi
+  therapeutic_areas:
+  - gastroenterology
+  - rheumatology
+  past_trial_count: 20
+  avg_enrollment_performance: 0.61
+  avg_screen_failure_rate: 0.32
+  regulatory_complexity_score: 0.33
+  avacare_network_member: true
+- site_id: SITE_162
+  name: King's College Hospital
+  country: UK
+  city: Birmingham
+  principal_investigator: Dr. Brigitte Costa
+  therapeutic_areas:
+  - oncology
+  - cardiology
+  - infectious_disease
+  past_trial_count: 78
+  avg_enrollment_performance: 1.0
+  avg_screen_failure_rate: 0.13
+  regulatory_complexity_score: 0.23
+  avacare_network_member: true
+- site_id: SITE_163
+  name: Fred Hutchinson Cancer Center
+  country: US
+  city: New York
+  principal_investigator: Dr. Andrew Oliveira
+  therapeutic_areas:
+  - neurology
+  past_trial_count: 9
+  avg_enrollment_performance: 0.22
+  avg_screen_failure_rate: 0.47
+  regulatory_complexity_score: 0.69
+  avacare_network_member: false
+- site_id: SITE_164
+  name: University of Maryland Greenebaum Cancer Center
+  country: US
+  city: Philadelphia
+  principal_investigator: Dr. Kevin Watanabe
+  therapeutic_areas:
+  - immunology
+  - oncology
+  past_trial_count: 16
+  avg_enrollment_performance: 0.81
+  avg_screen_failure_rate: 0.39
+  regulatory_complexity_score: 0.41
+  avacare_network_member: true
+- site_id: SITE_165
+  name: Aichi Cancer Center
+  country: JP
+  city: Nagoya
+  principal_investigator: Dr. William Santos
+  therapeutic_areas:
+  - endocrinology
+  - pulmonology
+  past_trial_count: 10
+  avg_enrollment_performance: 0.61
+  avg_screen_failure_rate: 0.31
+  regulatory_complexity_score: 0.42
+  avacare_network_member: true
+- site_id: SITE_166
+  name: Mount Sinai Medical Center
+  country: US
+  city: Houston
+  principal_investigator: Dr. Claire Silva
+  therapeutic_areas:
+  - immunology
+  - gastroenterology
+  - infectious_disease
+  - oncology
+  past_trial_count: 22
+  avg_enrollment_performance: 0.63
+  avg_screen_failure_rate: 0.2
+  regulatory_complexity_score: 0.57
+  avacare_network_member: true
+- site_id: SITE_167
+  name: National Cancer Center Sapporo
+  country: JP
+  city: Kyoto
+  principal_investigator: Dr. Paul Liu
+  therapeutic_areas:
+  - rheumatology
+  - gastroenterology
+  - cardiology
+  past_trial_count: 54
+  avg_enrollment_performance: 0.87
+  avg_screen_failure_rate: 0.12
+  regulatory_complexity_score: 0.29
+  avacare_network_member: true
+- site_id: SITE_168
+  name: Shanghai Renji Hospital
+  country: CN
+  city: Shenzhen
+  principal_investigator: Dr. Mei Jones
+  therapeutic_areas:
+  - hematology
+  - rheumatology
+  - pulmonology
+  past_trial_count: 28
+  avg_enrollment_performance: 0.78
+  avg_screen_failure_rate: 0.28
+  regulatory_complexity_score: 0.37
+  avacare_network_member: false
+- site_id: SITE_169
+  name: Charité — Universitätsmedizin Berlin
+  country: DE
+  city: Berlin
+  principal_investigator: Dr. Giovanni Lee
+  therapeutic_areas:
+  - infectious_disease
+  - pulmonology
+  - hematology
+  - oncology
+  past_trial_count: 25
+  avg_enrollment_performance: 0.7
+  avg_screen_failure_rate: 0.22
+  regulatory_complexity_score: 0.34
+  avacare_network_member: false
+- site_id: SITE_170
+  name: Universitätsklinikum Tübingen
+  country: DE
+  city: Munich
+  principal_investigator: Dr. David Brown
+  therapeutic_areas:
+  - rheumatology
+  - endocrinology
+  - immunology
+  past_trial_count: 30
+  avg_enrollment_performance: 0.73
+  avg_screen_failure_rate: 0.22
+  regulatory_complexity_score: 0.33
+  avacare_network_member: true
+- site_id: SITE_171
+  name: Penn Medicine
+  country: US
+  city: Seattle
+  principal_investigator: Dr. Jessica Fernández
+  therapeutic_areas:
+  - infectious_disease
+  - gastroenterology
+  - immunology
+  past_trial_count: 10
+  avg_enrollment_performance: 0.81
+  avg_screen_failure_rate: 0.37
+  regulatory_complexity_score: 0.38
+  avacare_network_member: false
+- site_id: SITE_172
+  name: Keio University Hospital
+  country: JP
+  city: Nagoya
+  principal_investigator: Dr. Elena Johnson
+  therapeutic_areas:
+  - rheumatology
+  - gastroenterology
+  past_trial_count: 45
+  avg_enrollment_performance: 0.87
+  avg_screen_failure_rate: 0.13
+  regulatory_complexity_score: 0.4
+  avacare_network_member: false
+- site_id: SITE_173
+  name: Hospital Mater Dei Belo Horizonte
+  country: BR
+  city: Rio de Janeiro
+  principal_investigator: Dr. Andrew Jung
+  therapeutic_areas:
+  - gastroenterology
+  - cardiology
+  - endocrinology
+  past_trial_count: 54
+  avg_enrollment_performance: 0.93
+  avg_screen_failure_rate: 0.22
+  regulatory_complexity_score: 0.14
+  avacare_network_member: true
+- site_id: SITE_174
+  name: Universitätsklinikum Münster
+  country: DE
+  city: Frankfurt
+  principal_investigator: Dr. Kenji Jones
+  therapeutic_areas:
+  - endocrinology
+  - infectious_disease
+  - pulmonology
+  past_trial_count: 6
+  avg_enrollment_performance: 0.54
+  avg_screen_failure_rate: 0.44
+  regulatory_complexity_score: 0.82
+  avacare_network_member: false
+- site_id: SITE_175
+  name: Hiroshima University Hospital
+  country: JP
+  city: Nagoya
+  principal_investigator: Dr. Thomas Fischer
+  therapeutic_areas:
+  - pulmonology
+  - neurology
+  - rheumatology
+  past_trial_count: 6
+  avg_enrollment_performance: 0.24
+  avg_screen_failure_rate: 0.36
+  regulatory_complexity_score: 0.67
+  avacare_network_member: true
+- site_id: SITE_176
+  name: Princess Margaret Cancer Centre Toronto
+  country: CA
+  city: Ottawa
+  principal_investigator: Dr. Friedrich Costa
+  therapeutic_areas:
+  - pulmonology
+  - hematology
+  - rheumatology
+  past_trial_count: 2
+  avg_enrollment_performance: 0.41
+  avg_screen_failure_rate: 0.62
+  regulatory_complexity_score: 0.81
+  avacare_network_member: false
+- site_id: SITE_177
+  name: National Cancer Center Tokyo
+  country: JP
+  city: Osaka
+  principal_investigator: Dr. Michael Choi
+  therapeutic_areas:
+  - gastroenterology
+  - neurology
+  past_trial_count: 10
+  avg_enrollment_performance: 0.51
+  avg_screen_failure_rate: 0.35
+  regulatory_complexity_score: 0.74
+  avacare_network_member: false
+- site_id: SITE_178
+  name: University of Kansas Cancer Center
+  country: US
+  city: Houston
+  principal_investigator: Dr. Philippe Martinez
+  therapeutic_areas:
+  - pulmonology
+  - oncology
+  past_trial_count: 21
+  avg_enrollment_performance: 0.73
+  avg_screen_failure_rate: 0.32
+  regulatory_complexity_score: 0.5
+  avacare_network_member: false
+- site_id: SITE_179
+  name: Sun Yat-sen University Cancer Center
+  country: CN
+  city: Beijing
+  principal_investigator: Dr. James Watanabe
+  therapeutic_areas:
+  - endocrinology
+  - infectious_disease
+  - oncology
+  past_trial_count: 11
+  avg_enrollment_performance: 0.72
+  avg_screen_failure_rate: 0.3
+  regulatory_complexity_score: 0.31
+  avacare_network_member: true
+- site_id: SITE_180
+  name: Baylor Scott and White Temple
+  country: US
+  city: Denver
+  principal_investigator: Dr. Robert Martínez
+  therapeutic_areas:
+  - infectious_disease
+  past_trial_count: 53
+  avg_enrollment_performance: 0.86
+  avg_screen_failure_rate: 0.1
+  regulatory_complexity_score: 0.31
+  avacare_network_member: true
+- site_id: SITE_181
+  name: Huntsman Cancer Institute Utah
+  country: US
+  city: Boston
+  principal_investigator: Dr. Patricia Choi
+  therapeutic_areas:
+  - hematology
+  - pulmonology
+  - immunology
+  - oncology
+  past_trial_count: 7
+  avg_enrollment_performance: 0.5
+  avg_screen_failure_rate: 0.64
+  regulatory_complexity_score: 0.72
+  avacare_network_member: true
+- site_id: SITE_182
+  name: Hospital Israelita Albert Einstein São Paulo
+  country: BR
+  city: Rio de Janeiro
+  principal_investigator: Dr. Linda Liu
+  therapeutic_areas:
+  - neurology
+  - infectious_disease
+  past_trial_count: 10
+  avg_enrollment_performance: 0.21
+  avg_screen_failure_rate: 0.55
+  regulatory_complexity_score: 0.81
+  avacare_network_member: false
+- site_id: SITE_183
+  name: Mayo Clinic Jacksonville
+  country: US
+  city: Seattle
+  principal_investigator: Dr. Carlos Kumar
+  therapeutic_areas:
+  - oncology
+  - endocrinology
+  - hematology
+  past_trial_count: 39
+  avg_enrollment_performance: 0.35
+  avg_screen_failure_rate: 0.59
+  regulatory_complexity_score: 0.86
+  avacare_network_member: false
+- site_id: SITE_184
+  name: Beatson West of Scotland Cancer Centre Glasgow
+  country: UK
+  city: Manchester
+  principal_investigator: Dr. Kenji Rossi
+  therapeutic_areas:
+  - gastroenterology
+  - cardiology
+  - hematology
+  past_trial_count: 30
+  avg_enrollment_performance: 0.74
+  avg_screen_failure_rate: 0.32
+  regulatory_complexity_score: 0.34
+  avacare_network_member: true
+- site_id: SITE_185
+  name: Christian Medical College Vellore
+  country: IN
+  city: Chennai
+  principal_investigator: Dr. Karen Watanabe
+  therapeutic_areas:
+  - neurology
+  - gastroenterology
+  past_trial_count: 1
+  avg_enrollment_performance: 0.25
+  avg_screen_failure_rate: 0.49
+  regulatory_complexity_score: 0.72
+  avacare_network_member: true
+- site_id: SITE_186
+  name: Instituto do Câncer do Estado de São Paulo
+  country: BR
+  city: Belo Horizonte
+  principal_investigator: Dr. Yuki Fischer
+  therapeutic_areas:
+  - immunology
+  past_trial_count: 7
+  avg_enrollment_performance: 0.36
+  avg_screen_failure_rate: 0.57
+  regulatory_complexity_score: 0.71
+  avacare_network_member: false
+- site_id: SITE_187
+  name: Jewish General Hospital Montreal
+  country: CA
+  city: Montreal
+  principal_investigator: Dr. Mei Davis
+  therapeutic_areas:
+  - neurology
+  past_trial_count: 15
+  avg_enrollment_performance: 0.57
+  avg_screen_failure_rate: 0.25
+  regulatory_complexity_score: 0.52
+  avacare_network_member: true
+- site_id: SITE_188
+  name: Samsung Medical Center Seoul
+  country: KR
+  city: Busan
+  principal_investigator: Dr. Mei Rossi
+  therapeutic_areas:
+  - neurology
+  - rheumatology
+  - immunology
+  past_trial_count: 1
+  avg_enrollment_performance: 0.42
+  avg_screen_failure_rate: 0.61
+  regulatory_complexity_score: 0.69
+  avacare_network_member: true
+- site_id: SITE_189
+  name: Tianjin Medical University Cancer Hospital
+  country: CN
+  city: Beijing
+  principal_investigator: Dr. Friedrich López
+  therapeutic_areas:
+  - hematology
+  - cardiology
+  past_trial_count: 20
+  avg_enrollment_performance: 0.78
+  avg_screen_failure_rate: 0.39
+  regulatory_complexity_score: 0.59
+  avacare_network_member: false
+- site_id: SITE_190
+  name: Hospital Aristides Maltez Salvador
+  country: BR
+  city: Curitiba
+  principal_investigator: Dr. Karen Liu
+  therapeutic_areas:
+  - endocrinology
+  - pulmonology
+  - rheumatology
+  past_trial_count: 15
+  avg_enrollment_performance: 0.75
+  avg_screen_failure_rate: 0.24
+  regulatory_complexity_score: 0.5
+  avacare_network_member: true
+- site_id: SITE_191
+  name: Royal Adelaide Hospital
+  country: AU
+  city: Sydney
+  principal_investigator: Dr. Jean-Pierre Ferrari
+  therapeutic_areas:
+  - pulmonology
+  - endocrinology
+  - rheumatology
+  past_trial_count: 26
+  avg_enrollment_performance: 0.7
+  avg_screen_failure_rate: 0.3
+  regulatory_complexity_score: 0.51
+  avacare_network_member: true
+- site_id: SITE_192
+  name: Beth Israel Deaconess Medical Center
+  country: US
+  city: Philadelphia
+  principal_investigator: Dr. Paul Anderson
+  therapeutic_areas:
+  - infectious_disease
+  - gastroenterology
+  - hematology
+  past_trial_count: 4
+  avg_enrollment_performance: 0.42
+  avg_screen_failure_rate: 0.55
+  regulatory_complexity_score: 0.67
+  avacare_network_member: false
+- site_id: SITE_193
+  name: UCSF Helen Diller Cancer Center
+  country: US
+  city: Seattle
+  principal_investigator: Dr. Jennifer Williams
+  therapeutic_areas:
+  - gastroenterology
+  past_trial_count: 70
+  avg_enrollment_performance: 0.99
+  avg_screen_failure_rate: 0.14
+  regulatory_complexity_score: 0.18
+  avacare_network_member: false
+- site_id: SITE_194
+  name: University of Washington Medical Center
+  country: US
+  city: Los Angeles
+  principal_investigator: Dr. Charles Davis
+  therapeutic_areas:
+  - oncology
+  past_trial_count: 54
+  avg_enrollment_performance: 0.91
+  avg_screen_failure_rate: 0.24
+  regulatory_complexity_score: 0.47
+  avacare_network_member: false
+- site_id: SITE_195
+  name: Addenbrooke's Hospital Cambridge
+  country: UK
+  city: Bristol
+  principal_investigator: Dr. Giovanni Wilson
+  therapeutic_areas:
+  - endocrinology
+  - neurology
+  - hematology
+  past_trial_count: 30
+  avg_enrollment_performance: 0.8
+  avg_screen_failure_rate: 0.34
+  regulatory_complexity_score: 0.44
+  avacare_network_member: true
+- site_id: SITE_196
+  name: Wake Forest Comprehensive Cancer Center
+  country: US
+  city: Los Angeles
+  principal_investigator: Dr. Carlos Wilson
+  therapeutic_areas:
+  - pulmonology
+  - neurology
+  - cardiology
+  past_trial_count: 12
+  avg_enrollment_performance: 0.51
+  avg_screen_failure_rate: 0.36
+  regulatory_complexity_score: 0.87
+  avacare_network_member: false
+- site_id: SITE_197
+  name: Hôpital Saint-Louis Paris
+  country: FR
+  city: Toulouse
+  principal_investigator: Dr. Barbara Johnson
+  therapeutic_areas:
+  - endocrinology
+  past_trial_count: 9
+  avg_enrollment_performance: 0.7
+  avg_screen_failure_rate: 0.33
+  regulatory_complexity_score: 0.37
+  avacare_network_member: true
+- site_id: SITE_198
+  name: Nebraska Medicine
+  country: US
+  city: San Francisco
+  principal_investigator: Dr. Sarah Anderson
+  therapeutic_areas:
+  - infectious_disease
+  past_trial_count: 13
+  avg_enrollment_performance: 0.67
+  avg_screen_failure_rate: 0.34
+  regulatory_complexity_score: 0.35
+  avacare_network_member: true
+- site_id: SITE_199
+  name: Barts Health NHS Trust
+  country: UK
+  city: Leeds
+  principal_investigator: Dr. Raj Oliveira
+  therapeutic_areas:
+  - endocrinology
+  - neurology
+  past_trial_count: 12
+  avg_enrollment_performance: 0.38
+  avg_screen_failure_rate: 0.59
+  regulatory_complexity_score: 0.67
+  avacare_network_member: true
+- site_id: SITE_200
+  name: Mayo Clinic Phoenix
+  country: US
+  city: Los Angeles
+  principal_investigator: Dr. Stefan Watanabe
+  therapeutic_areas:
+  - endocrinology
+  - gastroenterology
+  - infectious_disease
+  past_trial_count: 62
+  avg_enrollment_performance: 0.85
+  avg_screen_failure_rate: 0.18
+  regulatory_complexity_score: 0.17
+  avacare_network_member: true

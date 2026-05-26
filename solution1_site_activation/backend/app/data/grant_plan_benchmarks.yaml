@@ -1,0 +1,2173 @@
+benchmarks:
+- procedure_id: PROC_001
+  procedure_name: Screening visit (oncology, Phase III)
+  country: US
+  median_usd: 5973
+  p25_usd: 4790
+  p75_usd: 6903
+- procedure_id: PROC_001
+  procedure_name: Screening visit (oncology, Phase III)
+  country: CA
+  median_usd: 5828
+  p25_usd: 5006
+  p75_usd: 7040
+- procedure_id: PROC_001
+  procedure_name: Screening visit (oncology, Phase III)
+  country: AU
+  median_usd: 6956
+  p25_usd: 5613
+  p75_usd: 8172
+- procedure_id: PROC_001
+  procedure_name: Screening visit (oncology, Phase III)
+  country: DE
+  median_usd: 5897
+  p25_usd: 4821
+  p75_usd: 6992
+- procedure_id: PROC_001
+  procedure_name: Screening visit (oncology, Phase III)
+  country: UK
+  median_usd: 5738
+  p25_usd: 4682
+  p75_usd: 6911
+- procedure_id: PROC_001
+  procedure_name: Screening visit (oncology, Phase III)
+  country: FR
+  median_usd: 6543
+  p25_usd: 5350
+  p75_usd: 7829
+- procedure_id: PROC_001
+  procedure_name: Screening visit (oncology, Phase III)
+  country: JP
+  median_usd: 7762
+  p25_usd: 6214
+  p75_usd: 9507
+- procedure_id: PROC_001
+  procedure_name: Screening visit (oncology, Phase III)
+  country: BR
+  median_usd: 4238
+  p25_usd: 3506
+  p75_usd: 4832
+- procedure_id: PROC_001
+  procedure_name: Screening visit (oncology, Phase III)
+  country: IN
+  median_usd: 2566
+  p25_usd: 2122
+  p75_usd: 2905
+- procedure_id: PROC_001
+  procedure_name: Screening visit (oncology, Phase III)
+  country: CN
+  median_usd: 2610
+  p25_usd: 2265
+  p75_usd: 3128
+- procedure_id: PROC_001
+  procedure_name: Screening visit (oncology, Phase III)
+  country: KR
+  median_usd: 5275
+  p25_usd: 4528
+  p75_usd: 6276
+- procedure_id: PROC_001
+  procedure_name: Screening visit (oncology, Phase III)
+  country: ES
+  median_usd: 6951
+  p25_usd: 5771
+  p75_usd: 8284
+- procedure_id: PROC_002
+  procedure_name: "Baseline assessment \u2014 physical exam and vital signs"
+  country: US
+  median_usd: 2348
+  p25_usd: 1995
+  p75_usd: 2893
+- procedure_id: PROC_002
+  procedure_name: "Baseline assessment \u2014 physical exam and vital signs"
+  country: CA
+  median_usd: 2394
+  p25_usd: 2050
+  p75_usd: 2696
+- procedure_id: PROC_002
+  procedure_name: "Baseline assessment \u2014 physical exam and vital signs"
+  country: AU
+  median_usd: 2237
+  p25_usd: 1841
+  p75_usd: 2529
+- procedure_id: PROC_002
+  procedure_name: "Baseline assessment \u2014 physical exam and vital signs"
+  country: DE
+  median_usd: 2342
+  p25_usd: 1893
+  p75_usd: 2708
+- procedure_id: PROC_002
+  procedure_name: "Baseline assessment \u2014 physical exam and vital signs"
+  country: UK
+  median_usd: 2516
+  p25_usd: 2086
+  p75_usd: 2939
+- procedure_id: PROC_002
+  procedure_name: "Baseline assessment \u2014 physical exam and vital signs"
+  country: FR
+  median_usd: 2267
+  p25_usd: 1862
+  p75_usd: 2815
+- procedure_id: PROC_002
+  procedure_name: "Baseline assessment \u2014 physical exam and vital signs"
+  country: JP
+  median_usd: 2817
+  p25_usd: 2391
+  p75_usd: 3218
+- procedure_id: PROC_002
+  procedure_name: "Baseline assessment \u2014 physical exam and vital signs"
+  country: BR
+  median_usd: 1607
+  p25_usd: 1307
+  p75_usd: 1879
+- procedure_id: PROC_002
+  procedure_name: "Baseline assessment \u2014 physical exam and vital signs"
+  country: IN
+  median_usd: 973
+  p25_usd: 828
+  p75_usd: 1160
+- procedure_id: PROC_002
+  procedure_name: "Baseline assessment \u2014 physical exam and vital signs"
+  country: CN
+  median_usd: 1136
+  p25_usd: 985
+  p75_usd: 1387
+- procedure_id: PROC_002
+  procedure_name: "Baseline assessment \u2014 physical exam and vital signs"
+  country: KR
+  median_usd: 1729
+  p25_usd: 1388
+  p75_usd: 2007
+- procedure_id: PROC_002
+  procedure_name: "Baseline assessment \u2014 physical exam and vital signs"
+  country: ES
+  median_usd: 2219
+  p25_usd: 1813
+  p75_usd: 2757
+- procedure_id: PROC_003
+  procedure_name: Baseline laboratory panel (CBC, CMP, coagulation)
+  country: US
+  median_usd: 3559
+  p25_usd: 2937
+  p75_usd: 4289
+- procedure_id: PROC_003
+  procedure_name: Baseline laboratory panel (CBC, CMP, coagulation)
+  country: CA
+  median_usd: 3437
+  p25_usd: 3001
+  p75_usd: 4054
+- procedure_id: PROC_003
+  procedure_name: Baseline laboratory panel (CBC, CMP, coagulation)
+  country: AU
+  median_usd: 3388
+  p25_usd: 2777
+  p75_usd: 4042
+- procedure_id: PROC_003
+  procedure_name: Baseline laboratory panel (CBC, CMP, coagulation)
+  country: DE
+  median_usd: 3540
+  p25_usd: 2998
+  p75_usd: 4378
+- procedure_id: PROC_003
+  procedure_name: Baseline laboratory panel (CBC, CMP, coagulation)
+  country: UK
+  median_usd: 3567
+  p25_usd: 2916
+  p75_usd: 4458
+- procedure_id: PROC_003
+  procedure_name: Baseline laboratory panel (CBC, CMP, coagulation)
+  country: FR
+  median_usd: 3664
+  p25_usd: 2958
+  p75_usd: 4126
+- procedure_id: PROC_003
+  procedure_name: Baseline laboratory panel (CBC, CMP, coagulation)
+  country: JP
+  median_usd: 3698
+  p25_usd: 3144
+  p75_usd: 4523
+- procedure_id: PROC_003
+  procedure_name: Baseline laboratory panel (CBC, CMP, coagulation)
+  country: BR
+  median_usd: 2242
+  p25_usd: 1805
+  p75_usd: 2622
+- procedure_id: PROC_003
+  procedure_name: Baseline laboratory panel (CBC, CMP, coagulation)
+  country: IN
+  median_usd: 1461
+  p25_usd: 1231
+  p75_usd: 1821
+- procedure_id: PROC_003
+  procedure_name: Baseline laboratory panel (CBC, CMP, coagulation)
+  country: CN
+  median_usd: 1773
+  p25_usd: 1420
+  p75_usd: 2152
+- procedure_id: PROC_003
+  procedure_name: Baseline laboratory panel (CBC, CMP, coagulation)
+  country: KR
+  median_usd: 2895
+  p25_usd: 2440
+  p75_usd: 3343
+- procedure_id: PROC_003
+  procedure_name: Baseline laboratory panel (CBC, CMP, coagulation)
+  country: ES
+  median_usd: 3644
+  p25_usd: 2948
+  p75_usd: 4287
+- procedure_id: PROC_004
+  procedure_name: "Baseline imaging \u2014 CT chest/abdomen/pelvis"
+  country: US
+  median_usd: 8069
+  p25_usd: 7071
+  p75_usd: 9956
+- procedure_id: PROC_004
+  procedure_name: "Baseline imaging \u2014 CT chest/abdomen/pelvis"
+  country: CA
+  median_usd: 8312
+  p25_usd: 6982
+  p75_usd: 9502
+- procedure_id: PROC_004
+  procedure_name: "Baseline imaging \u2014 CT chest/abdomen/pelvis"
+  country: AU
+  median_usd: 9865
+  p25_usd: 8579
+  p75_usd: 11432
+- procedure_id: PROC_004
+  procedure_name: "Baseline imaging \u2014 CT chest/abdomen/pelvis"
+  country: DE
+  median_usd: 9697
+  p25_usd: 8230
+  p75_usd: 11053
+- procedure_id: PROC_004
+  procedure_name: "Baseline imaging \u2014 CT chest/abdomen/pelvis"
+  country: UK
+  median_usd: 9715
+  p25_usd: 8191
+  p75_usd: 11864
+- procedure_id: PROC_004
+  procedure_name: "Baseline imaging \u2014 CT chest/abdomen/pelvis"
+  country: FR
+  median_usd: 9206
+  p25_usd: 7365
+  p75_usd: 10699
+- procedure_id: PROC_004
+  procedure_name: "Baseline imaging \u2014 CT chest/abdomen/pelvis"
+  country: JP
+  median_usd: 9024
+  p25_usd: 7890
+  p75_usd: 11138
+- procedure_id: PROC_004
+  procedure_name: "Baseline imaging \u2014 CT chest/abdomen/pelvis"
+  country: BR
+  median_usd: 6167
+  p25_usd: 5085
+  p75_usd: 6953
+- procedure_id: PROC_004
+  procedure_name: "Baseline imaging \u2014 CT chest/abdomen/pelvis"
+  country: IN
+  median_usd: 3560
+  p25_usd: 3118
+  p75_usd: 4027
+- procedure_id: PROC_004
+  procedure_name: "Baseline imaging \u2014 CT chest/abdomen/pelvis"
+  country: CN
+  median_usd: 4066
+  p25_usd: 3275
+  p75_usd: 4956
+- procedure_id: PROC_004
+  procedure_name: "Baseline imaging \u2014 CT chest/abdomen/pelvis"
+  country: KR
+  median_usd: 7379
+  p25_usd: 5979
+  p75_usd: 8720
+- procedure_id: PROC_004
+  procedure_name: "Baseline imaging \u2014 CT chest/abdomen/pelvis"
+  country: ES
+  median_usd: 8918
+  p25_usd: 7324
+  p75_usd: 11000
+- procedure_id: PROC_005
+  procedure_name: "Biomarker analysis \u2014 PD-L1 IHC (22C3 assay)"
+  country: US
+  median_usd: 4338
+  p25_usd: 3544
+  p75_usd: 5163
+- procedure_id: PROC_005
+  procedure_name: "Biomarker analysis \u2014 PD-L1 IHC (22C3 assay)"
+  country: CA
+  median_usd: 5037
+  p25_usd: 4111
+  p75_usd: 5846
+- procedure_id: PROC_005
+  procedure_name: "Biomarker analysis \u2014 PD-L1 IHC (22C3 assay)"
+  country: AU
+  median_usd: 5440
+  p25_usd: 4635
+  p75_usd: 6403
+- procedure_id: PROC_005
+  procedure_name: "Biomarker analysis \u2014 PD-L1 IHC (22C3 assay)"
+  country: DE
+  median_usd: 5104
+  p25_usd: 4133
+  p75_usd: 5866
+- procedure_id: PROC_005
+  procedure_name: "Biomarker analysis \u2014 PD-L1 IHC (22C3 assay)"
+  country: UK
+  median_usd: 4758
+  p25_usd: 4030
+  p75_usd: 5471
+- procedure_id: PROC_005
+  procedure_name: "Biomarker analysis \u2014 PD-L1 IHC (22C3 assay)"
+  country: FR
+  median_usd: 4618
+  p25_usd: 3721
+  p75_usd: 5551
+- procedure_id: PROC_005
+  procedure_name: "Biomarker analysis \u2014 PD-L1 IHC (22C3 assay)"
+  country: JP
+  median_usd: 5166
+  p25_usd: 4507
+  p75_usd: 6363
+- procedure_id: PROC_005
+  procedure_name: "Biomarker analysis \u2014 PD-L1 IHC (22C3 assay)"
+  country: BR
+  median_usd: 2775
+  p25_usd: 2273
+  p75_usd: 3349
+- procedure_id: PROC_005
+  procedure_name: "Biomarker analysis \u2014 PD-L1 IHC (22C3 assay)"
+  country: IN
+  median_usd: 1647
+  p25_usd: 1335
+  p75_usd: 2045
+- procedure_id: PROC_005
+  procedure_name: "Biomarker analysis \u2014 PD-L1 IHC (22C3 assay)"
+  country: CN
+  median_usd: 2248
+  p25_usd: 1883
+  p75_usd: 2747
+- procedure_id: PROC_005
+  procedure_name: "Biomarker analysis \u2014 PD-L1 IHC (22C3 assay)"
+  country: KR
+  median_usd: 4034
+  p25_usd: 3289
+  p75_usd: 4569
+- procedure_id: PROC_005
+  procedure_name: "Biomarker analysis \u2014 PD-L1 IHC (22C3 assay)"
+  country: ES
+  median_usd: 4695
+  p25_usd: 3915
+  p75_usd: 5543
+- procedure_id: PROC_006
+  procedure_name: "Infusion administration \u2014 investigational drug (cycle 1 day\
+    \ 1)"
+  country: US
+  median_usd: 12913
+  p25_usd: 11026
+  p75_usd: 16115
+- procedure_id: PROC_006
+  procedure_name: "Infusion administration \u2014 investigational drug (cycle 1 day\
+    \ 1)"
+  country: CA
+  median_usd: 11945
+  p25_usd: 9941
+  p75_usd: 13905
+- procedure_id: PROC_006
+  procedure_name: "Infusion administration \u2014 investigational drug (cycle 1 day\
+    \ 1)"
+  country: AU
+  median_usd: 14633
+  p25_usd: 11997
+  p75_usd: 16751
+- procedure_id: PROC_006
+  procedure_name: "Infusion administration \u2014 investigational drug (cycle 1 day\
+    \ 1)"
+  country: DE
+  median_usd: 13902
+  p25_usd: 11591
+  p75_usd: 16074
+- procedure_id: PROC_006
+  procedure_name: "Infusion administration \u2014 investigational drug (cycle 1 day\
+    \ 1)"
+  country: UK
+  median_usd: 12886
+  p25_usd: 11261
+  p75_usd: 15175
+- procedure_id: PROC_006
+  procedure_name: "Infusion administration \u2014 investigational drug (cycle 1 day\
+    \ 1)"
+  country: FR
+  median_usd: 14898
+  p25_usd: 12574
+  p75_usd: 16784
+- procedure_id: PROC_006
+  procedure_name: "Infusion administration \u2014 investigational drug (cycle 1 day\
+    \ 1)"
+  country: JP
+  median_usd: 17133
+  p25_usd: 14852
+  p75_usd: 21347
+- procedure_id: PROC_006
+  procedure_name: "Infusion administration \u2014 investigational drug (cycle 1 day\
+    \ 1)"
+  country: BR
+  median_usd: 9445
+  p25_usd: 8197
+  p75_usd: 10783
+- procedure_id: PROC_006
+  procedure_name: "Infusion administration \u2014 investigational drug (cycle 1 day\
+    \ 1)"
+  country: IN
+  median_usd: 4879
+  p25_usd: 3987
+  p75_usd: 5719
+- procedure_id: PROC_006
+  procedure_name: "Infusion administration \u2014 investigational drug (cycle 1 day\
+    \ 1)"
+  country: CN
+  median_usd: 5472
+  p25_usd: 4543
+  p75_usd: 6830
+- procedure_id: PROC_006
+  procedure_name: "Infusion administration \u2014 investigational drug (cycle 1 day\
+    \ 1)"
+  country: KR
+  median_usd: 9818
+  p25_usd: 8470
+  p75_usd: 11577
+- procedure_id: PROC_006
+  procedure_name: "Infusion administration \u2014 investigational drug (cycle 1 day\
+    \ 1)"
+  country: ES
+  median_usd: 12975
+  p25_usd: 11374
+  p75_usd: 16211
+- procedure_id: PROC_007
+  procedure_name: "Infusion administration \u2014 subsequent cycles"
+  country: US
+  median_usd: 10337
+  p25_usd: 8864
+  p75_usd: 11785
+- procedure_id: PROC_007
+  procedure_name: "Infusion administration \u2014 subsequent cycles"
+  country: CA
+  median_usd: 10479
+  p25_usd: 9195
+  p75_usd: 12525
+- procedure_id: PROC_007
+  procedure_name: "Infusion administration \u2014 subsequent cycles"
+  country: AU
+  median_usd: 11334
+  p25_usd: 9745
+  p75_usd: 12778
+- procedure_id: PROC_007
+  procedure_name: "Infusion administration \u2014 subsequent cycles"
+  country: DE
+  median_usd: 11967
+  p25_usd: 10055
+  p75_usd: 14730
+- procedure_id: PROC_007
+  procedure_name: "Infusion administration \u2014 subsequent cycles"
+  country: UK
+  median_usd: 10485
+  p25_usd: 9194
+  p75_usd: 11852
+- procedure_id: PROC_007
+  procedure_name: "Infusion administration \u2014 subsequent cycles"
+  country: FR
+  median_usd: 10563
+  p25_usd: 8953
+  p75_usd: 12758
+- procedure_id: PROC_007
+  procedure_name: "Infusion administration \u2014 subsequent cycles"
+  country: JP
+  median_usd: 11940
+  p25_usd: 9667
+  p75_usd: 14755
+- procedure_id: PROC_007
+  procedure_name: "Infusion administration \u2014 subsequent cycles"
+  country: BR
+  median_usd: 6705
+  p25_usd: 5683
+  p75_usd: 8049
+- procedure_id: PROC_007
+  procedure_name: "Infusion administration \u2014 subsequent cycles"
+  country: IN
+  median_usd: 4001
+  p25_usd: 3388
+  p75_usd: 4753
+- procedure_id: PROC_007
+  procedure_name: "Infusion administration \u2014 subsequent cycles"
+  country: CN
+  median_usd: 5632
+  p25_usd: 4598
+  p75_usd: 6832
+- procedure_id: PROC_007
+  procedure_name: "Infusion administration \u2014 subsequent cycles"
+  country: KR
+  median_usd: 8126
+  p25_usd: 6758
+  p75_usd: 9811
+- procedure_id: PROC_007
+  procedure_name: "Infusion administration \u2014 subsequent cycles"
+  country: ES
+  median_usd: 10487
+  p25_usd: 8655
+  p75_usd: 12770
+- procedure_id: PROC_008
+  procedure_name: "Infusion administration \u2014 chemotherapy comparator arm"
+  country: US
+  median_usd: 7323
+  p25_usd: 6127
+  p75_usd: 9152
+- procedure_id: PROC_008
+  procedure_name: "Infusion administration \u2014 chemotherapy comparator arm"
+  country: CA
+  median_usd: 9862
+  p25_usd: 7947
+  p75_usd: 11319
+- procedure_id: PROC_008
+  procedure_name: "Infusion administration \u2014 chemotherapy comparator arm"
+  country: AU
+  median_usd: 8470
+  p25_usd: 7408
+  p75_usd: 10456
+- procedure_id: PROC_008
+  procedure_name: "Infusion administration \u2014 chemotherapy comparator arm"
+  country: DE
+  median_usd: 10238
+  p25_usd: 8493
+  p75_usd: 11677
+- procedure_id: PROC_008
+  procedure_name: "Infusion administration \u2014 chemotherapy comparator arm"
+  country: UK
+  median_usd: 9871
+  p25_usd: 8452
+  p75_usd: 11840
+- procedure_id: PROC_008
+  procedure_name: "Infusion administration \u2014 chemotherapy comparator arm"
+  country: FR
+  median_usd: 10208
+  p25_usd: 8700
+  p75_usd: 11443
+- procedure_id: PROC_008
+  procedure_name: "Infusion administration \u2014 chemotherapy comparator arm"
+  country: JP
+  median_usd: 10976
+  p25_usd: 9044
+  p75_usd: 13240
+- procedure_id: PROC_008
+  procedure_name: "Infusion administration \u2014 chemotherapy comparator arm"
+  country: BR
+  median_usd: 6314
+  p25_usd: 5119
+  p75_usd: 7166
+- procedure_id: PROC_008
+  procedure_name: "Infusion administration \u2014 chemotherapy comparator arm"
+  country: IN
+  median_usd: 2956
+  p25_usd: 2496
+  p75_usd: 3415
+- procedure_id: PROC_008
+  procedure_name: "Infusion administration \u2014 chemotherapy comparator arm"
+  country: CN
+  median_usd: 4183
+  p25_usd: 3587
+  p75_usd: 4796
+- procedure_id: PROC_008
+  procedure_name: "Infusion administration \u2014 chemotherapy comparator arm"
+  country: KR
+  median_usd: 7159
+  p25_usd: 5878
+  p75_usd: 8473
+- procedure_id: PROC_008
+  procedure_name: "Infusion administration \u2014 chemotherapy comparator arm"
+  country: ES
+  median_usd: 9670
+  p25_usd: 8391
+  p75_usd: 10946
+- procedure_id: PROC_009
+  procedure_name: On-treatment safety visit (weeks 3/6/9)
+  country: US
+  median_usd: 2537
+  p25_usd: 2086
+  p75_usd: 2843
+- procedure_id: PROC_009
+  procedure_name: On-treatment safety visit (weeks 3/6/9)
+  country: CA
+  median_usd: 2972
+  p25_usd: 2529
+  p75_usd: 3430
+- procedure_id: PROC_009
+  procedure_name: On-treatment safety visit (weeks 3/6/9)
+  country: AU
+  median_usd: 3007
+  p25_usd: 2538
+  p75_usd: 3535
+- procedure_id: PROC_009
+  procedure_name: On-treatment safety visit (weeks 3/6/9)
+  country: DE
+  median_usd: 2622
+  p25_usd: 2113
+  p75_usd: 3238
+- procedure_id: PROC_009
+  procedure_name: On-treatment safety visit (weeks 3/6/9)
+  country: UK
+  median_usd: 3175
+  p25_usd: 2679
+  p75_usd: 3900
+- procedure_id: PROC_009
+  procedure_name: On-treatment safety visit (weeks 3/6/9)
+  country: FR
+  median_usd: 2951
+  p25_usd: 2396
+  p75_usd: 3354
+- procedure_id: PROC_009
+  procedure_name: On-treatment safety visit (weeks 3/6/9)
+  country: JP
+  median_usd: 3081
+  p25_usd: 2686
+  p75_usd: 3770
+- procedure_id: PROC_009
+  procedure_name: On-treatment safety visit (weeks 3/6/9)
+  country: BR
+  median_usd: 1965
+  p25_usd: 1713
+  p75_usd: 2254
+- procedure_id: PROC_009
+  procedure_name: On-treatment safety visit (weeks 3/6/9)
+  country: IN
+  median_usd: 971
+  p25_usd: 785
+  p75_usd: 1186
+- procedure_id: PROC_009
+  procedure_name: On-treatment safety visit (weeks 3/6/9)
+  country: CN
+  median_usd: 1411
+  p25_usd: 1175
+  p75_usd: 1694
+- procedure_id: PROC_009
+  procedure_name: On-treatment safety visit (weeks 3/6/9)
+  country: KR
+  median_usd: 2014
+  p25_usd: 1761
+  p75_usd: 2482
+- procedure_id: PROC_009
+  procedure_name: On-treatment safety visit (weeks 3/6/9)
+  country: ES
+  median_usd: 3110
+  p25_usd: 2690
+  p75_usd: 3840
+- procedure_id: PROC_010
+  procedure_name: On-treatment laboratory panel
+  country: US
+  median_usd: 1747
+  p25_usd: 1501
+  p75_usd: 2032
+- procedure_id: PROC_010
+  procedure_name: On-treatment laboratory panel
+  country: CA
+  median_usd: 2350
+  p25_usd: 2031
+  p75_usd: 2896
+- procedure_id: PROC_010
+  procedure_name: On-treatment laboratory panel
+  country: AU
+  median_usd: 2331
+  p25_usd: 1915
+  p75_usd: 2849
+- procedure_id: PROC_010
+  procedure_name: On-treatment laboratory panel
+  country: DE
+  median_usd: 2054
+  p25_usd: 1787
+  p75_usd: 2530
+- procedure_id: PROC_010
+  procedure_name: On-treatment laboratory panel
+  country: UK
+  median_usd: 2062
+  p25_usd: 1784
+  p75_usd: 2433
+- procedure_id: PROC_010
+  procedure_name: On-treatment laboratory panel
+  country: FR
+  median_usd: 2105
+  p25_usd: 1818
+  p75_usd: 2420
+- procedure_id: PROC_010
+  procedure_name: On-treatment laboratory panel
+  country: JP
+  median_usd: 2183
+  p25_usd: 1780
+  p75_usd: 2538
+- procedure_id: PROC_010
+  procedure_name: On-treatment laboratory panel
+  country: BR
+  median_usd: 1501
+  p25_usd: 1317
+  p75_usd: 1736
+- procedure_id: PROC_010
+  procedure_name: On-treatment laboratory panel
+  country: IN
+  median_usd: 816
+  p25_usd: 679
+  p75_usd: 1018
+- procedure_id: PROC_010
+  procedure_name: On-treatment laboratory panel
+  country: CN
+  median_usd: 995
+  p25_usd: 871
+  p75_usd: 1129
+- procedure_id: PROC_010
+  procedure_name: On-treatment laboratory panel
+  country: KR
+  median_usd: 1865
+  p25_usd: 1519
+  p75_usd: 2322
+- procedure_id: PROC_010
+  procedure_name: On-treatment laboratory panel
+  country: ES
+  median_usd: 2010
+  p25_usd: 1625
+  p75_usd: 2365
+- procedure_id: PROC_011
+  procedure_name: "Response assessment imaging \u2014 CT (every 6 weeks)"
+  country: US
+  median_usd: 7890
+  p25_usd: 6510
+  p75_usd: 9459
+- procedure_id: PROC_011
+  procedure_name: "Response assessment imaging \u2014 CT (every 6 weeks)"
+  country: CA
+  median_usd: 8101
+  p25_usd: 6730
+  p75_usd: 9680
+- procedure_id: PROC_011
+  procedure_name: "Response assessment imaging \u2014 CT (every 6 weeks)"
+  country: AU
+  median_usd: 7744
+  p25_usd: 6634
+  p75_usd: 8675
+- procedure_id: PROC_011
+  procedure_name: "Response assessment imaging \u2014 CT (every 6 weeks)"
+  country: DE
+  median_usd: 9481
+  p25_usd: 7993
+  p75_usd: 11505
+- procedure_id: PROC_011
+  procedure_name: "Response assessment imaging \u2014 CT (every 6 weeks)"
+  country: UK
+  median_usd: 8864
+  p25_usd: 7567
+  p75_usd: 10347
+- procedure_id: PROC_011
+  procedure_name: "Response assessment imaging \u2014 CT (every 6 weeks)"
+  country: FR
+  median_usd: 7513
+  p25_usd: 6410
+  p75_usd: 8737
+- procedure_id: PROC_011
+  procedure_name: "Response assessment imaging \u2014 CT (every 6 weeks)"
+  country: JP
+  median_usd: 8932
+  p25_usd: 7752
+  p75_usd: 10840
+- procedure_id: PROC_011
+  procedure_name: "Response assessment imaging \u2014 CT (every 6 weeks)"
+  country: BR
+  median_usd: 4985
+  p25_usd: 4111
+  p75_usd: 5848
+- procedure_id: PROC_011
+  procedure_name: "Response assessment imaging \u2014 CT (every 6 weeks)"
+  country: IN
+  median_usd: 2922
+  p25_usd: 2407
+  p75_usd: 3321
+- procedure_id: PROC_011
+  procedure_name: "Response assessment imaging \u2014 CT (every 6 weeks)"
+  country: CN
+  median_usd: 3669
+  p25_usd: 3211
+  p75_usd: 4432
+- procedure_id: PROC_011
+  procedure_name: "Response assessment imaging \u2014 CT (every 6 weeks)"
+  country: KR
+  median_usd: 6973
+  p25_usd: 5922
+  p75_usd: 8083
+- procedure_id: PROC_011
+  procedure_name: "Response assessment imaging \u2014 CT (every 6 weeks)"
+  country: ES
+  median_usd: 8171
+  p25_usd: 6537
+  p75_usd: 9456
+- procedure_id: PROC_012
+  procedure_name: "ECG \u2014 12-lead resting"
+  country: US
+  median_usd: 635
+  p25_usd: 537
+  p75_usd: 765
+- procedure_id: PROC_012
+  procedure_name: "ECG \u2014 12-lead resting"
+  country: CA
+  median_usd: 692
+  p25_usd: 578
+  p75_usd: 794
+- procedure_id: PROC_012
+  procedure_name: "ECG \u2014 12-lead resting"
+  country: AU
+  median_usd: 706
+  p25_usd: 616
+  p75_usd: 864
+- procedure_id: PROC_012
+  procedure_name: "ECG \u2014 12-lead resting"
+  country: DE
+  median_usd: 684
+  p25_usd: 552
+  p75_usd: 812
+- procedure_id: PROC_012
+  procedure_name: "ECG \u2014 12-lead resting"
+  country: UK
+  median_usd: 747
+  p25_usd: 618
+  p75_usd: 916
+- procedure_id: PROC_012
+  procedure_name: "ECG \u2014 12-lead resting"
+  country: FR
+  median_usd: 767
+  p25_usd: 655
+  p75_usd: 881
+- procedure_id: PROC_012
+  procedure_name: "ECG \u2014 12-lead resting"
+  country: JP
+  median_usd: 749
+  p25_usd: 601
+  p75_usd: 863
+- procedure_id: PROC_012
+  procedure_name: "ECG \u2014 12-lead resting"
+  country: BR
+  median_usd: 450
+  p25_usd: 391
+  p75_usd: 508
+- procedure_id: PROC_012
+  procedure_name: "ECG \u2014 12-lead resting"
+  country: IN
+  median_usd: 253
+  p25_usd: 215
+  p75_usd: 290
+- procedure_id: PROC_012
+  procedure_name: "ECG \u2014 12-lead resting"
+  country: CN
+  median_usd: 338
+  p25_usd: 284
+  p75_usd: 389
+- procedure_id: PROC_012
+  procedure_name: "ECG \u2014 12-lead resting"
+  country: KR
+  median_usd: 570
+  p25_usd: 456
+  p75_usd: 694
+- procedure_id: PROC_012
+  procedure_name: "ECG \u2014 12-lead resting"
+  country: ES
+  median_usd: 743
+  p25_usd: 601
+  p75_usd: 873
+- procedure_id: PROC_013
+  procedure_name: ECOG performance status assessment
+  country: US
+  median_usd: 941
+  p25_usd: 825
+  p75_usd: 1117
+- procedure_id: PROC_013
+  procedure_name: ECOG performance status assessment
+  country: CA
+  median_usd: 983
+  p25_usd: 806
+  p75_usd: 1209
+- procedure_id: PROC_013
+  procedure_name: ECOG performance status assessment
+  country: AU
+  median_usd: 1110
+  p25_usd: 959
+  p75_usd: 1340
+- procedure_id: PROC_013
+  procedure_name: ECOG performance status assessment
+  country: DE
+  median_usd: 1310
+  p25_usd: 1110
+  p75_usd: 1629
+- procedure_id: PROC_013
+  procedure_name: ECOG performance status assessment
+  country: UK
+  median_usd: 1250
+  p25_usd: 1061
+  p75_usd: 1517
+- procedure_id: PROC_013
+  procedure_name: ECOG performance status assessment
+  country: FR
+  median_usd: 1144
+  p25_usd: 991
+  p75_usd: 1363
+- procedure_id: PROC_013
+  procedure_name: ECOG performance status assessment
+  country: JP
+  median_usd: 1397
+  p25_usd: 1201
+  p75_usd: 1651
+- procedure_id: PROC_013
+  procedure_name: ECOG performance status assessment
+  country: BR
+  median_usd: 673
+  p25_usd: 552
+  p75_usd: 810
+- procedure_id: PROC_013
+  procedure_name: ECOG performance status assessment
+  country: IN
+  median_usd: 434
+  p25_usd: 365
+  p75_usd: 521
+- procedure_id: PROC_013
+  procedure_name: ECOG performance status assessment
+  country: CN
+  median_usd: 482
+  p25_usd: 389
+  p75_usd: 558
+- procedure_id: PROC_013
+  procedure_name: ECOG performance status assessment
+  country: KR
+  median_usd: 819
+  p25_usd: 676
+  p75_usd: 975
+- procedure_id: PROC_013
+  procedure_name: ECOG performance status assessment
+  country: ES
+  median_usd: 1006
+  p25_usd: 823
+  p75_usd: 1217
+- procedure_id: PROC_014
+  procedure_name: "Patient-reported outcomes \u2014 LCSS questionnaire"
+  country: US
+  median_usd: 607
+  p25_usd: 489
+  p75_usd: 712
+- procedure_id: PROC_014
+  procedure_name: "Patient-reported outcomes \u2014 LCSS questionnaire"
+  country: CA
+  median_usd: 631
+  p25_usd: 526
+  p75_usd: 724
+- procedure_id: PROC_014
+  procedure_name: "Patient-reported outcomes \u2014 LCSS questionnaire"
+  country: AU
+  median_usd: 624
+  p25_usd: 544
+  p75_usd: 746
+- procedure_id: PROC_014
+  procedure_name: "Patient-reported outcomes \u2014 LCSS questionnaire"
+  country: DE
+  median_usd: 696
+  p25_usd: 605
+  p75_usd: 849
+- procedure_id: PROC_014
+  procedure_name: "Patient-reported outcomes \u2014 LCSS questionnaire"
+  country: UK
+  median_usd: 629
+  p25_usd: 503
+  p75_usd: 733
+- procedure_id: PROC_014
+  procedure_name: "Patient-reported outcomes \u2014 LCSS questionnaire"
+  country: FR
+  median_usd: 687
+  p25_usd: 597
+  p75_usd: 855
+- procedure_id: PROC_014
+  procedure_name: "Patient-reported outcomes \u2014 LCSS questionnaire"
+  country: JP
+  median_usd: 708
+  p25_usd: 609
+  p75_usd: 843
+- procedure_id: PROC_014
+  procedure_name: "Patient-reported outcomes \u2014 LCSS questionnaire"
+  country: BR
+  median_usd: 415
+  p25_usd: 339
+  p75_usd: 477
+- procedure_id: PROC_014
+  procedure_name: "Patient-reported outcomes \u2014 LCSS questionnaire"
+  country: IN
+  median_usd: 228
+  p25_usd: 183
+  p75_usd: 265
+- procedure_id: PROC_014
+  procedure_name: "Patient-reported outcomes \u2014 LCSS questionnaire"
+  country: CN
+  median_usd: 301
+  p25_usd: 251
+  p75_usd: 344
+- procedure_id: PROC_014
+  procedure_name: "Patient-reported outcomes \u2014 LCSS questionnaire"
+  country: KR
+  median_usd: 487
+  p25_usd: 395
+  p75_usd: 585
+- procedure_id: PROC_014
+  procedure_name: "Patient-reported outcomes \u2014 LCSS questionnaire"
+  country: ES
+  median_usd: 553
+  p25_usd: 460
+  p75_usd: 660
+- procedure_id: PROC_015
+  procedure_name: Serious adverse event management (per event)
+  country: US
+  median_usd: 14468
+  p25_usd: 12318
+  p75_usd: 16459
+- procedure_id: PROC_015
+  procedure_name: Serious adverse event management (per event)
+  country: CA
+  median_usd: 17464
+  p25_usd: 14041
+  p75_usd: 20420
+- procedure_id: PROC_015
+  procedure_name: Serious adverse event management (per event)
+  country: AU
+  median_usd: 16710
+  p25_usd: 13805
+  p75_usd: 20369
+- procedure_id: PROC_015
+  procedure_name: Serious adverse event management (per event)
+  country: DE
+  median_usd: 18224
+  p25_usd: 15676
+  p75_usd: 22382
+- procedure_id: PROC_015
+  procedure_name: Serious adverse event management (per event)
+  country: UK
+  median_usd: 17192
+  p25_usd: 13866
+  p75_usd: 19298
+- procedure_id: PROC_015
+  procedure_name: Serious adverse event management (per event)
+  country: FR
+  median_usd: 18451
+  p25_usd: 16237
+  p75_usd: 21505
+- procedure_id: PROC_015
+  procedure_name: Serious adverse event management (per event)
+  country: JP
+  median_usd: 21135
+  p25_usd: 18229
+  p75_usd: 25462
+- procedure_id: PROC_015
+  procedure_name: Serious adverse event management (per event)
+  country: BR
+  median_usd: 12121
+  p25_usd: 10618
+  p75_usd: 13890
+- procedure_id: PROC_015
+  procedure_name: Serious adverse event management (per event)
+  country: IN
+  median_usd: 5777
+  p25_usd: 4692
+  p75_usd: 6565
+- procedure_id: PROC_015
+  procedure_name: Serious adverse event management (per event)
+  country: CN
+  median_usd: 8492
+  p25_usd: 7177
+  p75_usd: 9752
+- procedure_id: PROC_015
+  procedure_name: Serious adverse event management (per event)
+  country: KR
+  median_usd: 14536
+  p25_usd: 12521
+  p75_usd: 16597
+- procedure_id: PROC_015
+  procedure_name: Serious adverse event management (per event)
+  country: ES
+  median_usd: 18079
+  p25_usd: 15545
+  p75_usd: 20518
+- procedure_id: PROC_016
+  procedure_name: End-of-treatment visit
+  country: US
+  median_usd: 3075
+  p25_usd: 2697
+  p75_usd: 3487
+- procedure_id: PROC_016
+  procedure_name: End-of-treatment visit
+  country: CA
+  median_usd: 2733
+  p25_usd: 2255
+  p75_usd: 3302
+- procedure_id: PROC_016
+  procedure_name: End-of-treatment visit
+  country: AU
+  median_usd: 3487
+  p25_usd: 2900
+  p75_usd: 4230
+- procedure_id: PROC_016
+  procedure_name: End-of-treatment visit
+  country: DE
+  median_usd: 2950
+  p25_usd: 2523
+  p75_usd: 3545
+- procedure_id: PROC_016
+  procedure_name: End-of-treatment visit
+  country: UK
+  median_usd: 2893
+  p25_usd: 2493
+  p75_usd: 3560
+- procedure_id: PROC_016
+  procedure_name: End-of-treatment visit
+  country: FR
+  median_usd: 3276
+  p25_usd: 2653
+  p75_usd: 4088
+- procedure_id: PROC_016
+  procedure_name: End-of-treatment visit
+  country: JP
+  median_usd: 3812
+  p25_usd: 3155
+  p75_usd: 4482
+- procedure_id: PROC_016
+  procedure_name: End-of-treatment visit
+  country: BR
+  median_usd: 1937
+  p25_usd: 1628
+  p75_usd: 2255
+- procedure_id: PROC_016
+  procedure_name: End-of-treatment visit
+  country: IN
+  median_usd: 1238
+  p25_usd: 1072
+  p75_usd: 1404
+- procedure_id: PROC_016
+  procedure_name: End-of-treatment visit
+  country: CN
+  median_usd: 1586
+  p25_usd: 1349
+  p75_usd: 1947
+- procedure_id: PROC_016
+  procedure_name: End-of-treatment visit
+  country: KR
+  median_usd: 2548
+  p25_usd: 2127
+  p75_usd: 3097
+- procedure_id: PROC_016
+  procedure_name: End-of-treatment visit
+  country: ES
+  median_usd: 3429
+  p25_usd: 2817
+  p75_usd: 4201
+- procedure_id: PROC_017
+  procedure_name: End-of-treatment laboratory panel
+  country: US
+  median_usd: 2127
+  p25_usd: 1784
+  p75_usd: 2503
+- procedure_id: PROC_017
+  procedure_name: End-of-treatment laboratory panel
+  country: CA
+  median_usd: 2403
+  p25_usd: 1974
+  p75_usd: 2957
+- procedure_id: PROC_017
+  procedure_name: End-of-treatment laboratory panel
+  country: AU
+  median_usd: 2503
+  p25_usd: 2020
+  p75_usd: 3090
+- procedure_id: PROC_017
+  procedure_name: End-of-treatment laboratory panel
+  country: DE
+  median_usd: 2275
+  p25_usd: 1905
+  p75_usd: 2729
+- procedure_id: PROC_017
+  procedure_name: End-of-treatment laboratory panel
+  country: UK
+  median_usd: 2292
+  p25_usd: 1839
+  p75_usd: 2821
+- procedure_id: PROC_017
+  procedure_name: End-of-treatment laboratory panel
+  country: FR
+  median_usd: 2181
+  p25_usd: 1782
+  p75_usd: 2669
+- procedure_id: PROC_017
+  procedure_name: End-of-treatment laboratory panel
+  country: JP
+  median_usd: 2534
+  p25_usd: 2206
+  p75_usd: 3069
+- procedure_id: PROC_017
+  procedure_name: End-of-treatment laboratory panel
+  country: BR
+  median_usd: 1396
+  p25_usd: 1118
+  p75_usd: 1736
+- procedure_id: PROC_017
+  procedure_name: End-of-treatment laboratory panel
+  country: IN
+  median_usd: 759
+  p25_usd: 651
+  p75_usd: 898
+- procedure_id: PROC_017
+  procedure_name: End-of-treatment laboratory panel
+  country: CN
+  median_usd: 1119
+  p25_usd: 957
+  p75_usd: 1347
+- procedure_id: PROC_017
+  procedure_name: End-of-treatment laboratory panel
+  country: KR
+  median_usd: 1788
+  p25_usd: 1544
+  p75_usd: 2024
+- procedure_id: PROC_017
+  procedure_name: End-of-treatment laboratory panel
+  country: ES
+  median_usd: 2125
+  p25_usd: 1818
+  p75_usd: 2465
+- procedure_id: PROC_018
+  procedure_name: Survival follow-up contact (telephone)
+  country: US
+  median_usd: 416
+  p25_usd: 349
+  p75_usd: 495
+- procedure_id: PROC_018
+  procedure_name: Survival follow-up contact (telephone)
+  country: CA
+  median_usd: 433
+  p25_usd: 372
+  p75_usd: 504
+- procedure_id: PROC_018
+  procedure_name: Survival follow-up contact (telephone)
+  country: AU
+  median_usd: 471
+  p25_usd: 387
+  p75_usd: 543
+- procedure_id: PROC_018
+  procedure_name: Survival follow-up contact (telephone)
+  country: DE
+  median_usd: 426
+  p25_usd: 347
+  p75_usd: 484
+- procedure_id: PROC_018
+  procedure_name: Survival follow-up contact (telephone)
+  country: UK
+  median_usd: 461
+  p25_usd: 397
+  p75_usd: 527
+- procedure_id: PROC_018
+  procedure_name: Survival follow-up contact (telephone)
+  country: FR
+  median_usd: 426
+  p25_usd: 357
+  p75_usd: 517
+- procedure_id: PROC_018
+  procedure_name: Survival follow-up contact (telephone)
+  country: JP
+  median_usd: 568
+  p25_usd: 478
+  p75_usd: 657
+- procedure_id: PROC_018
+  procedure_name: Survival follow-up contact (telephone)
+  country: BR
+  median_usd: 258
+  p25_usd: 210
+  p75_usd: 297
+- procedure_id: PROC_018
+  procedure_name: Survival follow-up contact (telephone)
+  country: IN
+  median_usd: 151
+  p25_usd: 121
+  p75_usd: 180
+- procedure_id: PROC_018
+  procedure_name: Survival follow-up contact (telephone)
+  country: CN
+  median_usd: 193
+  p25_usd: 169
+  p75_usd: 230
+- procedure_id: PROC_018
+  procedure_name: Survival follow-up contact (telephone)
+  country: KR
+  median_usd: 363
+  p25_usd: 294
+  p75_usd: 448
+- procedure_id: PROC_018
+  procedure_name: Survival follow-up contact (telephone)
+  country: ES
+  median_usd: 440
+  p25_usd: 383
+  p75_usd: 526
+- procedure_id: PROC_019
+  procedure_name: "Tumour biopsy \u2014 fresh tissue collection"
+  country: US
+  median_usd: 10800
+  p25_usd: 9021
+  p75_usd: 12355
+- procedure_id: PROC_019
+  procedure_name: "Tumour biopsy \u2014 fresh tissue collection"
+  country: CA
+  median_usd: 10485
+  p25_usd: 9177
+  p75_usd: 12394
+- procedure_id: PROC_019
+  procedure_name: "Tumour biopsy \u2014 fresh tissue collection"
+  country: AU
+  median_usd: 12893
+  p25_usd: 10728
+  p75_usd: 14564
+- procedure_id: PROC_019
+  procedure_name: "Tumour biopsy \u2014 fresh tissue collection"
+  country: DE
+  median_usd: 12901
+  p25_usd: 10376
+  p75_usd: 14699
+- procedure_id: PROC_019
+  procedure_name: "Tumour biopsy \u2014 fresh tissue collection"
+  country: UK
+  median_usd: 12369
+  p25_usd: 10196
+  p75_usd: 15451
+- procedure_id: PROC_019
+  procedure_name: "Tumour biopsy \u2014 fresh tissue collection"
+  country: FR
+  median_usd: 11070
+  p25_usd: 9533
+  p75_usd: 13271
+- procedure_id: PROC_019
+  procedure_name: "Tumour biopsy \u2014 fresh tissue collection"
+  country: JP
+  median_usd: 14549
+  p25_usd: 11902
+  p75_usd: 17283
+- procedure_id: PROC_019
+  procedure_name: "Tumour biopsy \u2014 fresh tissue collection"
+  country: BR
+  median_usd: 7526
+  p25_usd: 6287
+  p75_usd: 9271
+- procedure_id: PROC_019
+  procedure_name: "Tumour biopsy \u2014 fresh tissue collection"
+  country: IN
+  median_usd: 4864
+  p25_usd: 4010
+  p75_usd: 5840
+- procedure_id: PROC_019
+  procedure_name: "Tumour biopsy \u2014 fresh tissue collection"
+  country: CN
+  median_usd: 5583
+  p25_usd: 4797
+  p75_usd: 6941
+- procedure_id: PROC_019
+  procedure_name: "Tumour biopsy \u2014 fresh tissue collection"
+  country: KR
+  median_usd: 8599
+  p25_usd: 7024
+  p75_usd: 10369
+- procedure_id: PROC_019
+  procedure_name: "Tumour biopsy \u2014 fresh tissue collection"
+  country: ES
+  median_usd: 10783
+  p25_usd: 8776
+  p75_usd: 12182
+- procedure_id: PROC_020
+  procedure_name: "Circulating tumour DNA \u2014 liquid biopsy"
+  country: US
+  median_usd: 5689
+  p25_usd: 4756
+  p75_usd: 6811
+- procedure_id: PROC_020
+  procedure_name: "Circulating tumour DNA \u2014 liquid biopsy"
+  country: CA
+  median_usd: 6627
+  p25_usd: 5424
+  p75_usd: 8031
+- procedure_id: PROC_020
+  procedure_name: "Circulating tumour DNA \u2014 liquid biopsy"
+  country: AU
+  median_usd: 7452
+  p25_usd: 6232
+  p75_usd: 9012
+- procedure_id: PROC_020
+  procedure_name: "Circulating tumour DNA \u2014 liquid biopsy"
+  country: DE
+  median_usd: 8185
+  p25_usd: 7064
+  p75_usd: 9832
+- procedure_id: PROC_020
+  procedure_name: "Circulating tumour DNA \u2014 liquid biopsy"
+  country: UK
+  median_usd: 7515
+  p25_usd: 6573
+  p75_usd: 8832
+- procedure_id: PROC_020
+  procedure_name: "Circulating tumour DNA \u2014 liquid biopsy"
+  country: FR
+  median_usd: 7313
+  p25_usd: 6229
+  p75_usd: 9054
+- procedure_id: PROC_020
+  procedure_name: "Circulating tumour DNA \u2014 liquid biopsy"
+  country: JP
+  median_usd: 8708
+  p25_usd: 7016
+  p75_usd: 9941
+- procedure_id: PROC_020
+  procedure_name: "Circulating tumour DNA \u2014 liquid biopsy"
+  country: BR
+  median_usd: 4313
+  p25_usd: 3709
+  p75_usd: 5150
+- procedure_id: PROC_020
+  procedure_name: "Circulating tumour DNA \u2014 liquid biopsy"
+  country: IN
+  median_usd: 2453
+  p25_usd: 1987
+  p75_usd: 2967
+- procedure_id: PROC_020
+  procedure_name: "Circulating tumour DNA \u2014 liquid biopsy"
+  country: CN
+  median_usd: 3385
+  p25_usd: 2963
+  p75_usd: 4011
+- procedure_id: PROC_020
+  procedure_name: "Circulating tumour DNA \u2014 liquid biopsy"
+  country: KR
+  median_usd: 5483
+  p25_usd: 4422
+  p75_usd: 6169
+- procedure_id: PROC_020
+  procedure_name: "Circulating tumour DNA \u2014 liquid biopsy"
+  country: ES
+  median_usd: 6863
+  p25_usd: 5667
+  p75_usd: 7910
+- procedure_id: PROC_021
+  procedure_name: Pharmacokinetic sampling (intensive)
+  country: US
+  median_usd: 4784
+  p25_usd: 4195
+  p75_usd: 5878
+- procedure_id: PROC_021
+  procedure_name: Pharmacokinetic sampling (intensive)
+  country: CA
+  median_usd: 5832
+  p25_usd: 5109
+  p75_usd: 7290
+- procedure_id: PROC_021
+  procedure_name: Pharmacokinetic sampling (intensive)
+  country: AU
+  median_usd: 6076
+  p25_usd: 4992
+  p75_usd: 6837
+- procedure_id: PROC_021
+  procedure_name: Pharmacokinetic sampling (intensive)
+  country: DE
+  median_usd: 6475
+  p25_usd: 5424
+  p75_usd: 7800
+- procedure_id: PROC_021
+  procedure_name: Pharmacokinetic sampling (intensive)
+  country: UK
+  median_usd: 6534
+  p25_usd: 5322
+  p75_usd: 7815
+- procedure_id: PROC_021
+  procedure_name: Pharmacokinetic sampling (intensive)
+  country: FR
+  median_usd: 6133
+  p25_usd: 5148
+  p75_usd: 6942
+- procedure_id: PROC_021
+  procedure_name: Pharmacokinetic sampling (intensive)
+  country: JP
+  median_usd: 6388
+  p25_usd: 5281
+  p75_usd: 7711
+- procedure_id: PROC_021
+  procedure_name: Pharmacokinetic sampling (intensive)
+  country: BR
+  median_usd: 4032
+  p25_usd: 3332
+  p75_usd: 4879
+- procedure_id: PROC_021
+  procedure_name: Pharmacokinetic sampling (intensive)
+  country: IN
+  median_usd: 2014
+  p25_usd: 1763
+  p75_usd: 2469
+- procedure_id: PROC_021
+  procedure_name: Pharmacokinetic sampling (intensive)
+  country: CN
+  median_usd: 2684
+  p25_usd: 2245
+  p75_usd: 3116
+- procedure_id: PROC_021
+  procedure_name: Pharmacokinetic sampling (intensive)
+  country: KR
+  median_usd: 4317
+  p25_usd: 3789
+  p75_usd: 5062
+- procedure_id: PROC_021
+  procedure_name: Pharmacokinetic sampling (intensive)
+  country: ES
+  median_usd: 5748
+  p25_usd: 5053
+  p75_usd: 6929
+- procedure_id: PROC_022
+  procedure_name: Pharmacokinetic sampling (sparse)
+  country: US
+  median_usd: 2885
+  p25_usd: 2403
+  p75_usd: 3302
+- procedure_id: PROC_022
+  procedure_name: Pharmacokinetic sampling (sparse)
+  country: CA
+  median_usd: 2982
+  p25_usd: 2566
+  p75_usd: 3582
+- procedure_id: PROC_022
+  procedure_name: Pharmacokinetic sampling (sparse)
+  country: AU
+  median_usd: 3338
+  p25_usd: 2725
+  p75_usd: 3977
+- procedure_id: PROC_022
+  procedure_name: Pharmacokinetic sampling (sparse)
+  country: DE
+  median_usd: 3622
+  p25_usd: 3025
+  p75_usd: 4385
+- procedure_id: PROC_022
+  procedure_name: Pharmacokinetic sampling (sparse)
+  country: UK
+  median_usd: 2908
+  p25_usd: 2553
+  p75_usd: 3487
+- procedure_id: PROC_022
+  procedure_name: Pharmacokinetic sampling (sparse)
+  country: FR
+  median_usd: 2999
+  p25_usd: 2437
+  p75_usd: 3574
+- procedure_id: PROC_022
+  procedure_name: Pharmacokinetic sampling (sparse)
+  country: JP
+  median_usd: 3615
+  p25_usd: 2919
+  p75_usd: 4515
+- procedure_id: PROC_022
+  procedure_name: Pharmacokinetic sampling (sparse)
+  country: BR
+  median_usd: 2197
+  p25_usd: 1839
+  p75_usd: 2494
+- procedure_id: PROC_022
+  procedure_name: Pharmacokinetic sampling (sparse)
+  country: IN
+  median_usd: 1233
+  p25_usd: 1036
+  p75_usd: 1496
+- procedure_id: PROC_022
+  procedure_name: Pharmacokinetic sampling (sparse)
+  country: CN
+  median_usd: 1431
+  p25_usd: 1176
+  p75_usd: 1758
+- procedure_id: PROC_022
+  procedure_name: Pharmacokinetic sampling (sparse)
+  country: KR
+  median_usd: 2707
+  p25_usd: 2218
+  p75_usd: 3226
+- procedure_id: PROC_022
+  procedure_name: Pharmacokinetic sampling (sparse)
+  country: ES
+  median_usd: 2998
+  p25_usd: 2620
+  p75_usd: 3556
+- procedure_id: PROC_023
+  procedure_name: Immunogenicity assessment (ADA)
+  country: US
+  median_usd: 5045
+  p25_usd: 4385
+  p75_usd: 5832
+- procedure_id: PROC_023
+  procedure_name: Immunogenicity assessment (ADA)
+  country: CA
+  median_usd: 5342
+  p25_usd: 4451
+  p75_usd: 6632
+- procedure_id: PROC_023
+  procedure_name: Immunogenicity assessment (ADA)
+  country: AU
+  median_usd: 5096
+  p25_usd: 4411
+  p75_usd: 5895
+- procedure_id: PROC_023
+  procedure_name: Immunogenicity assessment (ADA)
+  country: DE
+  median_usd: 5061
+  p25_usd: 4286
+  p75_usd: 6326
+- procedure_id: PROC_023
+  procedure_name: Immunogenicity assessment (ADA)
+  country: UK
+  median_usd: 5166
+  p25_usd: 4194
+  p75_usd: 6148
+- procedure_id: PROC_023
+  procedure_name: Immunogenicity assessment (ADA)
+  country: FR
+  median_usd: 4986
+  p25_usd: 4209
+  p75_usd: 5937
+- procedure_id: PROC_023
+  procedure_name: Immunogenicity assessment (ADA)
+  country: JP
+  median_usd: 5718
+  p25_usd: 4722
+  p75_usd: 6544
+- procedure_id: PROC_023
+  procedure_name: Immunogenicity assessment (ADA)
+  country: BR
+  median_usd: 3390
+  p25_usd: 2867
+  p75_usd: 3900
+- procedure_id: PROC_023
+  procedure_name: Immunogenicity assessment (ADA)
+  country: IN
+  median_usd: 1972
+  p25_usd: 1584
+  p75_usd: 2400
+- procedure_id: PROC_023
+  procedure_name: Immunogenicity assessment (ADA)
+  country: CN
+  median_usd: 2426
+  p25_usd: 2098
+  p75_usd: 2839
+- procedure_id: PROC_023
+  procedure_name: Immunogenicity assessment (ADA)
+  country: KR
+  median_usd: 4085
+  p25_usd: 3536
+  p75_usd: 5096
+- procedure_id: PROC_023
+  procedure_name: Immunogenicity assessment (ADA)
+  country: ES
+  median_usd: 4988
+  p25_usd: 4005
+  p75_usd: 5912
+- procedure_id: PROC_024
+  procedure_name: Site initiation visit (pass-through)
+  country: US
+  median_usd: 24315
+  p25_usd: 21144
+  p75_usd: 29996
+- procedure_id: PROC_024
+  procedure_name: Site initiation visit (pass-through)
+  country: CA
+  median_usd: 25336
+  p25_usd: 21335
+  p75_usd: 29881
+- procedure_id: PROC_024
+  procedure_name: Site initiation visit (pass-through)
+  country: AU
+  median_usd: 27578
+  p25_usd: 22967
+  p75_usd: 33235
+- procedure_id: PROC_024
+  procedure_name: Site initiation visit (pass-through)
+  country: DE
+  median_usd: 25100
+  p25_usd: 21023
+  p75_usd: 31275
+- procedure_id: PROC_024
+  procedure_name: Site initiation visit (pass-through)
+  country: UK
+  median_usd: 25623
+  p25_usd: 21918
+  p75_usd: 30862
+- procedure_id: PROC_024
+  procedure_name: Site initiation visit (pass-through)
+  country: FR
+  median_usd: 28906
+  p25_usd: 25096
+  p75_usd: 35604
+- procedure_id: PROC_024
+  procedure_name: Site initiation visit (pass-through)
+  country: JP
+  median_usd: 28893
+  p25_usd: 23846
+  p75_usd: 35060
+- procedure_id: PROC_024
+  procedure_name: Site initiation visit (pass-through)
+  country: BR
+  median_usd: 17697
+  p25_usd: 15393
+  p75_usd: 19903
+- procedure_id: PROC_024
+  procedure_name: Site initiation visit (pass-through)
+  country: IN
+  median_usd: 8534
+  p25_usd: 7258
+  p75_usd: 10580
+- procedure_id: PROC_024
+  procedure_name: Site initiation visit (pass-through)
+  country: CN
+  median_usd: 13321
+  p25_usd: 11453
+  p75_usd: 15671
+- procedure_id: PROC_024
+  procedure_name: Site initiation visit (pass-through)
+  country: KR
+  median_usd: 18280
+  p25_usd: 15551
+  p75_usd: 22547
+- procedure_id: PROC_024
+  procedure_name: Site initiation visit (pass-through)
+  country: ES
+  median_usd: 25357
+  p25_usd: 21693
+  p75_usd: 31378
+- procedure_id: PROC_025
+  procedure_name: "Investigator meeting \u2014 travel reimbursement"
+  country: US
+  median_usd: 7271
+  p25_usd: 6280
+  p75_usd: 8421
+- procedure_id: PROC_025
+  procedure_name: "Investigator meeting \u2014 travel reimbursement"
+  country: CA
+  median_usd: 8548
+  p25_usd: 6938
+  p75_usd: 10164
+- procedure_id: PROC_025
+  procedure_name: "Investigator meeting \u2014 travel reimbursement"
+  country: AU
+  median_usd: 9118
+  p25_usd: 7872
+  p75_usd: 10414
+- procedure_id: PROC_025
+  procedure_name: "Investigator meeting \u2014 travel reimbursement"
+  country: DE
+  median_usd: 8436
+  p25_usd: 7337
+  p75_usd: 10128
+- procedure_id: PROC_025
+  procedure_name: "Investigator meeting \u2014 travel reimbursement"
+  country: UK
+  median_usd: 8571
+  p25_usd: 7483
+  p75_usd: 9759
+- procedure_id: PROC_025
+  procedure_name: "Investigator meeting \u2014 travel reimbursement"
+  country: FR
+  median_usd: 9054
+  p25_usd: 7427
+  p75_usd: 10441
+- procedure_id: PROC_025
+  procedure_name: "Investigator meeting \u2014 travel reimbursement"
+  country: JP
+  median_usd: 8999
+  p25_usd: 7778
+  p75_usd: 11133
+- procedure_id: PROC_025
+  procedure_name: "Investigator meeting \u2014 travel reimbursement"
+  country: BR
+  median_usd: 5955
+  p25_usd: 4839
+  p75_usd: 7012
+- procedure_id: PROC_025
+  procedure_name: "Investigator meeting \u2014 travel reimbursement"
+  country: IN
+  median_usd: 3143
+  p25_usd: 2662
+  p75_usd: 3781
+- procedure_id: PROC_025
+  procedure_name: "Investigator meeting \u2014 travel reimbursement"
+  country: CN
+  median_usd: 4006
+  p25_usd: 3285
+  p75_usd: 4927
+- procedure_id: PROC_025
+  procedure_name: "Investigator meeting \u2014 travel reimbursement"
+  country: KR
+  median_usd: 6435
+  p25_usd: 5346
+  p75_usd: 7611
+- procedure_id: PROC_025
+  procedure_name: "Investigator meeting \u2014 travel reimbursement"
+  country: ES
+  median_usd: 8257
+  p25_usd: 6983
+  p75_usd: 9865
+- procedure_id: PROC_026
+  procedure_name: Drug storage and accountability per month
+  country: US
+  median_usd: 1369
+  p25_usd: 1128
+  p75_usd: 1707
+- procedure_id: PROC_026
+  procedure_name: Drug storage and accountability per month
+  country: CA
+  median_usd: 1372
+  p25_usd: 1128
+  p75_usd: 1638
+- procedure_id: PROC_026
+  procedure_name: Drug storage and accountability per month
+  country: AU
+  median_usd: 1406
+  p25_usd: 1209
+  p75_usd: 1584
+- procedure_id: PROC_026
+  procedure_name: Drug storage and accountability per month
+  country: DE
+  median_usd: 1444
+  p25_usd: 1213
+  p75_usd: 1787
+- procedure_id: PROC_026
+  procedure_name: Drug storage and accountability per month
+  country: UK
+  median_usd: 1301
+  p25_usd: 1124
+  p75_usd: 1560
+- procedure_id: PROC_026
+  procedure_name: Drug storage and accountability per month
+  country: FR
+  median_usd: 1322
+  p25_usd: 1125
+  p75_usd: 1587
+- procedure_id: PROC_026
+  procedure_name: Drug storage and accountability per month
+  country: JP
+  median_usd: 1595
+  p25_usd: 1368
+  p75_usd: 1923
+- procedure_id: PROC_026
+  procedure_name: Drug storage and accountability per month
+  country: BR
+  median_usd: 926
+  p25_usd: 787
+  p75_usd: 1146
+- procedure_id: PROC_026
+  procedure_name: Drug storage and accountability per month
+  country: IN
+  median_usd: 507
+  p25_usd: 418
+  p75_usd: 597
+- procedure_id: PROC_026
+  procedure_name: Drug storage and accountability per month
+  country: CN
+  median_usd: 624
+  p25_usd: 536
+  p75_usd: 706
+- procedure_id: PROC_026
+  procedure_name: Drug storage and accountability per month
+  country: KR
+  median_usd: 989
+  p25_usd: 850
+  p75_usd: 1130
+- procedure_id: PROC_026
+  procedure_name: Drug storage and accountability per month
+  country: ES
+  median_usd: 1205
+  p25_usd: 1016
+  p75_usd: 1502
+- procedure_id: PROC_027
+  procedure_name: IRB/IEC submission and annual renewal
+  country: US
+  median_usd: 19181
+  p25_usd: 16747
+  p75_usd: 23554
+- procedure_id: PROC_027
+  procedure_name: IRB/IEC submission and annual renewal
+  country: CA
+  median_usd: 19364
+  p25_usd: 16769
+  p75_usd: 22901
+- procedure_id: PROC_027
+  procedure_name: IRB/IEC submission and annual renewal
+  country: AU
+  median_usd: 22485
+  p25_usd: 19331
+  p75_usd: 26173
+- procedure_id: PROC_027
+  procedure_name: IRB/IEC submission and annual renewal
+  country: DE
+  median_usd: 19874
+  p25_usd: 17430
+  p75_usd: 22623
+- procedure_id: PROC_027
+  procedure_name: IRB/IEC submission and annual renewal
+  country: UK
+  median_usd: 23712
+  p25_usd: 20601
+  p75_usd: 28790
+- procedure_id: PROC_027
+  procedure_name: IRB/IEC submission and annual renewal
+  country: FR
+  median_usd: 23781
+  p25_usd: 20865
+  p75_usd: 29122
+- procedure_id: PROC_027
+  procedure_name: IRB/IEC submission and annual renewal
+  country: JP
+  median_usd: 23033
+  p25_usd: 19883
+  p75_usd: 25839
+- procedure_id: PROC_027
+  procedure_name: IRB/IEC submission and annual renewal
+  country: BR
+  median_usd: 13445
+  p25_usd: 11245
+  p75_usd: 16234
+- procedure_id: PROC_027
+  procedure_name: IRB/IEC submission and annual renewal
+  country: IN
+  median_usd: 7931
+  p25_usd: 6716
+  p75_usd: 9731
+- procedure_id: PROC_027
+  procedure_name: IRB/IEC submission and annual renewal
+  country: CN
+  median_usd: 10526
+  p25_usd: 8512
+  p75_usd: 12109
+- procedure_id: PROC_027
+  procedure_name: IRB/IEC submission and annual renewal
+  country: KR
+  median_usd: 14339
+  p25_usd: 12486
+  p75_usd: 17106
+- procedure_id: PROC_027
+  procedure_name: IRB/IEC submission and annual renewal
+  country: ES
+  median_usd: 22613
+  p25_usd: 18491
+  p75_usd: 25512
+- procedure_id: PROC_028
+  procedure_name: Regulatory submission fee (per country)
+  country: US
+  median_usd: 32978
+  p25_usd: 28782
+  p75_usd: 38231
+- procedure_id: PROC_028
+  procedure_name: Regulatory submission fee (per country)
+  country: CA
+  median_usd: 32321
+  p25_usd: 26218
+  p75_usd: 40175
+- procedure_id: PROC_028
+  procedure_name: Regulatory submission fee (per country)
+  country: AU
+  median_usd: 32080
+  p25_usd: 26928
+  p75_usd: 36335
+- procedure_id: PROC_028
+  procedure_name: Regulatory submission fee (per country)
+  country: DE
+  median_usd: 38461
+  p25_usd: 31186
+  p75_usd: 45345
+- procedure_id: PROC_028
+  procedure_name: Regulatory submission fee (per country)
+  country: UK
+  median_usd: 35674
+  p25_usd: 30660
+  p75_usd: 44342
+- procedure_id: PROC_028
+  procedure_name: Regulatory submission fee (per country)
+  country: FR
+  median_usd: 33607
+  p25_usd: 28881
+  p75_usd: 38315
+- procedure_id: PROC_028
+  procedure_name: Regulatory submission fee (per country)
+  country: JP
+  median_usd: 37469
+  p25_usd: 30272
+  p75_usd: 44349
+- procedure_id: PROC_028
+  procedure_name: Regulatory submission fee (per country)
+  country: BR
+  median_usd: 20948
+  p25_usd: 18353
+  p75_usd: 23551
+- procedure_id: PROC_028
+  procedure_name: Regulatory submission fee (per country)
+  country: IN
+  median_usd: 11860
+  p25_usd: 9909
+  p75_usd: 14749
+- procedure_id: PROC_028
+  procedure_name: Regulatory submission fee (per country)
+  country: CN
+  median_usd: 16605
+  p25_usd: 13416
+  p75_usd: 20078
+- procedure_id: PROC_028
+  procedure_name: Regulatory submission fee (per country)
+  country: KR
+  median_usd: 26288
+  p25_usd: 23087
+  p75_usd: 30668
+- procedure_id: PROC_028
+  procedure_name: Regulatory submission fee (per country)
+  country: ES
+  median_usd: 32240
+  p25_usd: 26282
+  p75_usd: 36621
+- procedure_id: PROC_029
+  procedure_name: "Data management \u2014 per Subject completed"
+  country: US
+  median_usd: 4789
+  p25_usd: 4005
+  p75_usd: 5776
+- procedure_id: PROC_029
+  procedure_name: "Data management \u2014 per Subject completed"
+  country: CA
+  median_usd: 4936
+  p25_usd: 4185
+  p75_usd: 5542
+- procedure_id: PROC_029
+  procedure_name: "Data management \u2014 per Subject completed"
+  country: AU
+  median_usd: 5197
+  p25_usd: 4259
+  p75_usd: 5906
+- procedure_id: PROC_029
+  procedure_name: "Data management \u2014 per Subject completed"
+  country: DE
+  median_usd: 5162
+  p25_usd: 4158
+  p75_usd: 6295
+- procedure_id: PROC_029
+  procedure_name: "Data management \u2014 per Subject completed"
+  country: UK
+  median_usd: 4602
+  p25_usd: 3761
+  p75_usd: 5675
+- procedure_id: PROC_029
+  procedure_name: "Data management \u2014 per Subject completed"
+  country: FR
+  median_usd: 4747
+  p25_usd: 3854
+  p75_usd: 5872
+- procedure_id: PROC_029
+  procedure_name: "Data management \u2014 per Subject completed"
+  country: JP
+  median_usd: 4866
+  p25_usd: 4227
+  p75_usd: 5541
+- procedure_id: PROC_029
+  procedure_name: "Data management \u2014 per Subject completed"
+  country: BR
+  median_usd: 2819
+  p25_usd: 2312
+  p75_usd: 3221
+- procedure_id: PROC_029
+  procedure_name: "Data management \u2014 per Subject completed"
+  country: IN
+  median_usd: 1836
+  p25_usd: 1473
+  p75_usd: 2060
+- procedure_id: PROC_029
+  procedure_name: "Data management \u2014 per Subject completed"
+  country: CN
+  median_usd: 2364
+  p25_usd: 1936
+  p75_usd: 2747
+- procedure_id: PROC_029
+  procedure_name: "Data management \u2014 per Subject completed"
+  country: KR
+  median_usd: 3463
+  p25_usd: 2785
+  p75_usd: 4212
+- procedure_id: PROC_029
+  procedure_name: "Data management \u2014 per Subject completed"
+  country: ES
+  median_usd: 4803
+  p25_usd: 4129
+  p75_usd: 5677
+- procedure_id: PROC_030
+  procedure_name: Close-out visit (per site)
+  country: US
+  median_usd: 30466
+  p25_usd: 25624
+  p75_usd: 34554
+- procedure_id: PROC_030
+  procedure_name: Close-out visit (per site)
+  country: CA
+  median_usd: 30873
+  p25_usd: 27033
+  p75_usd: 34752
+- procedure_id: PROC_030
+  procedure_name: Close-out visit (per site)
+  country: AU
+  median_usd: 33551
+  p25_usd: 29168
+  p75_usd: 39851
+- procedure_id: PROC_030
+  procedure_name: Close-out visit (per site)
+  country: DE
+  median_usd: 32513
+  p25_usd: 28518
+  p75_usd: 36672
+- procedure_id: PROC_030
+  procedure_name: Close-out visit (per site)
+  country: UK
+  median_usd: 31826
+  p25_usd: 26483
+  p75_usd: 38484
+- procedure_id: PROC_030
+  procedure_name: Close-out visit (per site)
+  country: FR
+  median_usd: 31912
+  p25_usd: 27852
+  p75_usd: 36046
+- procedure_id: PROC_030
+  procedure_name: Close-out visit (per site)
+  country: JP
+  median_usd: 32108
+  p25_usd: 27249
+  p75_usd: 36235
+- procedure_id: PROC_030
+  procedure_name: Close-out visit (per site)
+  country: BR
+  median_usd: 18913
+  p25_usd: 16088
+  p75_usd: 22531
+- procedure_id: PROC_030
+  procedure_name: Close-out visit (per site)
+  country: IN
+  median_usd: 10945
+  p25_usd: 9627
+  p75_usd: 13013
+- procedure_id: PROC_030
+  procedure_name: Close-out visit (per site)
+  country: CN
+  median_usd: 14121
+  p25_usd: 11981
+  p75_usd: 15998
+- procedure_id: PROC_030
+  procedure_name: Close-out visit (per site)
+  country: KR
+  median_usd: 25452
+  p25_usd: 22098
+  p75_usd: 30660
+- procedure_id: PROC_030
+  procedure_name: Close-out visit (per site)
+  country: ES
+  median_usd: 32836
+  p25_usd: 28162
+  p75_usd: 37694
